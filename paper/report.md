@@ -1,5 +1,5 @@
 # Paper-Trading: 100 EUR virtuell, 2026-11-16 bis 2026-11-23
-Stand: 2026-12-03 00:22 UTC. Reine Simulation, keine Anlageberatung.
+Stand: 2026-12-04 00:11 UTC. Reine Simulation, keine Anlageberatung.
 
 | Variante | Status | Wert (EUR) | Netto nach Verkauf (EUR) | Veraenderung | Tiefster Rueckgang |
 |---|---|---|---|---|---|
