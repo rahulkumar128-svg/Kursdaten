@@ -1,17 +1,17 @@
 # Backtest: Auswahlverfahren ueber S&P 500 + DAX 40
-Stand: 2026-11-29 06:54 UTC. Reine Simulation, keine Anlageberatung.
+Stand: 2026-12-06 06:56 UTC. Reine Simulation, keine Anlageberatung.
 
-Zeitraum: 2022-11-18 bis 2026-11-16, 207 Wochen (nicht ueberlappend). Aktien geladen: 539 von 544. Je Regel 5 Aktien, Haltedauer 5 Handelstage.
+Zeitraum: 2022-11-25 bis 2026-11-23, 207 Wochen (nicht ueberlappend). Aktien geladen: 537 von 544. Je Regel 5 Aktien, Haltedauer 5 Handelstage.
 
 ## Rendite pro Woche vor Kosten (Brutto)
 
 | Regel | Mittel | Median | Wochen im Plus | schlechteste | beste | Gesamt (aufgezinst) |
 |---|---|---|---|---|---|---|
-| vorsichtig | +0.25 % | +0.30 % | 57 % | -8.2 % | +5.6 % | +61 % |
-| ausgewogen | +0.22 % | +0.28 % | 55 % | -9.4 % | +7.0 % | +48 % |
-| riskant | +0.58 % | +0.39 % | 53 % | -16.2 % | +19.8 % | +142 % |
-| zufall | +0.33 % | +0.43 % | 60 % | -11.9 % | +7.5 % | +90 % |
-| alle_aktien | +0.34 % | +0.41 % | 60 % | -11.8 % | +7.3 % | +93 % |
+| vorsichtig | +0.24 % | +0.27 % | 57 % | -8.2 % | +5.6 % | +58 % |
+| ausgewogen | +0.17 % | +0.27 % | 55 % | -9.4 % | +7.0 % | +36 % |
+| riskant | +0.65 % | +0.48 % | 55 % | -16.2 % | +19.8 % | +174 % |
+| zufall | +0.34 % | +0.44 % | 61 % | -11.7 % | +7.2 % | +93 % |
+| alle_aktien | +0.34 % | +0.42 % | 61 % | -11.8 % | +7.3 % | +94 % |
 
 ## Besser als Zufall?
 
@@ -19,9 +19,9 @@ Unterschied pro Woche zur Zufallsauswahl (Mittel aus vielen Ziehungen). t-Wert u
 
 | Regel | Mittel Unterschied | t-Wert | Wochen besser als Zufall |
 |---|---|---|---|
-| vorsichtig | -0.08 % | -0.60 | 49 % |
-| ausgewogen | -0.12 % | -0.84 | 48 % |
-| riskant | +0.25 % | +0.74 | 52 % |
+| vorsichtig | -0.10 % | -0.71 | 47 % |
+| ausgewogen | -0.16 % | -1.21 | 44 % |
+| riskant | +0.31 % | +0.89 | 52 % |
 
 ## Kosten
 
@@ -29,9 +29,9 @@ Bei 100 EUR und 1.00 EUR je Order kosten 5 Aktien pro Woche (Kauf und Verkauf) e
 
 | Regel | Mittel nach Kosten |
 |---|---|
-| vorsichtig | -9.75 % |
-| ausgewogen | -9.78 % |
-| riskant | -9.42 % |
+| vorsichtig | -9.76 % |
+| ausgewogen | -9.83 % |
+| riskant | -9.35 % |
 
 ## Was die Zahlen nicht zeigen
 
