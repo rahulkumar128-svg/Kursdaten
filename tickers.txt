@@ -1,13 +1,43 @@
-# Ein Ticker pro Zeile (Yahoo-Finance-Schreibweise). Zeilen mit # werden ignoriert.
-# Nur Ticker hier eintragen, keine Betraege und keine Stueckzahlen: das Repo ist oeffentlich.
+# Eine Tickerliste fuer alles (Yahoo-Finance-Schreibweise). Ein Ticker pro Zeile, # = Kommentar.
+# [gruppe] beginnt einen Abschnitt. Nur Ticker eintragen, keine Betraege/Stueckzahlen: das Repo ist oeffentlich.
+#
+# Gruppen:
+#   aktien  -> Kurse + Kennzahlen + Signale + Quartalszahlen-Termine
+#   maerkte -> Marktueberblick im Bericht (Indizes, Volatilitaet, Zinsen, Gold)
+#   makro   -> Makro-Score (alle acht werden gebraucht, nicht entfernen)
+#   etf / krypto -> Kurse + Signale
+#   fx      -> Wechselkurse (EURUSD=X wird fuer Euro-Umrechnung gebraucht)
 
-# Deine Einzelaktien (US-Listing)
+[aktien]
 NVDA
+GOOGL
+AAPL
 META
-NOW
 ASML
+TSM
+AVGO
+MU
+NOW
+SPOT
+TTWO
+APP
+ZBH
+TDY
+KO
+ON
+BE
+GEV
 
-# Makro-Score (alle acht werden gebraucht)
+[maerkte]
+^GSPC      # S&P 500
+^NDX       # Nasdaq 100
+^GDAXI     # DAX
+^STOXX50E  # Euro Stoxx 50
+^VIX       # Volatilitaet (Angstbarometer)
+^TNX       # US-Rendite 10 Jahre
+GC=F       # Gold
+
+[makro]
 SPY
 RSP
 IWM
@@ -17,15 +47,16 @@ TLT
 XLY
 XLP
 
-# UCITS-ETFs / Fonds: hier die Yahoo-Ticker der Boersenzeile eintragen, die du haeltst
-# (Beispielschreibweise: XXXX.DE). Nicht raten: auf finance.yahoo.com nach der ISIN suchen.
-   TQQQ
-   BTC-USD
-   EURUSD=X
-SXR8.DE
-NVD.DE
-FB2A.DE
-3QQQ.DE
+[etf]
+SXR8.DE    # iShares Core S&P 500 (Xetra)
+NVD.DE     # NVIDIA (Xetra)
+FB2A.DE    # Meta (Xetra)
+QQQ3.MI    # Nasdaq 100 3x
+TQQQ
+
+[krypto]
 BTC-EUR
-# Ans Ende von tickers.txt anhaengen (ersetzt 3QQQ.DE, das Yahoo nicht kennt)
-QQQ3.MI
+BTC-USD
+
+[fx]
+EURUSD=X

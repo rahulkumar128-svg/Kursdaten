@@ -1,0 +1,50 @@
+name: Kurse & Signale
+
+on:
+  schedule:
+    # Hauptlauf Mo-Fr 22:41 UTC nach US-Handelsschluss
+    - cron: "41 22 * * 1-5"
+    # Nachholtermin Di-Sa 05:41 UTC, falls GitHub den Hauptlauf verschleppt oder er scheitert
+    - cron: "41 5 * * 2-6"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: kursdaten
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements.txt
+      - name: Pakete installieren
+        run: pip install -r requirements.txt
+      - name: Kurse und Kennzahlen laden
+        run: python3 scripts/update.py
+      - name: Signale und Berichte berechnen
+        run: python3 scripts/signals.py
+      - name: Committen
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data reports
+          if git diff --cached --quiet; then
+            echo "Keine Aenderungen"
+            exit 0
+          fi
+          DAY=$(python3 -c "import json;print(json.load(open('data/_status.json'))['expected_us_last_day'])")
+          git commit -m "Kurse & Signale ${DAY}"
+          for i in 1 2 3; do
+            git pull --rebase -q && git push && exit 0
+            sleep 10
+          done
+          exit 1
