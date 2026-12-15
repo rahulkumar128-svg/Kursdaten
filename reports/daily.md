@@ -1,5 +1,5 @@
 # Tagesbericht 2026-12-14
-Stand: 2026-12-15 14:14 UTC, Schlusskurse vom 2026-12-14. _Regelbasierte Auswertung von Schlusskursen. Keine Prognose, keine Anlageberatung._
+Stand: 2026-12-15 14:21 UTC, Schlusskurse vom 2026-12-14. _Regelbasierte Auswertung von Schlusskursen. Keine Prognose, keine Anlageberatung._
 
 ## Auf einen Blick
 - VIX bei 24: erhoehte Nervositaet.
@@ -25,12 +25,12 @@ Keine.
 |---|---|---|---|---|---|
 | S&P 500 | 6.984,58 | -1,2 % | -3,3 % | -8,0 % | +2,0 % |
 | Nasdaq 100 | 25.951,63 | -1,4 % | -1,9 % | -8,3 % | +2,8 % |
-| DAX | 25.144,01 | -0,8 % | -2,4 % | -5,5 % | +2,7 % |
-| Euro Stoxx 50 | 6.016,88 | -1,0 % | -2,5 % | -5,2 % | +3,8 % |
-| VIX (Angst) | 23,50 | -4,5 % | +7,7 % | +2,6 % | +57,2 % |
-| US-Rendite 10J | 4.87 % | +1 bp | -13 bp | -28 bp | +71 bp |
-| Gold | 3.695,40 | +0,2 % | -2,7 % | -4,9 % | -14,9 % |
-| Bitcoin (EUR) | 42.171,62 | -0,9 % | -3,2 % | -22,6 % | -43,5 % |
+| DAX | 25.123,78 | -0,9 % | -2,5 % | -5,5 % | +2,6 % |
+| Euro Stoxx 50 | 6.011,22 | -1,1 % | -2,6 % | -5,3 % | +3,7 % |
+| VIX (Angst) | 23,64 | -3,9 % | +8,3 % | +3,2 % | +58,1 % |
+| US-Rendite 10J | 4.87 % | +1 bp | -13 bp | -29 bp | +71 bp |
+| Gold | 3.703,40 | +0,4 % | -2,5 % | -4,7 % | -14,7 % |
+| Bitcoin (EUR) | 42.073,55 | -1,1 % | -3,4 % | -22,8 % | -43,6 % |
 | EUR/USD | 1,07 | -0,4 % | -1,2 % | -2,6 % | -8,6 % |
 
 ## Makro
@@ -54,7 +54,7 @@ Keine.
 | TDY | 647,15 | -0,4 % | +27 % | -6 % | 50 | +1/+0/+0 = +1 | BEOBACHTEN | HALTEN / BEOBACHTEN | 23,3 | +19 % |
 | ZBH | 106,33 | -2,6 % | +19 % | -4 % | 53 | +2/-1/+0 = +1 | BEOBACHTEN | HALTEN / BEOBACHTEN | 11,9 | +10 % |
 | SPOT | 619,63 | -3,1 % | +7 % | -4 % | 53 | +1/-1/+0 = +0 | BEOBACHTEN | HALTEN / BEOBACHTEN | 36,1 | +3 % |
-| TTWO | 210,15 | -9,4 % | -18 % | -19 % | 43 | +0/-1/+0 = -1 | MEIDEN | AUSSTIEG | 20,1 | +38 % |
+| TTWO | 210,15 | -9,4 % | -18 % | -19 % | 43 | +0/-1/+0 = -1 | MEIDEN | AUSSTIEG | 20,2 | +38 % |
 | AAPL | 332,67 | -4,8 % | +23 % | -7 % | 36 | +1/-2/+0 = -1 | BEOBACHTEN | HALTEN / BEOBACHTEN | 31,5 | +5 % |
 | KO | 93,43 | -3,0 % | +37 % | -6 % | 42 | +1/-2/+0 = -1 | BEOBACHTEN | HALTEN / BEOBACHTEN | 26,4 | +8 % |
 | NOW | 77,99 | -6,6 % | -49 % | -55 % | 27 | -2/+0/+0 = -2 | BEOBACHTEN | HALTEN / BEOBACHTEN | 16,2 | +93 % |
@@ -69,13 +69,13 @@ Keine.
 ## ETFs & Krypto
 | Aktie | Kurs | 1W | YTD | vom 52W-Hoch | RSI | Score T/M/Mk = Σ | Signal (ohne Bestand) | Signal (im Bestand) | KGV fwd | Ziel-Potenzial |
 |---|---|---|---|---|---|---|---|---|---|---|
-| SXR8.DE | 708,12 | -1,2 % | +13 % | -6 % | 42 | +0/-2/+0 = -2 | BEOBACHTEN | HALTEN / BEOBACHTEN | – | – |
-| NVD.DE | 115,62 | -2,5 % | -28 % | -46 % | 32 | -2/-2/+0 = -4 | MEIDEN | AUSSTIEG | – | – |
-| FB2A.DE | 626,70 | +3,5 % | +12 % | -8 % | 63 | +2/+2/+0 = +4 | WARTEN (nicht hinterherlaufen) | HALTEN (Zyklus laeuft) | – | – |
-| QQQ3.MI | 244,45 | -2,9 % | -11 % | -44 % | 41 | -2/+0/+0 = -2 | MEIDEN | AUSSTIEG | – | – |
+| SXR8.DE | 707,26 | -1,3 % | +12 % | -6 % | 42 | +0/-2/+0 = -2 | BEOBACHTEN | HALTEN / BEOBACHTEN | – | – |
+| NVD.DE | 115,22 | -2,9 % | -28 % | -46 % | 32 | -2/-2/+0 = -4 | MEIDEN | AUSSTIEG | – | – |
+| FB2A.DE | 626,10 | +3,4 % | +12 % | -8 % | 63 | +2/+2/+0 = +4 | WARTEN (nicht hinterherlaufen) | HALTEN (Zyklus laeuft) | – | – |
+| QQQ3.MI | 245,05 | -2,7 % | -11 % | -44 % | 41 | -2/+0/+0 = -2 | MEIDEN | AUSSTIEG | – | – |
 | TQQQ | 44,06 | -6,3 % | -16 % | -49 % | 38 | -2/+0/+0 = -2 | MEIDEN | AUSSTIEG | – | – |
-| BTC-EUR | 42.171,62 | -3,2 % | -43 % | -45 % | 30 | -2/-1/– = -3 | MEIDEN | AUSSTIEG | – | – |
-| BTC-USD | 45.281,59 | -3,4 % | -48 % | -48 % | 29 | -2/-1/– = -3 | MEIDEN | AUSSTIEG | – | – |
+| BTC-EUR | 42.073,55 | -3,4 % | -44 % | -45 % | 30 | -2/-1/– = -3 | MEIDEN | AUSSTIEG | – | – |
+| BTC-USD | 45.164,57 | -3,7 % | -48 % | -48 % | 29 | -2/-1/– = -3 | MEIDEN | AUSSTIEG | – | – |
 
 ## Ruecksetzer-Kandidaten
 Aktien mit mehr als 15 % Abstand zum 52-Wochen-Hoch. Ein Kaufsignal braucht **2 Rebound-Zeichen** (RSI-Wende, MACD-Nulldurchgang, Rueckeroberung EMA20, TRIX-Kreuz).
@@ -93,12 +93,12 @@ Aktien mit mehr als 15 % Abstand zum 52-Wochen-Hoch. Ein Kaufsignal braucht **2 
 | GOOGL | -34 % | 0/2 | – | Abwaertstrend (Kurs<EMA50<EMA200); MACD faellt weiter; RSI schwach und fallend | 17,3 | +47 % | 2027-02-03 |
 | TSM | -33 % | 0/2 | – | Abwaertstrend (Kurs<EMA50<EMA200); MACD faellt weiter; TRIX negativ; RSI schwach und fallend | 13,8 | +83 % | 2027-01-14 |
 | AVGO | -27 % | 1/2 | Kurs zurueck ueber EMA20 | – | 11,3 | +44 % | 2027-03-03 |
-| TTWO | -19 % | 0/2 | – | MACD faellt weiter; RSI schwach und fallend | 20,1 | +38 % | 2027-02-09 |
+| TTWO | -19 % | 0/2 | – | MACD faellt weiter; RSI schwach und fallend | 20,2 | +38 % | 2027-02-09 |
 | META | -15 % | 0/2 | – | MACD-Schwung laesst nach | 18,5 | +28 % | 2027-01-27 |
 
 ## Quartalszahlen naechste 14 Tage
 - 2026-12-17: MU
 
 ## Datenqualitaet
-Abruf 2026-12-15 14:14 UTC: 41 von 41 Tickern geladen.
+Abruf 2026-12-15 14:21 UTC: 100 von 100 Tickern geladen.
 - BE: 2026-12-01: Tagesbewegung +18% (Ereignis oder Datenfehler pruefen)
