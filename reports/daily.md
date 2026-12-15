@@ -1,5 +1,5 @@
 # Tagesbericht 2026-12-14
-Stand: 2026-12-15 14:04 UTC, Schlusskurse vom 2026-12-14. _Regelbasierte Auswertung von Schlusskursen. Keine Prognose, keine Anlageberatung._
+Stand: 2026-12-15 14:14 UTC, Schlusskurse vom 2026-12-14. _Regelbasierte Auswertung von Schlusskursen. Keine Prognose, keine Anlageberatung._
 
 ## Auf einen Blick
 - VIX bei 24: erhoehte Nervositaet.
@@ -25,12 +25,12 @@ Keine.
 |---|---|---|---|---|---|
 | S&P 500 | 6.984,58 | -1,2 % | -3,3 % | -8,0 % | +2,0 % |
 | Nasdaq 100 | 25.951,63 | -1,4 % | -1,9 % | -8,3 % | +2,8 % |
-| DAX | 25.147,07 | -0,8 % | -2,4 % | -5,5 % | +2,7 % |
-| Euro Stoxx 50 | 6.019,93 | -0,9 % | -2,5 % | -5,2 % | +3,9 % |
-| VIX (Angst) | 23,55 | -4,3 % | +7,9 % | +2,8 % | +57,5 % |
+| DAX | 25.144,01 | -0,8 % | -2,4 % | -5,5 % | +2,7 % |
+| Euro Stoxx 50 | 6.016,88 | -1,0 % | -2,5 % | -5,2 % | +3,8 % |
+| VIX (Angst) | 23,50 | -4,5 % | +7,7 % | +2,6 % | +57,2 % |
 | US-Rendite 10J | 4.87 % | +1 bp | -13 bp | -28 bp | +71 bp |
-| Gold | 3.706,50 | +0,5 % | -2,4 % | -4,6 % | -14,6 % |
-| Bitcoin (EUR) | 42.536,49 | -0,0 % | -2,3 % | -22,0 % | -43,0 % |
+| Gold | 3.695,40 | +0,2 % | -2,7 % | -4,9 % | -14,9 % |
+| Bitcoin (EUR) | 42.171,62 | -0,9 % | -3,2 % | -22,6 % | -43,5 % |
 | EUR/USD | 1,07 | -0,4 % | -1,2 % | -2,6 % | -8,6 % |
 
 ## Makro
@@ -69,13 +69,13 @@ Keine.
 ## ETFs & Krypto
 | Aktie | Kurs | 1W | YTD | vom 52W-Hoch | RSI | Score T/M/Mk = Σ | Signal (ohne Bestand) | Signal (im Bestand) | KGV fwd | Ziel-Potenzial |
 |---|---|---|---|---|---|---|---|---|---|---|
-| SXR8.DE | 707,62 | -1,3 % | +12 % | -6 % | 42 | +0/-2/+0 = -2 | BEOBACHTEN | HALTEN / BEOBACHTEN | – | – |
-| NVD.DE | 115,46 | -2,7 % | -28 % | -46 % | 32 | -2/-2/+0 = -4 | MEIDEN | AUSSTIEG | – | – |
-| FB2A.DE | 625,80 | +3,4 % | +12 % | -8 % | 63 | +2/+2/+0 = +4 | WARTEN (nicht hinterherlaufen) | HALTEN (Zyklus laeuft) | – | – |
-| QQQ3.MI | 243,91 | -3,1 % | -11 % | -44 % | 41 | -2/+0/+0 = -2 | MEIDEN | AUSSTIEG | – | – |
+| SXR8.DE | 708,12 | -1,2 % | +13 % | -6 % | 42 | +0/-2/+0 = -2 | BEOBACHTEN | HALTEN / BEOBACHTEN | – | – |
+| NVD.DE | 115,62 | -2,5 % | -28 % | -46 % | 32 | -2/-2/+0 = -4 | MEIDEN | AUSSTIEG | – | – |
+| FB2A.DE | 626,70 | +3,5 % | +12 % | -8 % | 63 | +2/+2/+0 = +4 | WARTEN (nicht hinterherlaufen) | HALTEN (Zyklus laeuft) | – | – |
+| QQQ3.MI | 244,45 | -2,9 % | -11 % | -44 % | 41 | -2/+0/+0 = -2 | MEIDEN | AUSSTIEG | – | – |
 | TQQQ | 44,06 | -6,3 % | -16 % | -49 % | 38 | -2/+0/+0 = -2 | MEIDEN | AUSSTIEG | – | – |
-| BTC-EUR | 42.536,49 | -2,3 % | -43 % | -45 % | 31 | -2/-1/– = -3 | MEIDEN | AUSSTIEG | – | – |
-| BTC-USD | 45.661,11 | -2,6 % | -48 % | -47 % | 30 | -2/-1/– = -3 | MEIDEN | AUSSTIEG | – | – |
+| BTC-EUR | 42.171,62 | -3,2 % | -43 % | -45 % | 30 | -2/-1/– = -3 | MEIDEN | AUSSTIEG | – | – |
+| BTC-USD | 45.281,59 | -3,4 % | -48 % | -48 % | 29 | -2/-1/– = -3 | MEIDEN | AUSSTIEG | – | – |
 
 ## Ruecksetzer-Kandidaten
 Aktien mit mehr als 15 % Abstand zum 52-Wochen-Hoch. Ein Kaufsignal braucht **2 Rebound-Zeichen** (RSI-Wende, MACD-Nulldurchgang, Rueckeroberung EMA20, TRIX-Kreuz).
@@ -100,12 +100,5 @@ Aktien mit mehr als 15 % Abstand zum 52-Wochen-Hoch. Ein Kaufsignal braucht **2 
 - 2026-12-17: MU
 
 ## Datenqualitaet
-Abruf 2026-12-15 14:03 UTC: 41 von 41 Tickern geladen.
-- NVDA: 2026-11-23: Tagesbewegung +31% (Ereignis oder Datenfehler pruefen)
-- MU: 2026-11-05: Tagesbewegung -17% (Ereignis oder Datenfehler pruefen); 2026-11-23: Tagesbewegung +19% (Ereignis oder Datenfehler pruefen)
-- APP: 2026-11-05: Tagesbewegung +31% (Ereignis oder Datenfehler pruefen)
-- BE: 2026-11-05: Tagesbewegung -16% (Ereignis oder Datenfehler pruefen); 2026-11-20: Tagesbewegung -15% (Ereignis oder Datenfehler pruefen); 2026-11-23: Tagesbewegung +18% (Ereignis oder Datenfehler pruefen); 2026-11-30: Tagesbewegung +18% (Ereignis oder Datenfehler pruefen); 2026-12-01: Tagesbewegung +18% (Ereignis oder Datenfehler pruefen)
-- ^VIX: 2026-11-05: Tagesbewegung +70% (Ereignis oder Datenfehler pruefen); 2026-11-09: Tagesbewegung -22% (Ereignis oder Datenfehler pruefen); 2026-11-16: Tagesbewegung +19% (Ereignis oder Datenfehler pruefen); 2026-11-19: Tagesbewegung +16% (Ereignis oder Datenfehler pruefen); 2026-11-20: Tagesbewegung +26% (Ereignis oder Datenfehler pruefen); 2026-11-23: Tagesbewegung -26% (Ereignis oder Datenfehler pruefen); 2026-12-04: Tagesbewegung +17% (Ereignis oder Datenfehler pruefen); 2026-12-10: Tagesbewegung +27% (Ereignis oder Datenfehler pruefen)
-- NVD.DE: 2026-11-23: Tagesbewegung +22% (Ereignis oder Datenfehler pruefen)
-- QQQ3.MI: 2026-11-20: Tagesbewegung -16% (Ereignis oder Datenfehler pruefen)
-- TQQQ: 2026-11-05: Tagesbewegung -19% (Ereignis oder Datenfehler pruefen); 2026-11-20: Tagesbewegung -16% (Ereignis oder Datenfehler pruefen); 2026-11-23: Tagesbewegung +19% (Ereignis oder Datenfehler pruefen)
+Abruf 2026-12-15 14:14 UTC: 41 von 41 Tickern geladen.
+- BE: 2026-12-01: Tagesbewegung +18% (Ereignis oder Datenfehler pruefen)

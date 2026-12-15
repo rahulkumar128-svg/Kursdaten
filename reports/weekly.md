@@ -1,5 +1,5 @@
 # Wochenbericht bis 2026-12-14
-Stand: 2026-12-15 14:04 UTC. _Regelbasierte Auswertung von Schlusskursen. Keine Prognose, keine Anlageberatung._
+Stand: 2026-12-15 14:14 UTC. _Regelbasierte Auswertung von Schlusskursen. Keine Prognose, keine Anlageberatung._
 
 ## Die Woche in 5 Punkten
 - VIX bei 24: erhoehte Nervositaet.
@@ -14,12 +14,12 @@ Stand: 2026-12-15 14:04 UTC. _Regelbasierte Auswertung von Schlusskursen. Keine 
 |---|---|---|---|---|---|
 | S&P 500 | 6.984,58 | -3,3 % | -8,0 % | -7,9 % | +2,0 % |
 | Nasdaq 100 | 25.951,63 | -1,9 % | -8,3 % | -10,3 % | +2,8 % |
-| DAX | 25.147,07 | -2,4 % | -5,5 % | -2,2 % | +2,7 % |
-| Euro Stoxx 50 | 6.019,93 | -2,5 % | -5,2 % | -4,8 % | +3,9 % |
-| VIX (Angst) | 23,55 | +7,9 % | +2,8 % | +52,5 % | +57,5 % |
+| DAX | 25.144,01 | -2,4 % | -5,5 % | -2,2 % | +2,7 % |
+| Euro Stoxx 50 | 6.016,88 | -2,5 % | -5,2 % | -4,8 % | +3,8 % |
+| VIX (Angst) | 23,50 | +7,7 % | +2,6 % | +52,2 % | +57,2 % |
 | US-Rendite 10J | 4.87 % | -13 bp | -28 bp | -13 bp | +71 bp |
-| Gold | 3.706,50 | -2,4 % | -4,6 % | -15,5 % | -14,6 % |
-| Bitcoin (EUR) | 42.536,49 | -2,3 % | -22,0 % | -42,7 % | -43,0 % |
+| Gold | 3.695,40 | -2,7 % | -4,9 % | -15,8 % | -14,9 % |
+| Bitcoin (EUR) | 42.171,62 | -3,2 % | -22,6 % | -43,2 % | -43,5 % |
 | EUR/USD | 1,07 | -1,2 % | -2,6 % | -6,4 % | -8,6 % |
 
 ## Makro: jetzt vs. vor einer Woche
