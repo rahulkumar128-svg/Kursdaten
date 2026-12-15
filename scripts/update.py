@@ -151,7 +151,7 @@ def quality(t: str, rows: list[tuple], expected_us: str) -> dict:
 
 def main() -> int:
     groups = read_groups()
-    tickers = all_tickers(groups)
+    tickers = all_tickers({g: v for g, v in groups.items() if g != "dividende"})  # Dividenden-Radar laedt selbst
     os.makedirs(DATA, exist_ok=True)
     now = datetime.now(timezone.utc)
     ref = now.date() if now.hour >= 21 else now.date() - timedelta(days=1)
@@ -175,8 +175,9 @@ def main() -> int:
         print(f"{t}: {len(rows)} Tage bis {rows[-1][0]}" + ("" if not status[t]["warnings"] else
                                                               "  ! " + "; ".join(status[t]["warnings"])))
 
-    if not fake and groups.get("aktien"):
-        fund = fetch_fundamentals(groups["aktien"])
+    fund_list = groups.get("aktien", []) + [t for t in groups.get("chancen", []) if t not in groups.get("aktien", [])]
+    if not fake and fund_list:
+        fund = fetch_fundamentals(fund_list)
         cols = ["ticker"] + FUND_FIELDS + ["nextEarnings"]
         with open(os.path.join(DATA, "fundamentals.csv"), "w", newline="", encoding="utf-8") as f:
             w = csv.DictWriter(f, fieldnames=cols, extrasaction="ignore")

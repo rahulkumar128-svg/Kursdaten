@@ -19,7 +19,7 @@ import score as S  # noqa: E402
 import macro_pillar as M  # noqa: E402
 
 MACRO = ["SPY", "RSP", "IWM", "HYG", "LQD", "TLT", "XLY", "XLP"]
-SIGNAL_GROUPS = ["aktien", "etf", "krypto"]
+SIGNAL_GROUPS = ["aktien", "chancen", "etf", "krypto"]
 
 ACTION_DE = {
     "RE-ENTRY (new cycle)": "EINSTIEG (neuer Zyklus)",
@@ -157,7 +157,7 @@ def analyse(t: str, group: str, rows: list[dict], macro: int | None, fund: dict)
         "warnflags": "; ".join(flag_de(x) for x in f["bearish"] + f["exhaustion"]),
         "death_cross": f["death_cross"],
         "kgv_fwd": fnum(fund.get("forwardPE")), "analystenziel": tgt,
-        "potenzial_ziel": pct(tgt, closes[-1]) if tgt and group == "aktien" else None,
+        "potenzial_ziel": pct(tgt, closes[-1]) if tgt and group in ("aktien", "chancen") else None,
         "empfehlung": fnum(fund.get("recommendationMean")), "quartalszahlen": fund.get("nextEarnings", ""),
         "warnung": flat["warning"] or "",
     }
@@ -280,7 +280,7 @@ def stock_table(rows: list[dict]) -> list[str]:
 
 
 def pullback_section(sig: list[dict]) -> list[str]:
-    cand = [x for x in sig if x["gruppe"] == "aktien" and x["vom_hoch"] is not None and x["vom_hoch"] <= -0.15]
+    cand = [x for x in sig if x["gruppe"] in ("aktien", "chancen") and x["vom_hoch"] is not None and x["vom_hoch"] <= -0.15]
     cand.sort(key=lambda x: x["vom_hoch"])
     if not cand:
         return ["Keine Aktie der Watchlist liegt mehr als 15 % unter ihrem 52-Wochen-Hoch."]
@@ -368,8 +368,8 @@ def main() -> int:
     mk_list = [(t, series.get(t)) for t in groups.get("maerkte", []) + ["BTC-EUR", "EURUSD=X"]]
     mk = {t: r for t, r in mk_list if r}
     stamp = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M")
-    ak = sorted([x for x in sig if x["gruppe"] == "aktien"], key=lambda x: (-x["gesamt"], x["vom_hoch"] or 0))
-    other = [x for x in sig if x["gruppe"] != "aktien"]
+    ak = sorted([x for x in sig if x["gruppe"] in ("aktien", "chancen")], key=lambda x: (-x["gesamt"], x["vom_hoch"] or 0))
+    other = [x for x in sig if x["gruppe"] not in ("aktien", "chancen")]
     buys = [x for x in sig if x["signal_ohne_bestand"] in BUY_SIGNALS]
     sells = [x for x in sig if x["signal_im_bestand"] in SELL_SIGNALS]
 
