@@ -1,8 +1,8 @@
 {
- "updated_utc": "2026-12-15 14:21",
+ "updated_utc": "2026-12-15 14:29",
  "expected_us_last_day": "2026-12-14",
- "ok": 100,
- "total": 100,
+ "ok": 56,
+ "total": 56,
  "symbols": {
   "NVDA": {
    "status": "ok",
@@ -293,418 +293,112 @@
    "last": "2026-12-15",
    "warnings": []
   },
-  "ALV.DE": {
-   "status": "ok",
-   "bars": 1275,
-   "first": "2021-12-15",
-   "last": "2026-12-15",
-   "warnings": []
-  },
-  "MUV2.DE": {
-   "status": "ok",
-   "bars": 1275,
-   "first": "2021-12-15",
-   "last": "2026-12-15",
-   "warnings": []
-  },
-  "HNR1.DE": {
-   "status": "ok",
-   "bars": 1275,
-   "first": "2021-12-15",
-   "last": "2026-12-15",
-   "warnings": []
-  },
-  "TLX.DE": {
-   "status": "ok",
-   "bars": 1275,
-   "first": "2021-12-15",
-   "last": "2026-12-15",
-   "warnings": []
-  },
-  "BAS.DE": {
-   "status": "ok",
-   "bars": 1275,
-   "first": "2021-12-15",
-   "last": "2026-12-15",
-   "warnings": []
-  },
-  "BMW.DE": {
-   "status": "ok",
-   "bars": 1275,
-   "first": "2021-12-15",
-   "last": "2026-12-15",
-   "warnings": []
-  },
-  "MBG.DE": {
-   "status": "ok",
-   "bars": 1275,
-   "first": "2021-12-15",
-   "last": "2026-12-15",
-   "warnings": []
-  },
-  "VOW3.DE": {
-   "status": "ok",
-   "bars": 1275,
-   "first": "2021-12-15",
-   "last": "2026-12-15",
-   "warnings": []
-  },
-  "PAH3.DE": {
-   "status": "ok",
-   "bars": 1275,
-   "first": "2021-12-15",
-   "last": "2026-12-15",
-   "warnings": []
-  },
-  "DTE.DE": {
-   "status": "ok",
-   "bars": 1275,
-   "first": "2021-12-15",
-   "last": "2026-12-15",
-   "warnings": []
-  },
-  "EOAN.DE": {
-   "status": "ok",
-   "bars": 1275,
-   "first": "2021-12-15",
-   "last": "2026-12-15",
-   "warnings": []
-  },
-  "DHL.DE": {
-   "status": "ok",
-   "bars": 1275,
-   "first": "2021-12-15",
-   "last": "2026-12-15",
-   "warnings": []
-  },
-  "SIE.DE": {
-   "status": "ok",
-   "bars": 1275,
-   "first": "2021-12-15",
-   "last": "2026-12-15",
-   "warnings": []
-  },
-  "DB1.DE": {
-   "status": "ok",
-   "bars": 1275,
-   "first": "2021-12-15",
-   "last": "2026-12-15",
-   "warnings": []
-  },
-  "HEN3.DE": {
-   "status": "ok",
-   "bars": 1275,
-   "first": "2021-12-15",
-   "last": "2026-12-15",
-   "warnings": []
-  },
-  "VNA.DE": {
-   "status": "ok",
-   "bars": 1275,
-   "first": "2021-12-15",
-   "last": "2026-12-15",
-   "warnings": []
-  },
-  "FNTN.DE": {
-   "status": "ok",
-   "bars": 1275,
-   "first": "2021-12-15",
-   "last": "2026-12-15",
-   "warnings": []
-  },
-  "HLAG.DE": {
-   "status": "ok",
-   "bars": 1275,
-   "first": "2021-12-15",
-   "last": "2026-12-15",
-   "warnings": []
-  },
-  "ENI.MI": {
-   "status": "ok",
-   "bars": 1271,
-   "first": "2021-12-15",
-   "last": "2026-12-15",
-   "warnings": []
-  },
-  "ENEL.MI": {
-   "status": "ok",
-   "bars": 1271,
-   "first": "2021-12-15",
-   "last": "2026-12-15",
-   "warnings": []
-  },
-  "ISP.MI": {
-   "status": "ok",
-   "bars": 1271,
-   "first": "2021-12-15",
-   "last": "2026-12-15",
-   "warnings": []
-  },
-  "UCG.MI": {
-   "status": "ok",
-   "bars": 1271,
-   "first": "2021-12-15",
-   "last": "2026-12-15",
-   "warnings": []
-  },
-  "SAN.MC": {
-   "status": "ok",
-   "bars": 1279,
-   "first": "2021-12-15",
-   "last": "2026-12-15",
-   "warnings": []
-  },
-  "IBE.MC": {
-   "status": "ok",
-   "bars": 1279,
-   "first": "2021-12-15",
-   "last": "2026-12-15",
-   "warnings": []
-  },
-  "TTE.PA": {
-   "status": "ok",
-   "bars": 1281,
-   "first": "2021-12-15",
-   "last": "2026-12-15",
-   "warnings": []
-  },
-  "BNP.PA": {
-   "status": "ok",
-   "bars": 1281,
-   "first": "2021-12-15",
-   "last": "2026-12-15",
-   "warnings": []
-  },
-  "CS.PA": {
-   "status": "ok",
-   "bars": 1281,
-   "first": "2021-12-15",
-   "last": "2026-12-15",
-   "warnings": []
-  },
-  "ORA.PA": {
-   "status": "ok",
-   "bars": 1281,
-   "first": "2021-12-15",
-   "last": "2026-12-15",
-   "warnings": []
-  },
-  "INGA.AS": {
-   "status": "ok",
-   "bars": 1281,
-   "first": "2021-12-15",
-   "last": "2026-12-15",
-   "warnings": []
-  },
-  "NN.AS": {
-   "status": "ok",
-   "bars": 1281,
-   "first": "2021-12-15",
-   "last": "2026-12-15",
-   "warnings": []
-  },
-  "T": {
+  "PLTR": {
    "status": "ok",
    "bars": 1254,
    "first": "2021-12-15",
    "last": "2026-12-14",
    "warnings": []
   },
-  "VZ": {
+  "TSLA": {
    "status": "ok",
    "bars": 1254,
    "first": "2021-12-15",
    "last": "2026-12-14",
    "warnings": []
   },
-  "MO": {
+  "AMD": {
    "status": "ok",
    "bars": 1254,
    "first": "2021-12-15",
    "last": "2026-12-14",
    "warnings": []
   },
-  "PM": {
+  "ARM": {
+   "status": "ok",
+   "bars": 816,
+   "first": "2023-09-14",
+   "last": "2026-12-14",
+   "warnings": []
+  },
+  "MRVL": {
    "status": "ok",
    "bars": 1254,
    "first": "2021-12-15",
    "last": "2026-12-14",
    "warnings": []
   },
-  "PEP": {
+  "SMCI": {
    "status": "ok",
    "bars": 1254,
    "first": "2021-12-15",
    "last": "2026-12-14",
    "warnings": []
   },
-  "PG": {
+  "CRWD": {
    "status": "ok",
    "bars": 1254,
    "first": "2021-12-15",
    "last": "2026-12-14",
    "warnings": []
   },
-  "JNJ": {
+  "NET": {
    "status": "ok",
    "bars": 1254,
    "first": "2021-12-15",
    "last": "2026-12-14",
    "warnings": []
   },
-  "ABBV": {
+  "SHOP": {
    "status": "ok",
    "bars": 1254,
    "first": "2021-12-15",
    "last": "2026-12-14",
    "warnings": []
   },
-  "PFE": {
+  "COIN": {
    "status": "ok",
    "bars": 1254,
    "first": "2021-12-15",
    "last": "2026-12-14",
    "warnings": []
   },
-  "MRK": {
+  "HOOD": {
    "status": "ok",
    "bars": 1254,
    "first": "2021-12-15",
    "last": "2026-12-14",
    "warnings": []
   },
-  "XOM": {
+  "SOFI": {
    "status": "ok",
    "bars": 1254,
    "first": "2021-12-15",
    "last": "2026-12-14",
    "warnings": []
   },
-  "CVX": {
+  "UBER": {
    "status": "ok",
    "bars": 1254,
    "first": "2021-12-15",
    "last": "2026-12-14",
    "warnings": []
   },
-  "IBM": {
+  "RKLB": {
    "status": "ok",
    "bars": 1254,
    "first": "2021-12-15",
    "last": "2026-12-14",
    "warnings": []
   },
-  "JPM": {
+  "IONQ": {
    "status": "ok",
    "bars": 1254,
    "first": "2021-12-15",
    "last": "2026-12-14",
-   "warnings": []
-  },
-  "BAC": {
-   "status": "ok",
-   "bars": 1254,
-   "first": "2021-12-15",
-   "last": "2026-12-14",
-   "warnings": []
-  },
-  "WFC": {
-   "status": "ok",
-   "bars": 1254,
-   "first": "2021-12-15",
-   "last": "2026-12-14",
-   "warnings": []
-  },
-  "KMI": {
-   "status": "ok",
-   "bars": 1254,
-   "first": "2021-12-15",
-   "last": "2026-12-14",
-   "warnings": []
-  },
-  "OKE": {
-   "status": "ok",
-   "bars": 1254,
-   "first": "2021-12-15",
-   "last": "2026-12-14",
-   "warnings": []
-  },
-  "EPD": {
-   "status": "ok",
-   "bars": 1254,
-   "first": "2021-12-15",
-   "last": "2026-12-14",
-   "warnings": []
-  },
-  "ENB": {
-   "status": "ok",
-   "bars": 1254,
-   "first": "2021-12-15",
-   "last": "2026-12-14",
-   "warnings": []
-  },
-  "BTI": {
-   "status": "ok",
-   "bars": 1254,
-   "first": "2021-12-15",
-   "last": "2026-12-14",
-   "warnings": []
-  },
-  "UPS": {
-   "status": "ok",
-   "bars": 1254,
-   "first": "2021-12-15",
-   "last": "2026-12-14",
-   "warnings": []
-  },
-  "HD": {
-   "status": "ok",
-   "bars": 1254,
-   "first": "2021-12-15",
-   "last": "2026-12-14",
-   "warnings": []
-  },
-  "CSCO": {
-   "status": "ok",
-   "bars": 1254,
-   "first": "2021-12-15",
-   "last": "2026-12-14",
-   "warnings": []
-  },
-  "TXN": {
-   "status": "ok",
-   "bars": 1254,
-   "first": "2021-12-15",
-   "last": "2026-12-14",
-   "warnings": []
-  },
-  "LYB": {
-   "status": "ok",
-   "bars": 1254,
-   "first": "2021-12-15",
-   "last": "2026-12-14",
-   "warnings": []
-  },
-  "O": {
-   "status": "ok",
-   "bars": 1254,
-   "first": "2021-12-15",
-   "last": "2026-12-14",
-   "warnings": []
-  },
-  "MAIN": {
-   "status": "ok",
-   "bars": 1254,
-   "first": "2021-12-15",
-   "last": "2026-12-14",
-   "warnings": []
-  },
-  "ARCC": {
-   "status": "ok",
-   "bars": 1254,
-   "first": "2021-12-15",
-   "last": "2026-12-14",
-   "warnings": []
+   "warnings": [
+    "2026-12-03: Tagesbewegung +20% (Ereignis oder Datenfehler pruefen)"
+   ]
   }
  }
 }
