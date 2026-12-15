@@ -139,9 +139,9 @@ def quality(t: str, rows: list[tuple], expected_us: str) -> dict:
         st["status"] = "stale"
     if len(rows) < 220:
         st["warnings"].append(f"nur {len(rows)} Tage (EMA200 unzuverlaessig)")
-    for (d0, *_a, c0, _v0), (d1, *_b, c1, _v1) in zip(rows[-30:], rows[-29:]):
+    for (d0, *_a, c0, _v0), (d1, *_b, c1, _v1) in zip(rows[-11:], rows[-10:]):
         move = c1 / c0 - 1
-        if abs(move) >= BIG_MOVE:
+        if abs(move) >= BIG_MOVE and t not in ("^VIX", "^TNX"):
             st["warnings"].append(f"{d1}: Tagesbewegung {move:+.0%} (Ereignis oder Datenfehler pruefen)")
         gap = (datetime.strptime(d1, "%Y-%m-%d") - datetime.strptime(d0, "%Y-%m-%d")).days
         if gap > 6:

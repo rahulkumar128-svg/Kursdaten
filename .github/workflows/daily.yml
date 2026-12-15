@@ -7,9 +7,6 @@ on:
     # Nachholtermin Di-Sa 05:41 UTC, falls GitHub den Hauptlauf verschleppt oder er scheitert
     - cron: "41 5 * * 2-6"
   workflow_dispatch: {}
-  push:
-    branches: [umbau-signale]
-    paths: [".github/workflows/daily.yml", "scripts/**", "tickers.txt"]
 
 permissions:
   contents: write
