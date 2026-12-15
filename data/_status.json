@@ -1,129 +1,325 @@
 {
- "updated_utc": "2026-12-15 13:56",
+ "updated_utc": "2026-12-15 14:03",
+ "expected_us_last_day": "2026-12-14",
+ "ok": 41,
+ "total": 41,
  "symbols": {
   "NVDA": {
    "status": "ok",
-   "bars": 500,
-   "first": "2024-12-16",
-   "last": "2026-12-14"
+   "bars": 1254,
+   "first": "2021-12-15",
+   "last": "2026-12-14",
+   "warnings": [
+    "2026-11-23: Tagesbewegung +31% (Ereignis oder Datenfehler pruefen)"
+   ]
+  },
+  "GOOGL": {
+   "status": "ok",
+   "bars": 1254,
+   "first": "2021-12-15",
+   "last": "2026-12-14",
+   "warnings": []
+  },
+  "AAPL": {
+   "status": "ok",
+   "bars": 1254,
+   "first": "2021-12-15",
+   "last": "2026-12-14",
+   "warnings": []
   },
   "META": {
    "status": "ok",
-   "bars": 500,
-   "first": "2024-12-16",
-   "last": "2026-12-14"
-  },
-  "NOW": {
-   "status": "ok",
-   "bars": 500,
-   "first": "2024-12-16",
-   "last": "2026-12-14"
+   "bars": 1254,
+   "first": "2021-12-15",
+   "last": "2026-12-14",
+   "warnings": []
   },
   "ASML": {
    "status": "ok",
-   "bars": 500,
-   "first": "2024-12-16",
-   "last": "2026-12-14"
+   "bars": 1254,
+   "first": "2021-12-15",
+   "last": "2026-12-14",
+   "warnings": []
+  },
+  "TSM": {
+   "status": "ok",
+   "bars": 1254,
+   "first": "2021-12-15",
+   "last": "2026-12-14",
+   "warnings": []
+  },
+  "AVGO": {
+   "status": "ok",
+   "bars": 1254,
+   "first": "2021-12-15",
+   "last": "2026-12-14",
+   "warnings": []
+  },
+  "MU": {
+   "status": "ok",
+   "bars": 1254,
+   "first": "2021-12-15",
+   "last": "2026-12-14",
+   "warnings": [
+    "2026-11-05: Tagesbewegung -17% (Ereignis oder Datenfehler pruefen)",
+    "2026-11-23: Tagesbewegung +19% (Ereignis oder Datenfehler pruefen)"
+   ]
+  },
+  "NOW": {
+   "status": "ok",
+   "bars": 1254,
+   "first": "2021-12-15",
+   "last": "2026-12-14",
+   "warnings": []
+  },
+  "SPOT": {
+   "status": "ok",
+   "bars": 1254,
+   "first": "2021-12-15",
+   "last": "2026-12-14",
+   "warnings": []
+  },
+  "TTWO": {
+   "status": "ok",
+   "bars": 1254,
+   "first": "2021-12-15",
+   "last": "2026-12-14",
+   "warnings": []
+  },
+  "APP": {
+   "status": "ok",
+   "bars": 1254,
+   "first": "2021-12-15",
+   "last": "2026-12-14",
+   "warnings": [
+    "2026-11-05: Tagesbewegung +31% (Ereignis oder Datenfehler pruefen)"
+   ]
+  },
+  "ZBH": {
+   "status": "ok",
+   "bars": 1254,
+   "first": "2021-12-15",
+   "last": "2026-12-14",
+   "warnings": []
+  },
+  "TDY": {
+   "status": "ok",
+   "bars": 1254,
+   "first": "2021-12-15",
+   "last": "2026-12-14",
+   "warnings": []
+  },
+  "KO": {
+   "status": "ok",
+   "bars": 1254,
+   "first": "2021-12-15",
+   "last": "2026-12-14",
+   "warnings": []
+  },
+  "ON": {
+   "status": "ok",
+   "bars": 1254,
+   "first": "2021-12-15",
+   "last": "2026-12-14",
+   "warnings": []
+  },
+  "BE": {
+   "status": "ok",
+   "bars": 1254,
+   "first": "2021-12-15",
+   "last": "2026-12-14",
+   "warnings": [
+    "2026-11-05: Tagesbewegung -16% (Ereignis oder Datenfehler pruefen)",
+    "2026-11-20: Tagesbewegung -15% (Ereignis oder Datenfehler pruefen)",
+    "2026-11-23: Tagesbewegung +18% (Ereignis oder Datenfehler pruefen)",
+    "2026-11-30: Tagesbewegung +18% (Ereignis oder Datenfehler pruefen)",
+    "2026-12-01: Tagesbewegung +18% (Ereignis oder Datenfehler pruefen)"
+   ]
+  },
+  "GEV": {
+   "status": "ok",
+   "bars": 682,
+   "first": "2024-03-27",
+   "last": "2026-12-14",
+   "warnings": []
+  },
+  "^GSPC": {
+   "status": "ok",
+   "bars": 1254,
+   "first": "2021-12-15",
+   "last": "2026-12-14",
+   "warnings": []
+  },
+  "^NDX": {
+   "status": "ok",
+   "bars": 1254,
+   "first": "2021-12-15",
+   "last": "2026-12-14",
+   "warnings": []
+  },
+  "^GDAXI": {
+   "status": "ok",
+   "bars": 1275,
+   "first": "2021-12-15",
+   "last": "2026-12-15",
+   "warnings": []
+  },
+  "^STOXX50E": {
+   "status": "ok",
+   "bars": 1257,
+   "first": "2021-12-15",
+   "last": "2026-12-15",
+   "warnings": []
+  },
+  "^VIX": {
+   "status": "ok",
+   "bars": 1258,
+   "first": "2021-12-15",
+   "last": "2026-12-15",
+   "warnings": [
+    "2026-11-05: Tagesbewegung +70% (Ereignis oder Datenfehler pruefen)",
+    "2026-11-09: Tagesbewegung -22% (Ereignis oder Datenfehler pruefen)",
+    "2026-11-16: Tagesbewegung +19% (Ereignis oder Datenfehler pruefen)",
+    "2026-11-19: Tagesbewegung +16% (Ereignis oder Datenfehler pruefen)",
+    "2026-11-20: Tagesbewegung +26% (Ereignis oder Datenfehler pruefen)",
+    "2026-11-23: Tagesbewegung -26% (Ereignis oder Datenfehler pruefen)",
+    "2026-12-04: Tagesbewegung +17% (Ereignis oder Datenfehler pruefen)",
+    "2026-12-10: Tagesbewegung +27% (Ereignis oder Datenfehler pruefen)"
+   ]
+  },
+  "^TNX": {
+   "status": "ok",
+   "bars": 1255,
+   "first": "2021-12-15",
+   "last": "2026-12-15",
+   "warnings": []
+  },
+  "GC=F": {
+   "status": "ok",
+   "bars": 1258,
+   "first": "2021-12-15",
+   "last": "2026-12-15",
+   "warnings": []
   },
   "SPY": {
    "status": "ok",
-   "bars": 500,
-   "first": "2024-12-16",
-   "last": "2026-12-14"
+   "bars": 1254,
+   "first": "2021-12-15",
+   "last": "2026-12-14",
+   "warnings": []
   },
   "RSP": {
    "status": "ok",
-   "bars": 500,
-   "first": "2024-12-16",
-   "last": "2026-12-14"
+   "bars": 1254,
+   "first": "2021-12-15",
+   "last": "2026-12-14",
+   "warnings": []
   },
   "IWM": {
    "status": "ok",
-   "bars": 500,
-   "first": "2024-12-16",
-   "last": "2026-12-14"
+   "bars": 1254,
+   "first": "2021-12-15",
+   "last": "2026-12-14",
+   "warnings": []
   },
   "HYG": {
    "status": "ok",
-   "bars": 500,
-   "first": "2024-12-16",
-   "last": "2026-12-14"
+   "bars": 1254,
+   "first": "2021-12-15",
+   "last": "2026-12-14",
+   "warnings": []
   },
   "LQD": {
    "status": "ok",
-   "bars": 500,
-   "first": "2024-12-16",
-   "last": "2026-12-14"
+   "bars": 1254,
+   "first": "2021-12-15",
+   "last": "2026-12-14",
+   "warnings": []
   },
   "TLT": {
    "status": "ok",
-   "bars": 500,
-   "first": "2024-12-16",
-   "last": "2026-12-14"
+   "bars": 1254,
+   "first": "2021-12-15",
+   "last": "2026-12-14",
+   "warnings": []
   },
   "XLY": {
    "status": "ok",
-   "bars": 500,
-   "first": "2024-12-16",
-   "last": "2026-12-14"
+   "bars": 1254,
+   "first": "2021-12-15",
+   "last": "2026-12-14",
+   "warnings": []
   },
   "XLP": {
    "status": "ok",
-   "bars": 500,
-   "first": "2024-12-16",
-   "last": "2026-12-14"
-  },
-  "TQQQ": {
-   "status": "ok",
-   "bars": 500,
-   "first": "2024-12-16",
-   "last": "2026-12-14"
-  },
-  "BTC-USD": {
-   "status": "ok",
-   "bars": 731,
-   "first": "2024-12-15",
-   "last": "2026-12-15"
-  },
-  "EURUSD=X": {
-   "status": "ok",
-   "bars": 517,
-   "first": "2024-12-16",
-   "last": "2026-12-15"
+   "bars": 1254,
+   "first": "2021-12-15",
+   "last": "2026-12-14",
+   "warnings": []
   },
   "SXR8.DE": {
    "status": "ok",
-   "bars": 504,
-   "first": "2024-12-16",
-   "last": "2026-12-15"
+   "bars": 1273,
+   "first": "2021-12-15",
+   "last": "2026-12-15",
+   "warnings": []
   },
   "NVD.DE": {
    "status": "ok",
-   "bars": 506,
-   "first": "2024-12-16",
-   "last": "2026-12-15"
+   "bars": 1275,
+   "first": "2021-12-15",
+   "last": "2026-12-15",
+   "warnings": [
+    "2026-11-23: Tagesbewegung +22% (Ereignis oder Datenfehler pruefen)"
+   ]
   },
   "FB2A.DE": {
    "status": "ok",
-   "bars": 506,
-   "first": "2024-12-16",
-   "last": "2026-12-15"
-  },
-  "3QQQ.DE": {
-   "status": "empty",
-   "bars": 0
-  },
-  "BTC-EUR": {
-   "status": "ok",
-   "bars": 731,
-   "first": "2024-12-15",
-   "last": "2026-12-15"
+   "bars": 1275,
+   "first": "2021-12-15",
+   "last": "2026-12-15",
+   "warnings": []
   },
   "QQQ3.MI": {
    "status": "ok",
-   "bars": 504,
-   "first": "2024-12-16",
-   "last": "2026-12-15"
+   "bars": 1270,
+   "first": "2021-12-15",
+   "last": "2026-12-15",
+   "warnings": [
+    "2026-11-20: Tagesbewegung -16% (Ereignis oder Datenfehler pruefen)"
+   ]
+  },
+  "TQQQ": {
+   "status": "ok",
+   "bars": 1254,
+   "first": "2021-12-15",
+   "last": "2026-12-14",
+   "warnings": [
+    "2026-11-05: Tagesbewegung -19% (Ereignis oder Datenfehler pruefen)",
+    "2026-11-20: Tagesbewegung -16% (Ereignis oder Datenfehler pruefen)",
+    "2026-11-23: Tagesbewegung +19% (Ereignis oder Datenfehler pruefen)"
+   ]
+  },
+  "BTC-EUR": {
+   "status": "ok",
+   "bars": 1827,
+   "first": "2021-12-15",
+   "last": "2026-12-15",
+   "warnings": []
+  },
+  "BTC-USD": {
+   "status": "ok",
+   "bars": 1827,
+   "first": "2021-12-15",
+   "last": "2026-12-15",
+   "warnings": []
+  },
+  "EURUSD=X": {
+   "status": "ok",
+   "bars": 1300,
+   "first": "2021-12-15",
+   "last": "2026-12-15",
+   "warnings": []
   }
  }
 }
