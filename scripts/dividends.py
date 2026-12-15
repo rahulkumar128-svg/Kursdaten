@@ -43,7 +43,8 @@ def fetch_one(t: str) -> dict:
         pass
     if not nxt and info.get("exDividendDate"):
         nxt = datetime.fromtimestamp(int(info["exDividendDate"]), tz=timezone.utc).strftime("%Y-%m-%d")
-    return {"div": div, "px": px, "name": info.get("shortName") or info.get("longName") or t,
+    name = " ".join(str(info.get("shortName") or info.get("longName") or t).split())
+    return {"div": div, "px": px, "name": name,
             "currency": info.get("currency", ""), "payout": info.get("payoutRatio"),
             "next_ex": nxt, "sector": info.get("sector", "")}
 
