@@ -7,6 +7,7 @@
 #   makro   -> Makro-Score (alle acht werden gebraucht, nicht entfernen)
 #   etf / krypto -> Kurse + Signale
 #   fx      -> Wechselkurse (EURUSD=X wird fuer Euro-Umrechnung gebraucht)
+#   dividende -> nur Dividenden-Radar (reports/dividenden.md); die Aktien aus [aktien] werden dort auch geprueft
 
 [aktien]
 NVDA
@@ -60,3 +61,67 @@ BTC-USD
 
 [fx]
 EURUSD=X
+
+[dividende]
+# Deutschland
+ALV.DE     # Allianz
+MUV2.DE    # Munich Re
+HNR1.DE    # Hannover Rueck
+TLX.DE     # Talanx
+BAS.DE     # BASF
+BMW.DE
+MBG.DE     # Mercedes-Benz
+VOW3.DE    # Volkswagen
+PAH3.DE    # Porsche SE
+DTE.DE     # Deutsche Telekom
+EOAN.DE    # E.ON
+DHL.DE
+SIE.DE     # Siemens
+DB1.DE     # Deutsche Boerse
+HEN3.DE    # Henkel
+VNA.DE     # Vonovia
+FNTN.DE    # freenet
+HLAG.DE    # Hapag-Lloyd
+# Europa
+ENI.MI
+ENEL.MI
+ISP.MI     # Intesa Sanpaolo
+UCG.MI     # UniCredit
+SAN.MC     # Santander
+IBE.MC     # Iberdrola
+TTE.PA     # TotalEnergies
+BNP.PA
+CS.PA      # AXA
+ORA.PA     # Orange
+INGA.AS    # ING
+NN.AS      # NN Group
+# USA
+T          # AT&T
+VZ         # Verizon
+MO         # Altria
+PM         # Philip Morris
+PEP
+PG
+JNJ
+ABBV
+PFE
+MRK
+XOM
+CVX
+IBM
+JPM
+BAC
+WFC
+KMI        # Kinder Morgan
+OKE        # ONEOK
+EPD        # Enterprise Products
+ENB        # Enbridge
+BTI        # British American Tobacco (ADR)
+UPS
+HD
+CSCO
+TXN
+LYB        # LyondellBasell
+O          # Realty Income (monatlich)
+MAIN       # Main Street Capital (monatlich)
+ARCC       # Ares Capital

@@ -32,6 +32,9 @@ jobs:
         run: python3 scripts/update.py
       - name: Signale und Berichte berechnen
         run: python3 scripts/signals.py
+      - name: Dividenden-Radar
+        continue-on-error: true
+        run: python3 scripts/dividends.py
       - name: Committen
         run: |
           git config user.name "github-actions[bot]"

@@ -12,6 +12,8 @@ Enthaelt nur oeffentliche Marktdaten, keine Depotdaten. Keine Anlageberatung, Da
    ohne Bestand, Abstand zum 52-Wochen-Hoch, Bewertung und Analystenziel und schreibt:
    - `reports/daily.md`: Tagesbericht (Kauf-/Verkaufssignale, Signalwechsel, Maerkte, Makro, Ruecksetzer-Kandidaten, Termine)
    - `reports/weekly.md`: Wochenbericht (Woche in Kuerze, Makro jetzt vs. Vorwoche, Signalwechsel, Gewinner/Verlierer)
+   - `reports/dividenden.md`: Dividenden-Radar (Ex-Tage der naechsten 30 Tage, Hoehe je Zahlung, wie schnell der
+     Kursabschlag frueher aufgeholt war; Universum: `[dividende]` und `[aktien]` in `tickers.txt`)
    - `reports/signals.csv` und `reports/signal_history.csv` (Verlauf, ca. 1 Jahr)
 
 Zeitplan: Mo-Fr 22:41 UTC, dazu ein Nachholtermin Di-Sa 05:41 UTC, falls GitHub den Abendlauf verschleppt.
