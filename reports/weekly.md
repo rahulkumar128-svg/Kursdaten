@@ -1,26 +1,26 @@
-# Wochenbericht bis 2026-12-14
-Stand: 2026-12-16 09:58 UTC. _Regelbasierte Auswertung von Schlusskursen. Keine Prognose, keine Anlageberatung._
+# Wochenbericht bis 2026-12-15
+Stand: 2026-12-16 15:00 UTC. _Regelbasierte Auswertung von Schlusskursen. Keine Prognose, keine Anlageberatung._
 
 ## Die Woche in 5 Punkten
-- VIX bei 24: erhoehte Nervositaet.
-- US-Rendite 10J faellt um 14 bp: Rueckenwind fuer Wachstumsaktien.
+- VIX bei 25: erhoehte Nervositaet.
+- US-Rendite 10J faellt um 16 bp: Rueckenwind fuer Wachstumsaktien.
 - Makro-Score +0 (neutral, Phase: Uebergangsphase), vorher +1: Stimmung hat sich verschlechtert.
 - Breite der Watchlist: 7 von 18 Aktien ueber ihrer 200-Tage-Linie.
-- Bester Wert: AVGO +12,2 %, schwaechster: NET -14,0 %.
-- Kaufsignale aktuell: keine; Signalwechsel in der Woche: 9.
+- Bester Wert: AVGO +12,1 %, schwaechster: TTWO -12,5 %.
+- Kaufsignale aktuell: keine; Signalwechsel in der Woche: 11.
 
 ## Maerkte
 | Markt | Stand | Woche | 1M | 3M | YTD |
 |---|---|---|---|---|---|
-| S&P 500 | 6.984,58 | -3,3 % | -8,0 % | -7,9 % | +2,0 % |
-| Nasdaq 100 | 25.951,63 | -1,9 % | -8,3 % | -10,3 % | +2,8 % |
-| DAX | 24.961,09 | -3,1 % | -6,2 % | -2,9 % | +1,9 % |
-| Euro Stoxx 50 | 5.971,33 | -3,3 % | -5,9 % | -5,6 % | +3,0 % |
-| VIX (Angst) | 24,21 | +10,9 % | +5,7 % | +56,8 % | +61,9 % |
-| US-Rendite 10J | 4.86 % | -14 bp | -24 bp | -14 bp | +70 bp |
-| Gold | 3.679,90 | -3,2 % | -4,5 % | -16,4 % | -15,2 % |
-| Bitcoin (EUR) | 40.857,70 | -6,1 % | -25,8 % | -43,9 % | -45,2 % |
-| EUR/USD | 1,07 | -1,3 % | -2,5 % | -6,6 % | -8,7 % |
+| S&P 500 | 6.893,46 | -5,0 % | -8,8 % | -8,7 % | +0,7 % |
+| Nasdaq 100 | 25.728,48 | -3,6 % | -7,9 % | -11,1 % | +1,9 % |
+| DAX | 25.141,77 | -2,4 % | -5,5 % | -2,2 % | +2,7 % |
+| Euro Stoxx 50 | 6.008,30 | -2,7 % | -5,4 % | -5,0 % | +3,7 % |
+| VIX (Angst) | 25,40 | +16,4 % | +10,9 % | +64,5 % | +69,9 % |
+| US-Rendite 10J | 4.84 % | -16 bp | -31 bp | -17 bp | +68 bp |
+| Gold | 3.738,10 | -1,6 % | -3,8 % | -14,8 % | -13,9 % |
+| Bitcoin (EUR) | 40.550,53 | -6,8 % | -26,3 % | -44,3 % | -45,6 % |
+| EUR/USD | 1,07 | -1,2 % | -2,6 % | -6,3 % | -8,5 % |
 
 ## Makro: jetzt vs. vor einer Woche
 **+0 – neutral** (Phase: Uebergangsphase). Vergleichswert: +1
@@ -34,85 +34,85 @@ Stand: 2026-12-16 09:58 UTC. _Regelbasierte Auswertung von Schlusskursen. Keine 
 | Zyklisch vs. defensiv | XLY/XLP | ▼ negativ | ▼ negativ |
 
 ## Signalwechsel der Woche
-- **APP**: BEOBACHTEN → **WARTEN (nicht hinterherlaufen)**
+- **ASML**: MEIDEN → **BEOBACHTEN**
 - **AVGO**: MEIDEN → **BEOBACHTEN**
 - **BE**: BEOBACHTEN → **MEIDEN**
+- **GEV**: BEOBACHTEN → **MEIDEN**
 - **GOOGL**: BEOBACHTEN → **MEIDEN**
-- **NOW**: MEIDEN → **BEOBACHTEN**
+- **QQQ3.MI**: BEOBACHTEN → **MEIDEN**
 - **SPOT**: WARTEN (nicht hinterherlaufen) → **BEOBACHTEN**
 - **TDY**: WARTEN (nicht hinterherlaufen) → **BEOBACHTEN**
+- **TQQQ**: BEOBACHTEN → **MEIDEN**
 - **TSM**: BEOBACHTEN → **MEIDEN**
 - **TTWO**: WARTEN (nicht hinterherlaufen) → **MEIDEN**
 
 ## Gewinner & Verlierer der Woche
 | Aktie | Woche | 1M | Signal |
 |---|---|---|---|
-| AVGO | +12,2 % | -4,5 % | BEOBACHTEN |
-| SHOP | +11,7 % | +11,9 % | WARTEN (nicht hinterherlaufen) |
-| APP | +11,0 % | +9,7 % | WARTEN (nicht hinterherlaufen) |
-| MU | +9,1 % | -7,4 % | BEOBACHTEN |
-| RKLB | +4,5 % | -11,2 % | BEOBACHTEN |
-| META | +1,4 % | +5,8 % | WARTEN (nicht hinterherlaufen) |
-| MRVL | +0,5 % | -10,3 % | MEIDEN |
-| TDY | -0,4 % | -0,1 % | BEOBACHTEN |
-| PLTR | -0,9 % | +2,5 % | WARTEN (nicht hinterherlaufen) |
-| ARM | -1,3 % | -24,0 % | MEIDEN |
-| TSLA | -1,5 % | -8,8 % | MEIDEN |
-| SOFI | -1,9 % | -20,3 % | MEIDEN |
-| ZBH | -2,6 % | +1,7 % | BEOBACHTEN |
-| KO | -3,0 % | -3,6 % | BEOBACHTEN |
-| HOOD | -3,1 % | -17,7 % | MEIDEN |
-| SPOT | -3,1 % | +3,5 % | BEOBACHTEN |
-| GEV | -3,8 % | -14,0 % | MEIDEN |
-| COIN | -3,9 % | -27,5 % | MEIDEN |
-| ON | -4,6 % | -17,3 % | MEIDEN |
-| ASML | -4,6 % | -15,1 % | MEIDEN |
-| AMD | -4,7 % | -30,2 % | MEIDEN |
-| AAPL | -4,8 % | -6,3 % | BEOBACHTEN |
-| TSM | -4,9 % | -20,0 % | MEIDEN |
-| NVDA | -5,5 % | -25,5 % | MEIDEN |
-| UBER | -5,7 % | -12,9 % | MEIDEN |
-| NOW | -6,6 % | -22,5 % | BEOBACHTEN |
-| GOOGL | -7,4 % | -10,7 % | MEIDEN |
-| CRWD | -7,4 % | -1,1 % | BEOBACHTEN |
-| SMCI | -8,1 % | -21,5 % | MEIDEN |
-| IONQ | -9,0 % | -8,0 % | BEOBACHTEN |
-| TTWO | -9,4 % | -7,4 % | MEIDEN |
-| BE | -9,5 % | -12,5 % | MEIDEN |
-| NET | -14,0 % | -2,2 % | BEOBACHTEN |
+| AVGO | +12,1 % | +0,8 % | BEOBACHTEN |
+| MU | +11,7 % | -4,5 % | BEOBACHTEN |
+| SHOP | +11,7 % | +14,6 % | WARTEN (nicht hinterherlaufen) |
+| ARM | +2,0 % | -17,9 % | BEOBACHTEN |
+| MRVL | +1,6 % | -4,8 % | BEOBACHTEN |
+| TSLA | +0,4 % | -6,2 % | MEIDEN |
+| APP | -0,2 % | +5,7 % | BEOBACHTEN |
+| RKLB | -0,2 % | -7,3 % | BEOBACHTEN |
+| META | -0,4 % | +2,6 % | WARTEN (nicht hinterherlaufen) |
+| AMD | -0,8 % | -22,1 % | MEIDEN |
+| TDY | -2,4 % | -0,4 % | BEOBACHTEN |
+| ZBH | -2,5 % | +1,4 % | BEOBACHTEN |
+| ON | -2,6 % | -14,7 % | MEIDEN |
+| PLTR | -3,5 % | +5,9 % | WARTEN (nicht hinterherlaufen) |
+| KO | -3,8 % | -5,4 % | BEOBACHTEN |
+| IONQ | -4,2 % | +3,0 % | BEOBACHTEN |
+| ASML | -4,3 % | -14,9 % | BEOBACHTEN |
+| GEV | -4,5 % | -12,1 % | MEIDEN |
+| SPOT | -5,2 % | +0,0 % | BEOBACHTEN |
+| SMCI | -5,6 % | -21,5 % | MEIDEN |
+| BE | -5,6 % | -7,2 % | MEIDEN |
+| TSM | -5,7 % | -20,1 % | MEIDEN |
+| AAPL | -7,4 % | -8,0 % | BEOBACHTEN |
+| UBER | -7,6 % | -17,3 % | MEIDEN |
+| GOOGL | -7,7 % | -11,2 % | MEIDEN |
+| HOOD | -7,9 % | -17,9 % | MEIDEN |
+| SOFI | -8,0 % | -21,9 % | MEIDEN |
+| NVDA | -8,2 % | -26,7 % | MEIDEN |
+| COIN | -8,5 % | -29,3 % | MEIDEN |
+| NET | -8,6 % | +12,3 % | BEOBACHTEN |
+| CRWD | -9,9 % | +2,3 % | BEOBACHTEN |
+| NOW | -10,3 % | -24,4 % | MEIDEN |
+| TTWO | -12,5 % | -8,8 % | MEIDEN |
 
 ## Ruecksetzer-Kandidaten
 Aktien mit mehr als 15 % Abstand zum 52-Wochen-Hoch. Ein Kaufsignal braucht **2 Rebound-Zeichen** (RSI-Wende, MACD-Nulldurchgang, Rueckeroberung EMA20, TRIX-Kreuz).
 
 | Aktie | vom Hoch | Rebound-Zeichen | welche | Warnzeichen | KGV fwd | Ziel-Potenzial | Quartalszahlen |
 |---|---|---|---|---|---|---|---|
-| ARM | -65 % | 0/2 | – | Abwaertstrend (Kurs<EMA50<EMA200); RSI schwach und fallend; MACD-Schwung laesst nach | 50,6 | +76 % | 2027-02-03 |
-| COIN | -65 % | 1/2 | TRIX-Kaufkreuz | Abwaertstrend (Kurs<EMA50<EMA200); RSI schwach und fallend; MACD-Schwung laesst nach | 36,3 | +85 % | 2027-02-11 |
-| RKLB | -62 % | 1/2 | Kurs zurueck ueber EMA20 | Abwaertstrend (Kurs<EMA50<EMA200); MACD-Schwung laesst nach | 796,6 | +59 % | 2027-02-25 |
-| IONQ | -61 % | 0/2 | – | Abwaertstrend (Kurs<EMA50<EMA200); MACD-Schwung laesst nach | -20,9 | +88 % | 2027-02-24 |
-| SMCI | -58 % | 0/2 | – | Abwaertstrend (Kurs<EMA50<EMA200); RSI schwach und fallend; MACD-Schwung laesst nach | 3,0 | +106 % | 2027-02-02 |
-| SOFI | -57 % | 0/2 | – | Abwaertstrend (Kurs<EMA50<EMA200); MACD faellt weiter; TRIX negativ; RSI schwach und fallend | 13,4 | +64 % | 2027-01-29 |
-| NOW | -55 % | 1/2 | RSI dreht aus ueberverkauft | Abwaertstrend (Kurs<EMA50<EMA200); MACD-Schwung laesst nach | 16,1 | +92 % | 2027-01-27 |
-| ON | -54 % | 0/2 | – | Abwaertstrend (Kurs<EMA50<EMA200); MACD faellt weiter; TRIX negativ; RSI schwach und fallend | 12,8 | +54 % | 2027-02-08 |
-| MRVL | -53 % | 0/2 | – | Abwaertstrend (Kurs<EMA50<EMA200); RSI schwach und fallend; MACD-Schwung laesst nach | 17,2 | +73 % | 2027-03-04 |
-| BE | -49 % | 0/2 | – | Abwaertstrend (Kurs<EMA50<EMA200); MACD faellt weiter | 33,3 | +58 % | 2027-02-04 |
-| NVDA | -48 % | 0/2 | – | Abwaertstrend (Kurs<EMA50<EMA200); MACD faellt weiter; TRIX negativ; RSI schwach und fallend | 7,2 | +88 % | 2027-02-24 |
-| HOOD | -46 % | 0/2 | – | Abwaertstrend (Kurs<EMA50<EMA200); RSI schwach und fallend; MACD-Schwung laesst nach | 19,6 | +78 % | 2027-02-10 |
-| APP | -41 % | 0/2 | – | MACD-Schwung laesst nach | 20,6 | +10 % | 2027-02-10 |
-| GEV | -40 % | 0/2 | – | Abwaertstrend (Kurs<EMA50<EMA200); MACD faellt weiter | 26,6 | +59 % | 2027-01-27 |
-| MU | -39 % | 1/2 | Kurs zurueck ueber EMA20 | – | 3,6 | +89 % | 2026-12-17 |
-| AMD | -37 % | 0/2 | – | MACD faellt weiter; TRIX negativ; RSI schwach und fallend | 23,6 | +57 % | 2027-02-02 |
-| ASML | -36 % | 0/2 | – | Abwaertstrend (Kurs<EMA50<EMA200); RSI schwach und fallend; MACD-Schwung laesst nach | 19,9 | +55 % | 2027-01-27 |
-| GOOGL | -34 % | 0/2 | – | Abwaertstrend (Kurs<EMA50<EMA200); MACD faellt weiter; RSI schwach und fallend | 17,0 | +47 % | 2027-02-03 |
-| TSM | -33 % | 0/2 | – | Abwaertstrend (Kurs<EMA50<EMA200); MACD faellt weiter; TRIX negativ; RSI schwach und fallend | 13,6 | +83 % | 2027-01-14 |
-| UBER | -31 % | 0/2 | – | Abwaertstrend (Kurs<EMA50<EMA200); TRIX negativ; RSI schwach und fallend | 13,1 | +59 % | 2027-02-03 |
-| AVGO | -27 % | 1/2 | Kurs zurueck ueber EMA20 | – | 11,4 | +44 % | 2027-03-03 |
-| TSLA | -26 % | 0/2 | – | Abwaertstrend (Kurs<EMA50<EMA200) | 169,1 | +12 % | 2027-01-27 |
-| NET | -19 % | 0/2 | – | MACD faellt weiter | 183,8 | +18 % | 2027-02-09 |
-| TTWO | -19 % | 0/2 | – | MACD faellt weiter; RSI schwach und fallend | 19,9 | +38 % | 2027-02-09 |
-| CRWD | -18 % | 0/2 | – | MACD faellt weiter | 139,7 | +13 % | 2027-03-02 |
-| PLTR | -16 % | 0/2 | – | MACD-Schwung laesst nach | 69,9 | +27 % | 2027-02-01 |
-| META | -15 % | 0/2 | – | MACD-Schwung laesst nach | 18,5 | +28 % | 2027-01-27 |
+| COIN | -65 % | 0/2 | – | Abwaertstrend (Kurs<EMA50<EMA200); RSI schwach und fallend; MACD-Schwung laesst nach | 35,1 | +94 % | 2027-02-11 |
+| ARM | -64 % | 0/2 | – | Abwaertstrend (Kurs<EMA50<EMA200) | 54,1 | +71 % | 2027-02-03 |
+| RKLB | -62 % | 0/2 | – | Abwaertstrend (Kurs<EMA50<EMA200); MACD-Schwung laesst nach | 733,7 | +58 % | 2027-02-25 |
+| SOFI | -59 % | 0/2 | – | Abwaertstrend (Kurs<EMA50<EMA200); MACD faellt weiter; TRIX negativ; RSI schwach und fallend | 13,3 | +70 % | 2027-01-29 |
+| IONQ | -59 % | 1/2 | Kurs zurueck ueber EMA20 | Abwaertstrend (Kurs<EMA50<EMA200); MACD-Schwung laesst nach | -20,4 | +80 % | 2027-02-24 |
+| SMCI | -58 % | 0/2 | – | Abwaertstrend (Kurs<EMA50<EMA200); RSI schwach und fallend; MACD-Schwung laesst nach | 3,2 | +107 % | 2027-02-02 |
+| ON | -55 % | 0/2 | – | Abwaertstrend (Kurs<EMA50<EMA200); MACD faellt weiter; TRIX negativ; RSI schwach und fallend | 13,5 | +55 % | 2027-02-08 |
+| MRVL | -53 % | 0/2 | – | Abwaertstrend (Kurs<EMA50<EMA200); MACD-Schwung laesst nach | 17,7 | +71 % | 2027-03-04 |
+| NOW | -51 % | 0/2 | – | Abwaertstrend (Kurs<EMA50<EMA200); RSI schwach und fallend | 15,7 | +94 % | 2027-01-27 |
+| NVDA | -50 % | 0/2 | – | Abwaertstrend (Kurs<EMA50<EMA200); MACD faellt weiter; TRIX negativ; RSI schwach und fallend | 7,3 | +95 % | 2027-02-24 |
+| HOOD | -49 % | 0/2 | – | Abwaertstrend (Kurs<EMA50<EMA200); RSI schwach und fallend; MACD-Schwung laesst nach | 19,5 | +87 % | 2027-02-10 |
+| BE | -48 % | 0/2 | – | Abwaertstrend (Kurs<EMA50<EMA200); MACD faellt weiter | 34,6 | +56 % | 2027-02-04 |
+| APP | -41 % | 0/2 | – | MACD faellt weiter | 21,2 | +10 % | 2027-02-10 |
+| GEV | -40 % | 0/2 | – | Abwaertstrend (Kurs<EMA50<EMA200) | 28,2 | +58 % | 2027-01-27 |
+| MU | -39 % | 1/2 | Kurs zurueck ueber EMA20 | MACD-Schwung laesst nach | 3,9 | +88 % | 2026-12-17 |
+| AMD | -36 % | 0/2 | – | TRIX negativ | 24,5 | +55 % | 2027-02-02 |
+| ASML | -36 % | 0/2 | – | Abwaertstrend (Kurs<EMA50<EMA200); MACD-Schwung laesst nach | 20,7 | +55 % | 2027-01-27 |
+| GOOGL | -35 % | 0/2 | – | Abwaertstrend (Kurs<EMA50<EMA200); MACD faellt weiter; RSI schwach und fallend | 16,9 | +49 % | 2027-02-03 |
+| TSM | -34 % | 0/2 | – | Abwaertstrend (Kurs<EMA50<EMA200); MACD faellt weiter; TRIX negativ; RSI schwach und fallend | 14,0 | +87 % | 2027-01-14 |
+| UBER | -34 % | 0/2 | – | Abwaertstrend (Kurs<EMA50<EMA200); MACD faellt weiter; TRIX negativ; RSI schwach und fallend | 12,8 | +66 % | 2027-02-03 |
+| AVGO | -27 % | 1/2 | Kurs zurueck ueber EMA20 | – | 11,7 | +43 % | 2027-03-03 |
+| TSLA | -25 % | 0/2 | – | Abwaertstrend (Kurs<EMA50<EMA200); TRIX negativ | 167,6 | +11 % | 2027-01-27 |
+| TTWO | -20 % | 0/2 | – | MACD faellt weiter; RSI schwach und fallend | 19,4 | +40 % | 2027-02-09 |
+| CRWD | -17 % | 0/2 | – | MACD faellt weiter | 140,9 | +11 % | 2027-03-02 |
+| META | -15 % | 0/2 | – | MACD-Schwung laesst nach | 18,7 | +28 % | 2027-01-27 |
 
 ## Termine naechste 2 Wochen
 - 2026-12-17: MU
@@ -120,36 +120,36 @@ Aktien mit mehr als 15 % Abstand zum 52-Wochen-Hoch. Ein Kaufsignal braucht **2 
 ## Gesamtuebersicht
 | Aktie | Kurs | 1W | YTD | vom 52W-Hoch | RSI | Score T/M/Mk = Σ | Signal (ohne Bestand) | Signal (im Bestand) | KGV fwd | Ziel-Potenzial |
 |---|---|---|---|---|---|---|---|---|---|---|
-| APP | 431,93 | +11,0 % | -36 % | -41 % | 61 | +1/+2/+0 = +3 | WARTEN (nicht hinterherlaufen) | HALTEN (Zyklus laeuft) | 20,6 | +10 % |
-| PLTR | 175,89 | -0,9 % | -1 % | -16 % | 50 | +2/+1/+0 = +3 | WARTEN (nicht hinterherlaufen) | HALTEN (Zyklus laeuft) | 69,9 | +27 % |
-| SHOP | 164,23 | +11,7 % | +2 % | -8 % | 63 | +1/+2/+0 = +3 | WARTEN (nicht hinterherlaufen) | GEWINNE SICHERN | 68,3 | +8 % |
-| META | 659,14 | +1,4 % | +0 % | -15 % | 55 | +1/+1/+0 = +2 | WARTEN (nicht hinterherlaufen) | HALTEN (Zyklus laeuft) | 18,5 | +28 % |
-| MU | 739,65 | +9,1 % | +159 % | -39 % | 50 | +0/+1/+0 = +1 | BEOBACHTEN | HALTEN / BEOBACHTEN | 3,6 | +89 % |
-| AVGO | 348,12 | +12,2 % | +1 % | -27 % | 56 | -1/+2/+0 = +1 | BEOBACHTEN | HALTEN / BEOBACHTEN | 11,4 | +44 % |
-| NET | 311,54 | -14,0 % | +58 % | -19 % | 47 | +1/+0/+0 = +1 | BEOBACHTEN | HALTEN / BEOBACHTEN | 183,8 | +18 % |
-| CRWD | 227,34 | -7,4 % | +94 % | -18 % | 46 | +1/+0/+0 = +1 | BEOBACHTEN | HALTEN / BEOBACHTEN | 139,7 | +13 % |
-| TDY | 647,15 | -0,4 % | +27 % | -6 % | 50 | +1/+0/+0 = +1 | BEOBACHTEN | HALTEN / BEOBACHTEN | 23,1 | +19 % |
-| ZBH | 106,33 | -2,6 % | +19 % | -4 % | 53 | +2/-1/+0 = +1 | BEOBACHTEN | HALTEN / BEOBACHTEN | 11,7 | +11 % |
-| RKLB | 56,92 | +4,5 % | -18 % | -62 % | 52 | -1/+1/+0 = +0 | BEOBACHTEN | HALTEN / BEOBACHTEN | 796,6 | +59 % |
-| SPOT | 619,63 | -3,1 % | +7 % | -4 % | 53 | +1/-1/+0 = +0 | BEOBACHTEN | HALTEN / BEOBACHTEN | 35,6 | +3 % |
-| IONQ | 28,40 | -9,0 % | -37 % | -61 % | 48 | -2/+1/+0 = -1 | BEOBACHTEN | HALTEN / BEOBACHTEN | -20,9 | +88 % |
-| TTWO | 210,15 | -9,4 % | -18 % | -19 % | 43 | +0/-1/+0 = -1 | MEIDEN | AUSSTIEG | 19,9 | +38 % |
-| AAPL | 332,67 | -4,8 % | +23 % | -7 % | 36 | +1/-2/+0 = -1 | BEOBACHTEN | HALTEN / BEOBACHTEN | 31,0 | +5 % |
-| KO | 93,43 | -3,0 % | +37 % | -6 % | 42 | +1/-2/+0 = -1 | BEOBACHTEN | HALTEN / BEOBACHTEN | 26,4 | +8 % |
-| ARM | 151,90 | -1,3 % | +39 % | -65 % | 39 | -2/+0/+0 = -2 | MEIDEN | AUSSTIEG | 50,6 | +76 % |
-| COIN | 94,69 | -3,9 % | -58 % | -65 % | 35 | -2/+0/+0 = -2 | MEIDEN | AUSSTIEG | 36,3 | +85 % |
-| SMCI | 21,20 | -8,1 % | -28 % | -58 % | 36 | -2/+0/+0 = -2 | MEIDEN | AUSSTIEG | 3,0 | +106 % |
-| NOW | 77,99 | -6,6 % | -49 % | -55 % | 27 | -2/+0/+0 = -2 | BEOBACHTEN | HALTEN / BEOBACHTEN | 16,1 | +92 % |
-| MRVL | 147,51 | +0,5 % | +74 % | -53 % | 44 | -2/+0/+0 = -2 | MEIDEN | AUSSTIEG | 17,2 | +73 % |
-| HOOD | 66,95 | -3,1 % | -41 % | -46 % | 39 | -2/+0/+0 = -2 | MEIDEN | AUSSTIEG | 19,6 | +78 % |
-| ASML | 1.271,57 | -4,6 % | +20 % | -36 % | 40 | -2/+0/+0 = -2 | MEIDEN | AUSSTIEG | 19,9 | +55 % |
-| AMD | 408,50 | -4,7 % | +91 % | -37 % | 42 | -1/-2/+0 = -3 | MEIDEN | AUSSTIEG | 23,6 | +57 % |
-| SOFI | 12,45 | -1,9 % | -52 % | -57 % | 36 | -2/-2/+0 = -4 | MEIDEN | AUSSTIEG | 13,4 | +64 % |
-| ON | 61,00 | -4,6 % | +13 % | -54 % | 42 | -2/-2/+0 = -4 | MEIDEN | AUSSTIEG | 12,8 | +54 % |
-| BE | 176,65 | -9,5 % | +103 % | -49 % | 44 | -2/-2/+0 = -4 | MEIDEN | AUSSTIEG | 33,3 | +58 % |
-| NVDA | 123,62 | -5,5 % | -33 % | -48 % | 31 | -2/-2/+0 = -4 | MEIDEN | AUSSTIEG | 7,2 | +88 % |
-| GEV | 703,58 | -3,8 % | +8 % | -40 % | 40 | -2/-2/+0 = -4 | MEIDEN | AUSSTIEG | 26,6 | +59 % |
-| GOOGL | 266,59 | -7,4 % | -15 % | -34 % | 36 | -2/-2/+0 = -4 | MEIDEN | AUSSTIEG | 17,0 | +47 % |
-| TSM | 323,20 | -4,9 % | +8 % | -33 % | 38 | -2/-2/+0 = -4 | MEIDEN | AUSSTIEG | 13,6 | +83 % |
-| UBER | 60,23 | -5,7 % | -26 % | -31 % | 28 | -2/-2/+0 = -4 | MEIDEN | AUSSTIEG | 13,1 | +59 % |
-| TSLA | 362,57 | -1,5 % | -19 % | -26 % | 44 | -2/-2/+0 = -4 | MEIDEN | HALTEN (unter Beobachtung) | 169,1 | +12 % |
+| PLTR | 177,96 | -3,5 % | +0 % | -15 % | 52 | +2/+2/+0 = +4 | WARTEN (nicht hinterherlaufen) | HALTEN (Zyklus laeuft) | 69,7 | +25 % |
+| SHOP | 168,52 | +11,7 % | +5 % | -6 % | 65 | +2/+2/+0 = +4 | WARTEN (nicht hinterherlaufen) | GEWINNE SICHERN | 67,1 | +5 % |
+| META | 657,72 | -0,4 % | -0 % | -15 % | 54 | +1/+2/+0 = +3 | WARTEN (nicht hinterherlaufen) | HALTEN (Zyklus laeuft) | 18,7 | +28 % |
+| NET | 343,54 | -8,6 % | +74 % | -11 % | 55 | +2/+0/+0 = +2 | BEOBACHTEN | HALTEN / BEOBACHTEN | 186,2 | +7 % |
+| APP | 432,54 | -0,2 % | -36 % | -41 % | 61 | +1/+0/+0 = +1 | BEOBACHTEN | HALTEN / BEOBACHTEN | 21,2 | +10 % |
+| MU | 743,26 | +11,7 % | +161 % | -39 % | 50 | +0/+1/+0 = +1 | BEOBACHTEN | HALTEN / BEOBACHTEN | 3,9 | +88 % |
+| AVGO | 349,95 | +12,1 % | +2 % | -27 % | 57 | -1/+2/+0 = +1 | BEOBACHTEN | HALTEN / BEOBACHTEN | 11,7 | +43 % |
+| CRWD | 231,75 | -9,9 % | +98 % | -17 % | 48 | +1/+0/+0 = +1 | BEOBACHTEN | HALTEN / BEOBACHTEN | 140,9 | +11 % |
+| TDY | 641,43 | -2,4 % | +26 % | -7 % | 48 | +1/+0/+0 = +1 | BEOBACHTEN | HALTEN / BEOBACHTEN | 23,0 | +20 % |
+| RKLB | 57,02 | -0,2 % | -18 % | -62 % | 52 | -1/+1/+0 = +0 | BEOBACHTEN | HALTEN / BEOBACHTEN | 733,7 | +58 % |
+| IONQ | 29,76 | -4,2 % | -34 % | -59 % | 51 | -1/+1/+0 = +0 | BEOBACHTEN | HALTEN / BEOBACHTEN | -20,4 | +80 % |
+| SPOT | 612,82 | -5,2 % | +6 % | -5 % | 50 | +1/-1/+0 = +0 | BEOBACHTEN | HALTEN / BEOBACHTEN | 35,2 | +4 % |
+| ZBH | 104,67 | -2,5 % | +17 % | -5 % | 49 | +1/-1/+0 = +0 | BEOBACHTEN | HALTEN / BEOBACHTEN | 11,5 | +13 % |
+| MRVL | 149,16 | +1,6 % | +76 % | -53 % | 45 | -2/+1/+0 = -1 | BEOBACHTEN | HALTEN / BEOBACHTEN | 17,7 | +71 % |
+| AAPL | 327,68 | -7,4 % | +21 % | -9 % | 33 | +1/-2/+0 = -1 | BEOBACHTEN | HALTEN / BEOBACHTEN | 30,7 | +7 % |
+| KO | 93,33 | -3,8 % | +37 % | -6 % | 42 | +1/-2/+0 = -1 | BEOBACHTEN | HALTEN / BEOBACHTEN | 26,0 | +8 % |
+| COIN | 90,30 | -8,5 % | -60 % | -65 % | 33 | -2/+0/+0 = -2 | MEIDEN | AUSSTIEG | 35,1 | +94 % |
+| ARM | 156,44 | +2,0 % | +43 % | -64 % | 42 | -2/+0/+0 = -2 | BEOBACHTEN | HALTEN / BEOBACHTEN | 54,1 | +71 % |
+| SMCI | 21,09 | -5,6 % | -28 % | -58 % | 35 | -2/+0/+0 = -2 | MEIDEN | AUSSTIEG | 3,2 | +107 % |
+| NOW | 77,27 | -10,3 % | -50 % | -51 % | 27 | -2/+0/+0 = -2 | MEIDEN | AUSSTIEG | 15,7 | +94 % |
+| HOOD | 63,93 | -7,9 % | -43 % | -49 % | 36 | -2/+0/+0 = -2 | MEIDEN | AUSSTIEG | 19,5 | +87 % |
+| ASML | 1.271,99 | -4,3 % | +20 % | -36 % | 40 | -2/+0/+0 = -2 | BEOBACHTEN | HALTEN / BEOBACHTEN | 20,7 | +55 % |
+| TTWO | 207,68 | -12,5 % | -19 % | -20 % | 41 | +0/-2/+0 = -2 | MEIDEN | AUSSTIEG | 19,4 | +40 % |
+| AMD | 415,79 | -0,8 % | +94 % | -36 % | 43 | -1/-2/+0 = -3 | MEIDEN | HALTEN (unter Beobachtung) | 24,5 | +55 % |
+| SOFI | 12,04 | -8,0 % | -54 % | -59 % | 33 | -2/-2/+0 = -4 | MEIDEN | AUSSTIEG | 13,3 | +70 % |
+| ON | 60,61 | -2,6 % | +12 % | -55 % | 41 | -2/-2/+0 = -4 | MEIDEN | AUSSTIEG | 13,5 | +55 % |
+| NVDA | 119,22 | -8,2 % | -36 % | -50 % | 29 | -2/-2/+0 = -4 | MEIDEN | AUSSTIEG | 7,3 | +95 % |
+| BE | 178,16 | -5,6 % | +105 % | -48 % | 45 | -2/-2/+0 = -4 | MEIDEN | AUSSTIEG | 34,6 | +56 % |
+| GEV | 706,16 | -4,5 % | +8 % | -40 % | 41 | -2/-2/+0 = -4 | MEIDEN | HALTEN (unter Beobachtung) | 28,2 | +58 % |
+| GOOGL | 262,57 | -7,7 % | -16 % | -35 % | 34 | -2/-2/+0 = -4 | MEIDEN | AUSSTIEG | 16,9 | +49 % |
+| TSM | 317,41 | -5,7 % | +6 % | -34 % | 36 | -2/-2/+0 = -4 | MEIDEN | AUSSTIEG | 14,0 | +87 % |
+| UBER | 57,61 | -7,6 % | -29 % | -34 % | 23 | -2/-2/+0 = -4 | MEIDEN | AUSSTIEG | 12,8 | +66 % |
+| TSLA | 366,18 | +0,4 % | -19 % | -25 % | 45 | -2/-2/+0 = -4 | MEIDEN | AUSSTIEG | 167,6 | +11 % |
