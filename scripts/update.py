@@ -169,6 +169,8 @@ def main() -> int:
                                                          + (f" (Stand {old[-1]['date']})" if old else "")]}
             print(f"{t}: FEHLER", file=sys.stderr)
             continue
+        if not (t.endswith("-EUR") or t.endswith("-USD")):
+            rows = [r for r in rows if r[0] <= expected] or rows  # laufenden, unfertigen Handelstag nicht speichern
         write_csv(os.path.join(DATA, file_name(t)), rows)
         status[t] = quality(t, rows, expected)
         ok += 1
