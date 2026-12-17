@@ -1,19 +1,19 @@
-# Dividenden-Radar 2026-12-16
-Ex-Tage bis 2027-01-15, 70 Dividendenzahler aus 77 Werten. _Keine Anlageberatung. Ex-Tage und Betraege von Yahoo Finance, bitte vor dem Kauf beim Unternehmen pruefen._
+# Dividenden-Radar 2026-12-17
+Ex-Tage bis 2027-01-16, 70 Dividendenzahler aus 77 Werten. _Keine Anlageberatung. Ex-Tage und Betraege von Yahoo Finance, bitte vor dem Kauf beim Unternehmen pruefen._
 
 ## Ex-Tag in den naechsten 30 Tagen (sortiert nach Rendite je Zahlung)
 
 | Ex-Tag | Kauf spaetestens | Aktie | Dividende | Rendite je Zahlung | Rendite 12M | Zahlungen/Jahr | Ausschuettungsquote | Abschlag aufgeholt (letzte 4) |
 |---|---|---|---|---|---|---|---|---|
 | 2027-01-12 | 2027-01-11 | **IBE.MC** ACCIONES IBERDROLA | 0,43 EUR | **1,85 %** | 3,0 % | 2 | 87 % | 3/4, Median 14 T. |
-| 2027-01-08 | 2027-01-07 | **VZ** Verizon Communications Inc. | 0,71 USD | **1,49 %** | 5,9 % | 4 | 72 % | 4/4, Median 13 T. |
-| 2026-12-29 | 2026-12-28 | **BTI** British American Tobacco Indus | 0,83 USD | **1,47 %** | 5,7 % | 4 | 84 % | 4/4, Median 3 T. |
-| 2027-01-08 (geschaetzt) | 2027-01-07 | **T** AT&T Inc. | 0,28 USD | **1,26 %** | 5,0 % | 4 | 59 % | 2/4, Median 5 T. |
+| 2027-01-08 | 2027-01-07 | **VZ** Verizon Communications Inc. | 0,71 USD | **1,48 %** | 5,9 % | 4 | 72 % | 4/4, Median 13 T. |
+| 2026-12-29 | 2026-12-28 | **BTI** British American Tobacco Indus | 0,83 USD | **1,48 %** | 5,8 % | 4 | 84 % | 4/4, Median 3 T. |
+| 2027-01-08 (geschaetzt) | 2027-01-07 | **T** AT&T Inc. | 0,28 USD | **1,24 %** | 5,0 % | 4 | 59 % | 2/4, Median 5 T. |
 | 2026-12-31 | 2026-12-30 | **TTE.PA** TOTALENERGIES | 0,90 EUR | **1,22 %** | 4,7 % | 4 | 40 % | 3/4, Median 7 T. |
-| 2026-12-24 | 2026-12-23 | **PM** Philip Morris International Inc | 1,60 USD | **0,89 %** | 3,4 % | 4 | 88 % | 4/4, Median 5 T. |
+| 2026-12-24 | 2026-12-23 | **PM** Philip Morris International Inc | 1,60 USD | **0,90 %** | 3,4 % | 4 | 88 % | 4/4, Median 5 T. |
 | 2027-01-15 | 2027-01-14 | **ABBV** AbbVie Inc. | 1,73 USD | **0,61 %** | 2,4 % | 4 | 117 % ⚠ | 4/4, Median 2 T. |
 | 2027-01-06 | 2027-01-05 | **JPM** JP Morgan Chase & Co. | 1,65 USD | **0,57 %** | 2,1 % | 4 | 26 % | 4/4, Median 0 T. |
-| 2026-12-18 | 2026-12-17 | **MAIN** Main Street Capital Corporation | 0,27 USD | **0,48 %** | 7,8 % | 12 | 89 % | 3/4, Median 0 T. |
+| 2026-12-18 | 2026-12-17 | **MAIN** Main Street Capital Corporation | 0,27 USD | **0,47 %** | 7,8 % | 12 | 89 % | 3/4, Median 0 T. |
 | 2026-12-31 | 2026-12-30 | **O** Realty Income Corporation | 0,27 USD | **0,47 %** | 5,6 % | 12 | 222 % ⚠ | 2/4, Median 5 T. |
 | 2027-01-04 | 2027-01-01 | **CSCO** Cisco Systems, Inc. | 0,42 USD | **0,35 %** | 1,4 % | 4 | 44 % | 4/4, Median 0 T. |
 | 2026-12-30 (geschaetzt) | 2026-12-29 | **ZBH** Zimmer Biomet Holdings, Inc. | 0,24 USD | **0,23 %** | 0,9 % | 4 | 24 % | 4/4, Median 0 T. |
@@ -25,20 +25,20 @@ Ex-Tage bis 2027-01-15, 70 Dividendenzahler aus 77 Werten. _Keine Anlageberatung
 | Aktie | Rendite 12M | naechster Ex-Tag | Dividende je Zahlung | Zahlungen/Jahr | Ausschuettungsquote |
 |---|---|---|---|---|---|
 | **ARCC** Ares Capital Corporation | 10,9 % | 2027-03-16 (geschaetzt) | 0,48 USD | 4 | 157 % |
-| **MBG.DE** Mercedes-Benz Group AG N | 9,5 % | 2027-04-19 (geschaetzt) | 3,50 EUR | 1 | 61 % |
-| **VOW3.DE** VOLKSWAGEN AG V | 8,2 % | 2027-06-08 (geschaetzt) | 5,26 EUR | 1 | 249 % |
+| **MBG.DE** Mercedes-Benz Group AG N | 9,4 % | 2027-04-19 (geschaetzt) | 3,50 EUR | 1 | 61 % |
+| **VOW3.DE** VOLKSWAGEN AG V | 7,9 % | 2027-06-08 (geschaetzt) | 5,26 EUR | 1 | 249 % |
 | **MAIN** Main Street Capital Corporation | 7,8 % | 2026-12-18 | 0,27 USD | 12 | 89 % |
 | **FNTN.DE** freenet AG N | 7,7 % | 2027-05-14 (geschaetzt) | 2,07 EUR | 1 | 114 % |
-| **ISP.MI** INTESA SANPAOLO | 7,6 % | 2027-05-24 (geschaetzt) | 0,22 EUR | 2 | 66 % |
-| **BMW.DE** BAYERISCHE MOTOREN WERKE AG S | 7,6 % | 2027-05-13 (geschaetzt) | 4,40 EUR | 1 | 44 % |
-| **VNA.DE** Vonovia SE N | 7,0 % | 2027-06-04 (geschaetzt) | 1,25 EUR | 1 | 65 % |
+| **ISP.MI** INTESA SANPAOLO | 7,5 % | 2027-05-24 (geschaetzt) | 0,22 EUR | 2 | 66 % |
+| **BMW.DE** BAYERISCHE MOTOREN WERKE AG S | 7,3 % | 2027-05-13 (geschaetzt) | 4,40 EUR | 1 | 44 % |
+| **VNA.DE** Vonovia SE N | 6,9 % | 2027-06-04 (geschaetzt) | 1,25 EUR | 1 | 65 % |
 | **ENI.MI** ENI | 6,8 % | 2027-03-08 (geschaetzt) | 0,46 EUR | 4 | 46 % |
-| **PFE** Pfizer, Inc. | 6,6 % | 2027-01-22 | 0,43 USD | 4 | 246 % |
-| **PAH3.DE** Porsche Automobil Holding SE I | 6,5 % | 2027-06-09 (geschaetzt) | 1,51 EUR | 1 | 487 % |
-| **BNP.PA** BNP PARIBAS ACT.A | 6,5 % | 2027-05-17 (geschaetzt) | 3,23 EUR | 2 | 51 % |
-| **EPD** Enterprise Products Partners L. | 6,3 % | 2027-01-29 (geschaetzt) | 0,56 USD | 4 | 73 % |
-| **UCG.MI** UNICREDIT | 6,2 % | 2027-06-21 (geschaetzt) | 3,00 EUR | 2 | 42 % |
-| **ENB** Enbridge Inc | 6,2 % | 2027-02-16 | 0,68 USD | 4 | 134 % |
+| **PFE** Pfizer, Inc. | 6,7 % | 2027-01-22 | 0,43 USD | 4 | 246 % |
+| **BNP.PA** BNP PARIBAS ACT.A | 6,4 % | 2027-05-17 (geschaetzt) | 3,23 EUR | 2 | 51 % |
+| **PAH3.DE** Porsche Automobil Holding SE I | 6,3 % | 2027-06-09 (geschaetzt) | 1,51 EUR | 1 | 487 % |
+| **EPD** Enterprise Products Partners L. | 6,2 % | 2027-01-29 (geschaetzt) | 0,56 USD | 4 | 73 % |
+| **LYB** LyondellBasell Industries NV | 6,1 % | 2027-03-01 (geschaetzt) | 0,69 USD | 4 | 83 % |
+| **ENB** Enbridge Inc | 6,1 % | 2027-02-16 | 0,68 USD | 4 | 134 % |
 
 ## So liest du die Tabelle
 - **Kauf spaetestens**: Wer die Aktie am Handelstag vor dem Ex-Tag bis Boersenschluss besitzt, bekommt die Dividende.
