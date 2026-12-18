@@ -1,161 +1,160 @@
-# Chancen-Radar 2026-12-16
-Stand 2026-12-18 01:46 UTC. Monte-Carlo-Simulation mit 5000 Pfaden je Aktie, Makro-Score +0, Quartalszahlen als Kurssprung am Termin. _Modellrechnung auf Basis vergangener Schwankungen, keine Prognose, keine Anlageberatung. Nachrichten und Politik sind nicht eingerechnet._
+# Chancen-Radar 2026-12-17
+Stand 2026-12-18 11:37 UTC. Monte-Carlo-Simulation mit 5000 Pfaden je Aktie, Makro-Score +0, Quartalszahlen als Kurssprung am Termin. _Modellrechnung auf Basis vergangener Schwankungen, keine Prognose, keine Anlageberatung. Nachrichten und Politik sind nicht eingerechnet._
 
 ## Rangliste: Wahrscheinlichkeit fuer +20 % in 3 Monaten
 
 | Aktie | Kurs | P(+20 %) 3M | P(−20 %) 3M | Chance/Risiko | Median 3M | schlechte 5 % / gute 5 % (3M) | P(+10 %) 1M | Zahlen | Einstufung |
 |---|---|---|---|---|---|---|---|---|---|
-| **APP** | 448,21 | **34 %** | 29 % | 1,2 | +1,7 % | -47 % / +102 % | 34 % | 2027-02-10 | hohe Chance · hohes Risiko |
-| **PLTR** | 182,96 | **33 %** | 22 % | 1,5 | +3,9 % | -41 % / +78 % | 31 % | 2027-02-01 | hohe Chance · hohes Risiko |
-| **BE** | 192,02 | **33 %** | 39 % | 0,8 | -6,2 % | -62 % / +131 % | 35 % | 2027-02-04 | hohe Chance · hohes Risiko |
-| **MU** | 801,79 | **32 %** | 31 % | 1,1 | -0,8 % | -51 % / +99 % | 37 % | 2026-12-17 | hohe Chance · hohes Risiko |
-| **IONQ** | 29,97 | **32 %** | 39 % | 0,8 | -7,3 % | -62 % / +126 % | 34 % | 2027-02-24 | hohe Chance · hohes Risiko |
-| **NET** | 348,51 | **31 %** | 31 % | 1,0 | -1,7 % | -50 % / +95 % | 34 % | 2027-02-09 | hohe Chance · hohes Risiko |
-| **SMCI** | 23,04 | **31 %** | 35 % | 0,9 | -4,6 % | -57 % / +108 % | 33 % | 2027-02-02 | hohe Chance · hohes Risiko |
-| **SHOP** | 168,26 | **30 %** | 26 % | 1,2 | +0,6 % | -42 % / +78 % | 31 % | 2027-02-10 | hohe Chance · hohes Risiko |
-| **ARM** | 170,79 | **30 %** | 33 % | 0,9 | -3,5 % | -53 % / +97 % | 32 % | 2027-02-03 | hohe Chance · hohes Risiko |
-| **MRVL** | 159,15 | **30 %** | 32 % | 0,9 | -3,3 % | -51 % / +94 % | 34 % | 2027-03-04 | hohe Chance · hohes Risiko |
-| **CRWD** | 235,13 | **30 %** | 24 % | 1,2 | +0,7 % | -42 % / +72 % | 31 % | 2027-03-02 | hohe Chance · hohes Risiko |
-| **AMD** | 454,45 | **30 %** | 33 % | 0,9 | -3,3 % | -50 % / +87 % | 32 % | 2027-02-02 | hohe Chance · hohes Risiko |
-| **HOOD** | 64,60 | **29 %** | 29 % | 1,0 | -2,0 % | -46 % / +77 % | 31 % | 2027-02-10 | hohe Chance · hohes Risiko |
-| **RKLB** | 53,79 | **29 %** | 34 % | 0,9 | -4,2 % | -53 % / +93 % | 32 % | 2027-02-25 | hohe Chance · hohes Risiko |
-| **COIN** | 86,57 | **29 %** | 38 % | 0,8 | -7,2 % | -55 % / +89 % | 31 % | 2027-02-11 | hohe Chance · hohes Risiko |
-| **GEV** | 767,07 | **29 %** | 23 % | 1,2 | +0,1 % | -40 % / +70 % | 31 % | 2027-01-27 | hohe Chance · hohes Risiko |
-| **AVGO** | 360,68 | **28 %** | 22 % | 1,3 | +0,8 % | -37 % / +64 % | 30 % | 2027-03-03 | hohe Chance · hohes Risiko |
-| **META** | 677,91 | **26 %** | 15 % | 1,7 | +2,6 % | -32 % / +53 % | 26 % | 2027-01-27 | hohe Chance · moderates Risiko |
-| **NVDA** | 123,28 | **26 %** | 27 % | 1,0 | -2,3 % | -42 % / +65 % | 28 % | 2027-02-24 | hohe Chance · hohes Risiko |
-| **ON** | 64,65 | **24 %** | 31 % | 0,8 | -4,9 % | -45 % / +66 % | 27 % | 2027-02-08 | geringe Chance · hohes Risiko |
-| **SOFI** | 11,98 | **24 %** | 28 % | 0,8 | -4,0 % | -43 % / +64 % | 24 % | 2027-01-29 | geringe Chance · hohes Risiko |
-| **TSLA** | 363,56 | **23 %** | 29 % | 0,8 | -4,4 % | -44 % / +61 % | 26 % | 2027-01-27 | geringe Chance · hohes Risiko |
-| **ASML** | 1.329,46 | **23 %** | 22 % | 1,1 | -1,2 % | -36 % / +54 % | 25 % | 2027-01-27 | geringe Chance · hohes Risiko |
-| **TSM** | 333,40 | **22 %** | 23 % | 1,0 | -1,4 % | -36 % / +50 % | 28 % | 2027-01-14 | geringe Chance · hohes Risiko |
-| **SPOT** | 612,50 | **22 %** | 14 % | 1,5 | +1,9 % | -30 % / +44 % | 19 % | 2027-02-09 | mittlere Chance |
-| **NOW** | 75,91 | **21 %** | 24 % | 0,8 | -3,2 % | -36 % / +48 % | 22 % | 2027-01-27 | geringe Chance · hohes Risiko |
-| **TTWO** | 201,58 | **20 %** | 20 % | 1,0 | -2,3 % | -34 % / +45 % | 23 % | 2027-02-09 | geringe Chance · hohes Risiko |
-| **UBER** | 58,30 | **16 %** | 16 % | 1,0 | -1,8 % | -30 % / +38 % | 14 % | 2027-02-03 | mittlere Chance |
-| **GOOGL** | 266,00 | **15 %** | 13 % | 1,1 | -1,7 % | -28 % / +35 % | 16 % | 2027-02-03 | mittlere Chance |
-| **TDY** | 644,15 | **14 %** | 6 % | 2,5 | +2,4 % | -21 % / +31 % | 16 % | 2027-01-20 | mittlere Chance |
-| **ZBH** | 104,15 | **13 %** | 6 % | 2,2 | +0,8 % | -21 % / +31 % | 13 % | 2027-02-10 | mittlere Chance |
-| **AAPL** | 326,57 | **11 %** | 4 % | 3,1 | +1,6 % | -19 % / +28 % | 9 % | 2027-01-28 | ruhig |
-| **KO** | 93,14 | **4 %** | 0 % | 7,3 | +2,0 % | -12 % / +18 % | 3 % | 2027-02-09 | ruhig |
+| **APP** | 450,08 | **33 %** | 29 % | 1,1 | +0,8 % | -48 % / +98 % | 34 % | 2027-02-10 | hohe Chance · hohes Risiko |
+| **PLTR** | 194,80 | **33 %** | 23 % | 1,5 | +3,5 % | -41 % / +79 % | 32 % | 2027-02-01 | hohe Chance · hohes Risiko |
+| **BE** | 212,21 | **33 %** | 38 % | 0,9 | -5,6 % | -63 % / +138 % | 36 % | 2027-02-04 | hohe Chance · hohes Risiko |
+| **IONQ** | 33,05 | **33 %** | 38 % | 0,9 | -5,5 % | -63 % / +128 % | 35 % | 2027-02-24 | hohe Chance · hohes Risiko |
+| **SMCI** | 25,44 | **32 %** | 36 % | 0,9 | -4,7 % | -57 % / +114 % | 34 % | 2027-02-02 | hohe Chance · hohes Risiko |
+| **MU** | 859,81 | **32 %** | 29 % | 1,1 | -0,6 % | -49 % / +95 % | 36 % | – | hohe Chance · hohes Risiko |
+| **NET** | 366,05 | **32 %** | 31 % | 1,0 | -1,9 % | -50 % / +96 % | 34 % | 2027-02-09 | hohe Chance · hohes Risiko |
+| **RKLB** | 56,75 | **31 %** | 34 % | 0,9 | -3,7 % | -53 % / +98 % | 32 % | 2027-02-25 | hohe Chance · hohes Risiko |
+| **AMD** | 507,18 | **31 %** | 32 % | 1,0 | -3,6 % | -52 % / +97 % | 34 % | 2027-02-02 | hohe Chance · hohes Risiko |
+| **ARM** | 192,60 | **31 %** | 35 % | 0,9 | -4,1 % | -54 % / +103 % | 33 % | 2027-02-03 | hohe Chance · hohes Risiko |
+| **MRVL** | 176,69 | **31 %** | 34 % | 0,9 | -3,6 % | -54 % / +103 % | 35 % | 2027-03-04 | hohe Chance · hohes Risiko |
+| **AVGO** | 389,05 | **30 %** | 21 % | 1,4 | +2,5 % | -37 % / +69 % | 32 % | 2027-03-03 | hohe Chance · hohes Risiko |
+| **SHOP** | 166,63 | **30 %** | 25 % | 1,2 | +0,4 % | -42 % / +77 % | 31 % | 2027-02-10 | hohe Chance · hohes Risiko |
+| **CRWD** | 241,10 | **30 %** | 23 % | 1,3 | +0,9 % | -40 % / +73 % | 31 % | 2027-03-02 | hohe Chance · hohes Risiko |
+| **GEV** | 805,20 | **29 %** | 24 % | 1,2 | +1,3 % | -40 % / +69 % | 32 % | 2027-01-27 | hohe Chance · hohes Risiko |
+| **HOOD** | 72,43 | **29 %** | 31 % | 0,9 | -2,4 % | -50 % / +86 % | 32 % | 2027-02-10 | hohe Chance · hohes Risiko |
+| **COIN** | 92,87 | **28 %** | 37 % | 0,8 | -6,1 % | -56 % / +92 % | 31 % | 2027-02-11 | hohe Chance · hohes Risiko |
+| **NVDA** | 137,77 | **28 %** | 28 % | 1,0 | -2,3 % | -44 % / +74 % | 30 % | 2027-02-24 | hohe Chance · hohes Risiko |
+| **ON** | 70,80 | **27 %** | 29 % | 0,9 | -2,9 % | -46 % / +73 % | 31 % | 2027-02-08 | hohe Chance · hohes Risiko |
+| **META** | 703,80 | **27 %** | 15 % | 1,8 | +3,3 % | -32 % / +52 % | 26 % | 2027-01-27 | hohe Chance · moderates Risiko |
+| **TSLA** | 376,03 | **25 %** | 27 % | 0,9 | -3,4 % | -42 % / +63 % | 26 % | 2027-01-27 | hohe Chance · hohes Risiko |
+| **TSM** | 357,07 | **25 %** | 22 % | 1,1 | +0,0 % | -36 % / +56 % | 29 % | 2027-01-14 | hohe Chance · hohes Risiko |
+| **SOFI** | 12,61 | **24 %** | 30 % | 0,8 | -4,9 % | -44 % / +62 % | 24 % | 2027-01-29 | geringe Chance · hohes Risiko |
+| **ASML** | 1.396,20 | **23 %** | 21 % | 1,1 | -0,2 % | -36 % / +53 % | 25 % | 2027-01-27 | geringe Chance · hohes Risiko |
+| **SPOT** | 582,15 | **22 %** | 16 % | 1,4 | +0,7 % | -32 % / +46 % | 20 % | 2027-02-09 | mittlere Chance |
+| **NOW** | 79,14 | **22 %** | 24 % | 0,9 | -3,5 % | -36 % / +50 % | 23 % | 2027-01-27 | geringe Chance · hohes Risiko |
+| **TTWO** | 205,49 | **19 %** | 20 % | 0,9 | -2,3 % | -34 % / +45 % | 22 % | 2027-02-09 | geringe Chance · hohes Risiko |
+| **GOOGL** | 279,92 | **17 %** | 13 % | 1,4 | -0,3 % | -28 % / +39 % | 20 % | 2027-02-03 | mittlere Chance |
+| **UBER** | 58,93 | **17 %** | 16 % | 1,1 | -1,9 % | -29 % / +38 % | 14 % | 2027-02-03 | mittlere Chance |
+| **TDY** | 658,51 | **16 %** | 5 % | 3,1 | +2,8 % | -20 % / +32 % | 16 % | 2027-01-20 | mittlere Chance |
+| **ZBH** | 104,14 | **13 %** | 6 % | 2,2 | +1,0 % | -21 % / +30 % | 14 % | 2027-02-10 | mittlere Chance |
+| **AAPL** | 328,73 | **10 %** | 4 % | 2,4 | +1,3 % | -19 % / +26 % | 8 % | 2027-01-28 | ruhig |
+| **KO** | 92,79 | **3 %** | 0 % | 6,7 | +2,1 % | -12 % / +18 % | 2 % | 2027-02-09 | ruhig |
 
 **Chance/Risiko** = P(+20 %) geteilt durch P(−20 %) nach 3 Monaten. Ueber 1 heisst: ein Plus von 20 % ist im Modell wahrscheinlicher als ein Minus von 20 %.
 
 ## Szenarien fuer die Top-Werte
 
-### APP Applovin Corporation – 448,21 (Schwankung jetzt 75 % p.a., Trend +1, Momentum +2)
+### APP Applovin Corporation – 450,08 (Schwankung jetzt 73 % p.a., Trend +1, Momentum +2)
 
 | Szenario | 1 Woche | 1 Monat | 3 Monate |
 |---|---|---|---|
-| Crash (schlechteste 5 %) | 379,49 (-15 %) | 316,80 (-29 %) | 236,65 (-47 %) |
-| Schwach (25 %) | 420,10 (-6 %) | 391,70 (-13 %) | 343,46 (-23 %) |
-| Basis (Median) | 449,28 (+0 %) | 453,60 (+1 %) | 456,00 (+2 %) |
-| Gut (75 %) | 480,08 (+7 %) | 521,49 (+16 %) | 595,77 (+33 %) |
-| Sehr gut (beste 5 %) | 533,61 (+19 %) | 647,10 (+44 %) | 907,07 (+102 %) |
-| Wahrscheinlichkeit Plus | 51 % | 52 % | 51 % |
-| Zwischendurch −20 % beruehrt | 2 % | 22 % | 51 % |
-| Zwischendurch +20 % beruehrt | 5 % | 33 % | 61 % |
-| Verlust im Ø der schlechtesten 5 % | -20 % | -36 % | -56 % |
+| Crash (schlechteste 5 %) | 379,39 (-16 %) | 316,69 (-30 %) | 232,42 (-48 %) |
+| Schwach (25 %) | 420,77 (-7 %) | 390,28 (-13 %) | 341,21 (-24 %) |
+| Basis (Median) | 449,30 (-0 %) | 452,25 (+0 %) | 453,81 (+1 %) |
+| Gut (75 %) | 479,41 (+7 %) | 521,96 (+16 %) | 595,95 (+32 %) |
+| Sehr gut (beste 5 %) | 530,76 (+18 %) | 646,04 (+44 %) | 892,88 (+98 %) |
+| Wahrscheinlichkeit Plus | 49 % | 51 % | 51 % |
+| Zwischendurch −20 % beruehrt | 2 % | 23 % | 52 % |
+| Zwischendurch +20 % beruehrt | 4 % | 33 % | 59 % |
+| Verlust im Ø der schlechtesten 5 % | -20 % | -36 % | -57 % |
 
-Stresstests (historische Marktschocks, uebertragen mit Beta 2,03):
-Finanzkrise 2007–09 -82 %, Dotcom-Crash 2000–02 -74 %, Corona-Crash 2020 -57 %, Zinsschock 2022 -44 %, Schwarzer Montag 1987 -37 %
+Stresstests (historische Marktschocks, uebertragen mit Beta 2,00):
+Finanzkrise 2007–09 -82 %, Dotcom-Crash 2000–02 -74 %, Corona-Crash 2020 -56 %, Zinsschock 2022 -44 %, Schwarzer Montag 1987 -37 %
 Quartalszahlen am 2027-02-10 eingerechnet als Sprung mit ±14 % typischer Bewegung (geschaetzt).
 ⚠ Tagesverlust -20 % in den Daten: Event/Split/Datenfehler prüfen
 
-### PLTR Palantir Technologies Inc. – 182,96 (Schwankung jetzt 56 % p.a., Trend +2, Momentum +2)
+### PLTR Palantir Technologies Inc. – 194,80 (Schwankung jetzt 59 % p.a., Trend +2, Momentum +2)
 
 | Szenario | 1 Woche | 1 Monat | 3 Monate |
 |---|---|---|---|
-| Crash (schlechteste 5 %) | 161,24 (-12 %) | 141,15 (-23 %) | 108,66 (-41 %) |
-| Schwach (25 %) | 174,75 (-4 %) | 166,17 (-9 %) | 151,51 (-17 %) |
-| Basis (Median) | 183,99 (+1 %) | 186,20 (+2 %) | 190,04 (+4 %) |
-| Gut (75 %) | 193,40 (+6 %) | 208,08 (+14 %) | 237,26 (+30 %) |
-| Sehr gut (beste 5 %) | 210,28 (+15 %) | 247,42 (+35 %) | 325,93 (+78 %) |
-| Wahrscheinlichkeit Plus | 53 % | 54 % | 54 % |
-| Zwischendurch −20 % beruehrt | 1 % | 12 % | 40 % |
-| Zwischendurch +20 % beruehrt | 2 % | 25 % | 57 % |
-| Verlust im Ø der schlechtesten 5 % | -15 % | -29 % | -48 % |
+| Crash (schlechteste 5 %) | 170,10 (-13 %) | 147,89 (-24 %) | 114,93 (-41 %) |
+| Schwach (25 %) | 185,22 (-5 %) | 175,70 (-10 %) | 160,14 (-18 %) |
+| Basis (Median) | 195,68 (+0 %) | 197,34 (+1 %) | 201,60 (+3 %) |
+| Gut (75 %) | 206,39 (+6 %) | 222,68 (+14 %) | 253,11 (+30 %) |
+| Sehr gut (beste 5 %) | 224,69 (+15 %) | 267,04 (+37 %) | 349,36 (+79 %) |
+| Wahrscheinlichkeit Plus | 52 % | 53 % | 54 % |
+| Zwischendurch −20 % beruehrt | 1 % | 13 % | 41 % |
+| Zwischendurch +20 % beruehrt | 2 % | 27 % | 57 % |
+| Verlust im Ø der schlechtesten 5 % | -16 % | -30 % | -48 % |
 
 Stresstests (historische Marktschocks, uebertragen mit Beta 2,02):
 Finanzkrise 2007–09 -82 %, Dotcom-Crash 2000–02 -74 %, Corona-Crash 2020 -57 %, Zinsschock 2022 -44 %, Schwarzer Montag 1987 -37 %
 Quartalszahlen am 2027-02-01 eingerechnet als Sprung mit ±11 % typischer Bewegung (geschaetzt).
 ⚠ Tagesverlust -21 % in den Daten: Event/Split/Datenfehler prüfen
 
-### BE Bloom Energy Corporation – 192,02 (Schwankung jetzt 121 % p.a., Trend -1, Momentum +1)
+### BE Bloom Energy Corporation – 212,21 (Schwankung jetzt 123 % p.a., Trend -1, Momentum +2)
 
 | Szenario | 1 Woche | 1 Monat | 3 Monate |
 |---|---|---|---|
-| Crash (schlechteste 5 %) | 145,66 (-24 %) | 110,09 (-43 %) | 72,45 (-62 %) |
-| Schwach (25 %) | 171,34 (-11 %) | 150,76 (-21 %) | 124,30 (-35 %) |
-| Basis (Median) | 190,17 (-1 %) | 186,36 (-3 %) | 180,08 (-6 %) |
-| Gut (75 %) | 212,87 (+11 %) | 233,45 (+22 %) | 259,60 (+35 %) |
-| Sehr gut (beste 5 %) | 249,56 (+30 %) | 323,19 (+68 %) | 444,00 (+131 %) |
-| Wahrscheinlichkeit Plus | 48 % | 46 % | 45 % |
-| Zwischendurch −20 % beruehrt | 12 % | 44 % | 66 % |
-| Zwischendurch +20 % beruehrt | 16 % | 45 % | 64 % |
-| Verlust im Ø der schlechtesten 5 % | -30 % | -50 % | -70 % |
+| Crash (schlechteste 5 %) | 159,68 (-25 %) | 120,24 (-43 %) | 78,47 (-63 %) |
+| Schwach (25 %) | 188,62 (-11 %) | 167,97 (-21 %) | 137,97 (-35 %) |
+| Basis (Median) | 210,85 (-1 %) | 208,62 (-2 %) | 200,22 (-6 %) |
+| Gut (75 %) | 235,03 (+11 %) | 260,36 (+23 %) | 291,63 (+37 %) |
+| Sehr gut (beste 5 %) | 276,71 (+30 %) | 354,74 (+67 %) | 505,59 (+138 %) |
+| Wahrscheinlichkeit Plus | 48 % | 48 % | 46 % |
+| Zwischendurch −20 % beruehrt | 13 % | 44 % | 66 % |
+| Zwischendurch +20 % beruehrt | 17 % | 46 % | 65 % |
+| Verlust im Ø der schlechtesten 5 % | -31 % | -51 % | -70 % |
 
 Stresstests (historische Marktschocks, uebertragen mit Beta 2,61):
 Finanzkrise 2007–09 -89 %, Dotcom-Crash 2000–02 -83 %, Corona-Crash 2020 -66 %, Zinsschock 2022 -53 %, Schwarzer Montag 1987 -45 %
 Quartalszahlen am 2027-02-04 eingerechnet als Sprung mit ±20 % typischer Bewegung (geschaetzt).
 ⚠ Tagesverlust -25 % in den Daten: Event/Split/Datenfehler prüfen
 
-### MU Micron Technology, Inc. – 801,79 (Schwankung jetzt 103 % p.a., Trend +0, Momentum +2)
+### IONQ IonQ, Inc. – 33,05 (Schwankung jetzt 111 % p.a., Trend -1, Momentum +2)
 
 | Szenario | 1 Woche | 1 Monat | 3 Monate |
 |---|---|---|---|
-| Crash (schlechteste 5 %) | 578,15 (-28 %) | 481,01 (-40 %) | 396,33 (-51 %) |
-| Schwach (25 %) | 703,71 (-12 %) | 651,85 (-19 %) | 597,71 (-25 %) |
-| Basis (Median) | 805,76 (+0 %) | 796,71 (-1 %) | 795,71 (-1 %) |
-| Gut (75 %) | 919,67 (+15 %) | 973,97 (+21 %) | 1.055,23 (+32 %) |
-| Sehr gut (beste 5 %) | 1.120,09 (+40 %) | 1.305,76 (+63 %) | 1.592,40 (+99 %) |
-| Wahrscheinlichkeit Plus | 51 % | 49 % | 49 % |
-| Zwischendurch −20 % beruehrt | 17 % | 38 % | 55 % |
-| Zwischendurch +20 % beruehrt | 25 % | 45 % | 60 % |
-| Verlust im Ø der schlechtesten 5 % | -34 % | -47 % | -58 % |
-
-Stresstests (historische Marktschocks, uebertragen mit Beta 2,57):
-Finanzkrise 2007–09 -89 %, Dotcom-Crash 2000–02 -82 %, Corona-Crash 2020 -66 %, Zinsschock 2022 -52 %, Schwarzer Montag 1987 -45 %
-Quartalszahlen am 2026-12-17 eingerechnet als Sprung mit ±14 % typischer Bewegung (geschaetzt).
-⚠ Tagesverlust -17 % in den Daten: Event/Split/Datenfehler prüfen
-
-### IONQ IonQ, Inc. – 29,97 (Schwankung jetzt 108 % p.a., Trend -1, Momentum +1)
-
-| Szenario | 1 Woche | 1 Monat | 3 Monate |
-|---|---|---|---|
-| Crash (schlechteste 5 %) | 23,28 (-22 %) | 17,83 (-41 %) | 11,36 (-62 %) |
-| Schwach (25 %) | 26,99 (-10 %) | 23,87 (-20 %) | 19,35 (-35 %) |
-| Basis (Median) | 29,75 (-1 %) | 29,11 (-3 %) | 27,79 (-7 %) |
-| Gut (75 %) | 32,63 (+9 %) | 35,53 (+19 %) | 39,69 (+32 %) |
-| Sehr gut (beste 5 %) | 38,05 (+27 %) | 47,36 (+58 %) | 67,76 (+126 %) |
-| Wahrscheinlichkeit Plus | 48 % | 46 % | 45 % |
-| Zwischendurch −20 % beruehrt | 9 % | 40 % | 66 % |
-| Zwischendurch +20 % beruehrt | 13 % | 42 % | 63 % |
-| Verlust im Ø der schlechtesten 5 % | -28 % | -48 % | -70 % |
+| Crash (schlechteste 5 %) | 25,41 (-23 %) | 19,35 (-41 %) | 12,34 (-63 %) |
+| Schwach (25 %) | 29,72 (-10 %) | 26,22 (-21 %) | 21,66 (-34 %) |
+| Basis (Median) | 32,92 (-0 %) | 32,43 (-2 %) | 31,22 (-6 %) |
+| Gut (75 %) | 36,25 (+10 %) | 39,56 (+20 %) | 44,74 (+35 %) |
+| Sehr gut (beste 5 %) | 42,61 (+29 %) | 53,59 (+62 %) | 75,20 (+128 %) |
+| Wahrscheinlichkeit Plus | 49 % | 47 % | 45 % |
+| Zwischendurch −20 % beruehrt | 10 % | 41 % | 66 % |
+| Zwischendurch +20 % beruehrt | 14 % | 44 % | 64 % |
+| Verlust im Ø der schlechtesten 5 % | -29 % | -49 % | -70 % |
 
 Stresstests (historische Marktschocks, uebertragen mit Beta 2,91):
 Finanzkrise 2007–09 -91 %, Dotcom-Crash 2000–02 -86 %, Corona-Crash 2020 -70 %, Zinsschock 2022 -57 %, Schwarzer Montag 1987 -49 %
 Quartalszahlen am 2027-02-24 eingerechnet als Sprung mit ±19 % typischer Bewegung (geschaetzt).
 ⚠ Tagesverlust -39 % in den Daten: Event/Split/Datenfehler prüfen
 
-### NET Cloudflare, Inc. – 348,51 (Schwankung jetzt 92 % p.a., Trend +2, Momentum +1)
+### SMCI Super Micro Computer, Inc. – 25,44 (Schwankung jetzt 94 % p.a., Trend -1, Momentum +1)
 
 | Szenario | 1 Woche | 1 Monat | 3 Monate |
 |---|---|---|---|
-| Crash (schlechteste 5 %) | 281,71 (-19 %) | 227,16 (-35 %) | 173,43 (-50 %) |
-| Schwach (25 %) | 321,40 (-8 %) | 293,04 (-16 %) | 257,88 (-26 %) |
-| Basis (Median) | 348,47 (-0 %) | 344,89 (-1 %) | 342,61 (-2 %) |
-| Gut (75 %) | 378,34 (+9 %) | 408,95 (+17 %) | 452,82 (+30 %) |
-| Sehr gut (beste 5 %) | 427,58 (+23 %) | 529,97 (+52 %) | 677,99 (+95 %) |
-| Wahrscheinlichkeit Plus | 50 % | 48 % | 48 % |
-| Zwischendurch −20 % beruehrt | 5 % | 30 % | 55 % |
-| Zwischendurch +20 % beruehrt | 9 % | 37 % | 58 % |
-| Verlust im Ø der schlechtesten 5 % | -25 % | -41 % | -57 % |
+| Crash (schlechteste 5 %) | 20,31 (-20 %) | 16,01 (-37 %) | 10,83 (-57 %) |
+| Schwach (25 %) | 23,26 (-9 %) | 20,91 (-18 %) | 17,38 (-32 %) |
+| Basis (Median) | 25,35 (-0 %) | 25,18 (-1 %) | 24,24 (-5 %) |
+| Gut (75 %) | 27,58 (+8 %) | 29,91 (+18 %) | 33,90 (+33 %) |
+| Sehr gut (beste 5 %) | 31,52 (+24 %) | 39,15 (+54 %) | 54,33 (+114 %) |
+| Wahrscheinlichkeit Plus | 49 % | 48 % | 46 % |
+| Zwischendurch −20 % beruehrt | 6 % | 35 % | 61 % |
+| Zwischendurch +20 % beruehrt | 10 % | 39 % | 61 % |
+| Verlust im Ø der schlechtesten 5 % | -25 % | -44 % | -65 % |
 
-Stresstests (historische Marktschocks, uebertragen mit Beta 1,65):
-Finanzkrise 2007–09 -75 %, Dotcom-Crash 2000–02 -67 %, Corona-Crash 2020 -50 %, Zinsschock 2022 -38 %, Schwarzer Montag 1987 -32 %
-Quartalszahlen am 2027-02-09 eingerechnet als Sprung mit ±12 % typischer Bewegung (geschaetzt).
-⚠ Tagesverlust -24 % in den Daten: Event/Split/Datenfehler prüfen
+Stresstests (historische Marktschocks, uebertragen mit Beta 2,71):
+Finanzkrise 2007–09 -90 %, Dotcom-Crash 2000–02 -84 %, Corona-Crash 2020 -68 %, Zinsschock 2022 -54 %, Schwarzer Montag 1987 -46 %
+Quartalszahlen am 2027-02-02 eingerechnet als Sprung mit ±16 % typischer Bewegung (geschaetzt).
+⚠ Tagesverlust -33 % in den Daten: Event/Split/Datenfehler prüfen
+
+### MU Micron Technology, Inc. – 859,81 (Schwankung jetzt 103 % p.a., Trend +1, Momentum +2)
+
+| Szenario | 1 Woche | 1 Monat | 3 Monate |
+|---|---|---|---|
+| Crash (schlechteste 5 %) | 678,17 (-21 %) | 551,54 (-36 %) | 441,10 (-49 %) |
+| Schwach (25 %) | 782,44 (-9 %) | 715,68 (-17 %) | 653,78 (-24 %) |
+| Basis (Median) | 858,16 (-0 %) | 855,33 (-1 %) | 854,40 (-1 %) |
+| Gut (75 %) | 940,22 (+9 %) | 1.030,39 (+20 %) | 1.118,03 (+30 %) |
+| Sehr gut (beste 5 %) | 1.087,94 (+27 %) | 1.328,03 (+54 %) | 1.679,55 (+95 %) |
+| Wahrscheinlichkeit Plus | 49 % | 49 % | 49 % |
+| Zwischendurch −20 % beruehrt | 8 % | 34 % | 53 % |
+| Zwischendurch +20 % beruehrt | 12 % | 41 % | 59 % |
+| Verlust im Ø der schlechtesten 5 % | -26 % | -43 % | -56 % |
+
+Stresstests (historische Marktschocks, uebertragen mit Beta 2,57):
+Finanzkrise 2007–09 -89 %, Dotcom-Crash 2000–02 -82 %, Corona-Crash 2020 -66 %, Zinsschock 2022 -52 %, Schwarzer Montag 1987 -45 %
+⚠ Tagesverlust -17 % in den Daten: Event/Split/Datenfehler prüfen
 
 ## So liest du das
 - Jede Zeile ist eine Verteilung moeglicher Kurse, kein Kursziel. Die Simulation nutzt die bisherige Schwankung (inkl. seltener grosser Tagesbewegungen), den Trend, das Marktumfeld und bekannte Zahlentermine.
