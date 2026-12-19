@@ -1,147 +1,183 @@
 {
- "updated_utc": "2026-12-18 11:35",
- "expected_us_last_day": "2026-12-17",
+ "updated_utc": "2026-12-19 01:40",
+ "expected_us_last_day": "2026-12-18",
  "ok": 56,
  "total": 56,
  "symbols": {
   "NVDA": {
-   "status": "ok",
+   "status": "stale",
    "bars": 1254,
    "first": "2021-12-20",
    "last": "2026-12-17",
-   "warnings": []
+   "warnings": [
+    "veraltet: letzter Kurs 2026-12-17, erwartet 2026-12-18"
+   ]
   },
   "GOOGL": {
-   "status": "ok",
+   "status": "stale",
    "bars": 1254,
    "first": "2021-12-20",
    "last": "2026-12-17",
-   "warnings": []
+   "warnings": [
+    "veraltet: letzter Kurs 2026-12-17, erwartet 2026-12-18"
+   ]
   },
   "AAPL": {
-   "status": "ok",
+   "status": "stale",
    "bars": 1254,
    "first": "2021-12-20",
    "last": "2026-12-17",
-   "warnings": []
+   "warnings": [
+    "veraltet: letzter Kurs 2026-12-17, erwartet 2026-12-18"
+   ]
   },
   "META": {
-   "status": "ok",
+   "status": "stale",
    "bars": 1254,
    "first": "2021-12-20",
    "last": "2026-12-17",
-   "warnings": []
+   "warnings": [
+    "veraltet: letzter Kurs 2026-12-17, erwartet 2026-12-18"
+   ]
   },
   "ASML": {
-   "status": "ok",
+   "status": "stale",
    "bars": 1254,
    "first": "2021-12-20",
    "last": "2026-12-17",
-   "warnings": []
+   "warnings": [
+    "veraltet: letzter Kurs 2026-12-17, erwartet 2026-12-18"
+   ]
   },
   "TSM": {
-   "status": "ok",
+   "status": "stale",
    "bars": 1254,
    "first": "2021-12-20",
    "last": "2026-12-17",
-   "warnings": []
+   "warnings": [
+    "veraltet: letzter Kurs 2026-12-17, erwartet 2026-12-18"
+   ]
   },
   "AVGO": {
-   "status": "ok",
+   "status": "stale",
    "bars": 1254,
    "first": "2021-12-20",
    "last": "2026-12-17",
-   "warnings": []
+   "warnings": [
+    "veraltet: letzter Kurs 2026-12-17, erwartet 2026-12-18"
+   ]
   },
   "MU": {
-   "status": "ok",
+   "status": "stale",
    "bars": 1254,
    "first": "2021-12-20",
    "last": "2026-12-17",
-   "warnings": []
+   "warnings": [
+    "veraltet: letzter Kurs 2026-12-17, erwartet 2026-12-18"
+   ]
   },
   "NOW": {
-   "status": "ok",
+   "status": "stale",
    "bars": 1254,
    "first": "2021-12-20",
    "last": "2026-12-17",
-   "warnings": []
+   "warnings": [
+    "veraltet: letzter Kurs 2026-12-17, erwartet 2026-12-18"
+   ]
   },
   "SPOT": {
-   "status": "ok",
+   "status": "stale",
    "bars": 1254,
    "first": "2021-12-20",
    "last": "2026-12-17",
-   "warnings": []
+   "warnings": [
+    "veraltet: letzter Kurs 2026-12-17, erwartet 2026-12-18"
+   ]
   },
   "TTWO": {
-   "status": "ok",
+   "status": "stale",
    "bars": 1254,
    "first": "2021-12-20",
    "last": "2026-12-17",
-   "warnings": []
+   "warnings": [
+    "veraltet: letzter Kurs 2026-12-17, erwartet 2026-12-18"
+   ]
   },
   "APP": {
-   "status": "ok",
+   "status": "stale",
    "bars": 1254,
    "first": "2021-12-20",
    "last": "2026-12-17",
-   "warnings": []
+   "warnings": [
+    "veraltet: letzter Kurs 2026-12-17, erwartet 2026-12-18"
+   ]
   },
   "ZBH": {
-   "status": "ok",
+   "status": "stale",
    "bars": 1254,
    "first": "2021-12-20",
    "last": "2026-12-17",
-   "warnings": []
+   "warnings": [
+    "veraltet: letzter Kurs 2026-12-17, erwartet 2026-12-18"
+   ]
   },
   "TDY": {
-   "status": "ok",
+   "status": "stale",
    "bars": 1254,
    "first": "2021-12-20",
    "last": "2026-12-17",
-   "warnings": []
+   "warnings": [
+    "veraltet: letzter Kurs 2026-12-17, erwartet 2026-12-18"
+   ]
   },
   "KO": {
-   "status": "ok",
+   "status": "stale",
    "bars": 1254,
    "first": "2021-12-20",
    "last": "2026-12-17",
-   "warnings": []
+   "warnings": [
+    "veraltet: letzter Kurs 2026-12-17, erwartet 2026-12-18"
+   ]
   },
   "ON": {
-   "status": "ok",
+   "status": "stale",
    "bars": 1254,
    "first": "2021-12-20",
    "last": "2026-12-17",
-   "warnings": []
+   "warnings": [
+    "veraltet: letzter Kurs 2026-12-17, erwartet 2026-12-18"
+   ]
   },
   "BE": {
-   "status": "ok",
+   "status": "stale",
    "bars": 1254,
    "first": "2021-12-20",
    "last": "2026-12-17",
-   "warnings": []
+   "warnings": [
+    "veraltet: letzter Kurs 2026-12-17, erwartet 2026-12-18"
+   ]
   },
   "GEV": {
-   "status": "ok",
+   "status": "stale",
    "bars": 685,
    "first": "2024-03-27",
    "last": "2026-12-17",
-   "warnings": []
+   "warnings": [
+    "veraltet: letzter Kurs 2026-12-17, erwartet 2026-12-18"
+   ]
   },
   "^GSPC": {
    "status": "ok",
-   "bars": 1254,
+   "bars": 1255,
    "first": "2021-12-20",
-   "last": "2026-12-17",
+   "last": "2026-12-18",
    "warnings": []
   },
   "^NDX": {
    "status": "ok",
-   "bars": 1254,
+   "bars": 1255,
    "first": "2021-12-20",
-   "last": "2026-12-17",
+   "last": "2026-12-18",
    "warnings": []
   },
   "^GDAXI": {
@@ -160,80 +196,96 @@
   },
   "^VIX": {
    "status": "ok",
-   "bars": 1257,
+   "bars": 1258,
    "first": "2021-12-20",
-   "last": "2026-12-17",
+   "last": "2026-12-18",
    "warnings": []
   },
   "^TNX": {
    "status": "ok",
    "bars": 1255,
-   "first": "2021-12-17",
-   "last": "2026-12-17",
+   "first": "2021-12-20",
+   "last": "2026-12-18",
    "warnings": []
   },
   "GC=F": {
    "status": "ok",
-   "bars": 1257,
+   "bars": 1258,
    "first": "2021-12-20",
-   "last": "2026-12-17",
+   "last": "2026-12-18",
    "warnings": []
   },
   "SPY": {
-   "status": "ok",
+   "status": "stale",
    "bars": 1254,
    "first": "2021-12-20",
    "last": "2026-12-17",
-   "warnings": []
+   "warnings": [
+    "veraltet: letzter Kurs 2026-12-17, erwartet 2026-12-18"
+   ]
   },
   "RSP": {
-   "status": "ok",
+   "status": "stale",
    "bars": 1254,
    "first": "2021-12-20",
    "last": "2026-12-17",
-   "warnings": []
+   "warnings": [
+    "veraltet: letzter Kurs 2026-12-17, erwartet 2026-12-18"
+   ]
   },
   "IWM": {
-   "status": "ok",
+   "status": "stale",
    "bars": 1254,
    "first": "2021-12-20",
    "last": "2026-12-17",
-   "warnings": []
+   "warnings": [
+    "veraltet: letzter Kurs 2026-12-17, erwartet 2026-12-18"
+   ]
   },
   "HYG": {
-   "status": "ok",
+   "status": "stale",
    "bars": 1254,
    "first": "2021-12-20",
    "last": "2026-12-17",
-   "warnings": []
+   "warnings": [
+    "veraltet: letzter Kurs 2026-12-17, erwartet 2026-12-18"
+   ]
   },
   "LQD": {
-   "status": "ok",
+   "status": "stale",
    "bars": 1254,
    "first": "2021-12-20",
    "last": "2026-12-17",
-   "warnings": []
+   "warnings": [
+    "veraltet: letzter Kurs 2026-12-17, erwartet 2026-12-18"
+   ]
   },
   "TLT": {
-   "status": "ok",
+   "status": "stale",
    "bars": 1254,
    "first": "2021-12-20",
    "last": "2026-12-17",
-   "warnings": []
+   "warnings": [
+    "veraltet: letzter Kurs 2026-12-17, erwartet 2026-12-18"
+   ]
   },
   "XLY": {
-   "status": "ok",
+   "status": "stale",
    "bars": 1254,
    "first": "2021-12-20",
    "last": "2026-12-17",
-   "warnings": []
+   "warnings": [
+    "veraltet: letzter Kurs 2026-12-17, erwartet 2026-12-18"
+   ]
   },
   "XLP": {
-   "status": "ok",
+   "status": "stale",
    "bars": 1254,
    "first": "2021-12-20",
    "last": "2026-12-17",
-   "warnings": []
+   "warnings": [
+    "veraltet: letzter Kurs 2026-12-17, erwartet 2026-12-18"
+   ]
   },
   "SXR8.DE": {
    "status": "ok",
@@ -266,137 +318,169 @@
    ]
   },
   "TQQQ": {
-   "status": "ok",
+   "status": "stale",
    "bars": 1254,
    "first": "2021-12-20",
    "last": "2026-12-17",
-   "warnings": []
+   "warnings": [
+    "veraltet: letzter Kurs 2026-12-17, erwartet 2026-12-18"
+   ]
   },
   "BTC-EUR": {
    "status": "ok",
-   "bars": 1827,
-   "first": "2021-12-18",
-   "last": "2026-12-18",
+   "bars": 1826,
+   "first": "2021-12-19",
+   "last": "2026-12-19",
    "warnings": []
   },
   "BTC-USD": {
    "status": "ok",
-   "bars": 1827,
-   "first": "2021-12-18",
-   "last": "2026-12-18",
+   "bars": 1826,
+   "first": "2021-12-19",
+   "last": "2026-12-19",
    "warnings": []
   },
   "EURUSD=X": {
    "status": "ok",
-   "bars": 1299,
+   "bars": 1300,
    "first": "2021-12-20",
-   "last": "2026-12-17",
+   "last": "2026-12-18",
    "warnings": []
   },
   "PLTR": {
-   "status": "ok",
+   "status": "stale",
    "bars": 1254,
    "first": "2021-12-20",
    "last": "2026-12-17",
-   "warnings": []
+   "warnings": [
+    "veraltet: letzter Kurs 2026-12-17, erwartet 2026-12-18"
+   ]
   },
   "TSLA": {
-   "status": "ok",
+   "status": "stale",
    "bars": 1254,
    "first": "2021-12-20",
    "last": "2026-12-17",
-   "warnings": []
+   "warnings": [
+    "veraltet: letzter Kurs 2026-12-17, erwartet 2026-12-18"
+   ]
   },
   "AMD": {
-   "status": "ok",
+   "status": "stale",
    "bars": 1254,
    "first": "2021-12-20",
    "last": "2026-12-17",
-   "warnings": []
+   "warnings": [
+    "veraltet: letzter Kurs 2026-12-17, erwartet 2026-12-18"
+   ]
   },
   "ARM": {
-   "status": "ok",
+   "status": "stale",
    "bars": 819,
    "first": "2023-09-14",
    "last": "2026-12-17",
-   "warnings": []
+   "warnings": [
+    "veraltet: letzter Kurs 2026-12-17, erwartet 2026-12-18"
+   ]
   },
   "MRVL": {
-   "status": "ok",
+   "status": "stale",
    "bars": 1254,
    "first": "2021-12-20",
    "last": "2026-12-17",
-   "warnings": []
+   "warnings": [
+    "veraltet: letzter Kurs 2026-12-17, erwartet 2026-12-18"
+   ]
   },
   "SMCI": {
-   "status": "ok",
+   "status": "stale",
    "bars": 1254,
    "first": "2021-12-20",
    "last": "2026-12-17",
-   "warnings": []
+   "warnings": [
+    "veraltet: letzter Kurs 2026-12-17, erwartet 2026-12-18"
+   ]
   },
   "CRWD": {
-   "status": "ok",
+   "status": "stale",
    "bars": 1254,
    "first": "2021-12-20",
    "last": "2026-12-17",
-   "warnings": []
+   "warnings": [
+    "veraltet: letzter Kurs 2026-12-17, erwartet 2026-12-18"
+   ]
   },
   "NET": {
-   "status": "ok",
+   "status": "stale",
    "bars": 1254,
    "first": "2021-12-20",
    "last": "2026-12-17",
-   "warnings": []
+   "warnings": [
+    "veraltet: letzter Kurs 2026-12-17, erwartet 2026-12-18"
+   ]
   },
   "SHOP": {
-   "status": "ok",
+   "status": "stale",
    "bars": 1254,
    "first": "2021-12-20",
    "last": "2026-12-17",
-   "warnings": []
+   "warnings": [
+    "veraltet: letzter Kurs 2026-12-17, erwartet 2026-12-18"
+   ]
   },
   "COIN": {
-   "status": "ok",
+   "status": "stale",
    "bars": 1254,
    "first": "2021-12-20",
    "last": "2026-12-17",
-   "warnings": []
+   "warnings": [
+    "veraltet: letzter Kurs 2026-12-17, erwartet 2026-12-18"
+   ]
   },
   "HOOD": {
-   "status": "ok",
+   "status": "stale",
    "bars": 1254,
    "first": "2021-12-20",
    "last": "2026-12-17",
-   "warnings": []
+   "warnings": [
+    "veraltet: letzter Kurs 2026-12-17, erwartet 2026-12-18"
+   ]
   },
   "SOFI": {
-   "status": "ok",
+   "status": "stale",
    "bars": 1254,
    "first": "2021-12-20",
    "last": "2026-12-17",
-   "warnings": []
+   "warnings": [
+    "veraltet: letzter Kurs 2026-12-17, erwartet 2026-12-18"
+   ]
   },
   "UBER": {
-   "status": "ok",
+   "status": "stale",
    "bars": 1254,
    "first": "2021-12-20",
    "last": "2026-12-17",
-   "warnings": []
+   "warnings": [
+    "veraltet: letzter Kurs 2026-12-17, erwartet 2026-12-18"
+   ]
   },
   "RKLB": {
-   "status": "ok",
+   "status": "stale",
    "bars": 1254,
    "first": "2021-12-20",
    "last": "2026-12-17",
-   "warnings": []
+   "warnings": [
+    "veraltet: letzter Kurs 2026-12-17, erwartet 2026-12-18"
+   ]
   },
   "IONQ": {
-   "status": "ok",
+   "status": "stale",
    "bars": 1254,
    "first": "2021-12-20",
    "last": "2026-12-17",
-   "warnings": []
+   "warnings": [
+    "veraltet: letzter Kurs 2026-12-17, erwartet 2026-12-18"
+   ]
   }
  }
 }

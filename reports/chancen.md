@@ -1,5 +1,5 @@
 # Chancen-Radar 2026-12-17
-Stand 2026-12-18 11:37 UTC. Monte-Carlo-Simulation mit 5000 Pfaden je Aktie, Makro-Score +0, Quartalszahlen als Kurssprung am Termin. _Modellrechnung auf Basis vergangener Schwankungen, keine Prognose, keine Anlageberatung. Nachrichten und Politik sind nicht eingerechnet._
+Stand 2026-12-19 01:41 UTC. Monte-Carlo-Simulation mit 5000 Pfaden je Aktie, Makro-Score +0, Quartalszahlen als Kurssprung am Termin. _Modellrechnung auf Basis vergangener Schwankungen, keine Prognose, keine Anlageberatung. Nachrichten und Politik sind nicht eingerechnet._
 
 ## Rangliste: Wahrscheinlichkeit fuer +20 % in 3 Monaten
 
@@ -25,8 +25,8 @@ Stand 2026-12-18 11:37 UTC. Monte-Carlo-Simulation mit 5000 Pfaden je Aktie, Mak
 | **NVDA** | 137,77 | **28 %** | 28 % | 1,0 | -2,3 % | -44 % / +74 % | 30 % | 2027-02-24 | hohe Chance · hohes Risiko |
 | **ON** | 70,80 | **27 %** | 29 % | 0,9 | -2,9 % | -46 % / +73 % | 31 % | 2027-02-08 | hohe Chance · hohes Risiko |
 | **META** | 703,80 | **27 %** | 15 % | 1,8 | +3,3 % | -32 % / +52 % | 26 % | 2027-01-27 | hohe Chance · moderates Risiko |
+| **TSM** | 357,07 | **25 %** | 22 % | 1,1 | -0,1 % | -36 % / +56 % | 29 % | 2027-01-14 | hohe Chance · hohes Risiko |
 | **TSLA** | 376,03 | **25 %** | 27 % | 0,9 | -3,4 % | -42 % / +63 % | 26 % | 2027-01-27 | hohe Chance · hohes Risiko |
-| **TSM** | 357,07 | **25 %** | 22 % | 1,1 | +0,0 % | -36 % / +56 % | 29 % | 2027-01-14 | hohe Chance · hohes Risiko |
 | **SOFI** | 12,61 | **24 %** | 30 % | 0,8 | -4,9 % | -44 % / +62 % | 24 % | 2027-01-29 | geringe Chance · hohes Risiko |
 | **ASML** | 1.396,20 | **23 %** | 21 % | 1,1 | -0,2 % | -36 % / +53 % | 25 % | 2027-01-27 | geringe Chance · hohes Risiko |
 | **SPOT** | 582,15 | **22 %** | 16 % | 1,4 | +0,7 % | -32 % / +46 % | 20 % | 2027-02-09 | mittlere Chance |
