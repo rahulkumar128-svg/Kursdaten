@@ -1,16 +1,16 @@
 # Backtest: Auswahlverfahren ueber S&P 500 + DAX 40
-Stand: 2026-12-13 07:45 UTC. Reine Simulation, keine Anlageberatung.
+Stand: 2026-12-20 11:34 UTC. Reine Simulation, keine Anlageberatung.
 
-Zeitraum: 2022-12-02 bis 2026-11-30, 207 Wochen (nicht ueberlappend). Aktien geladen: 539 von 544. Je Regel 5 Aktien, Haltedauer 5 Handelstage.
+Zeitraum: 2022-12-09 bis 2026-12-07, 207 Wochen (nicht ueberlappend). Aktien geladen: 539 von 544. Je Regel 5 Aktien, Haltedauer 5 Handelstage.
 
 ## Rendite pro Woche vor Kosten (Brutto)
 
 | Regel | Mittel | Median | Wochen im Plus | schlechteste | beste | Gesamt (aufgezinst) |
 |---|---|---|---|---|---|---|
-| vorsichtig | +0.23 % | +0.27 % | 57 % | -8.2 % | +5.6 % | +56 % |
-| ausgewogen | +0.21 % | +0.27 % | 55 % | -9.4 % | +7.0 % | +45 % |
-| riskant | +0.66 % | +0.48 % | 54 % | -16.2 % | +19.8 % | +180 % |
-| zufall | +0.33 % | +0.44 % | 60 % | -11.8 % | +7.3 % | +90 % |
+| vorsichtig | +0.22 % | +0.27 % | 57 % | -8.2 % | +5.6 % | +51 % |
+| ausgewogen | +0.20 % | +0.27 % | 55 % | -9.4 % | +7.0 % | +43 % |
+| riskant | +0.66 % | +0.48 % | 54 % | -16.2 % | +19.8 % | +182 % |
+| zufall | +0.32 % | +0.32 % | 60 % | -12.0 % | +7.2 % | +87 % |
 | alle_aktien | +0.34 % | +0.39 % | 61 % | -11.8 % | +7.3 % | +93 % |
 
 ## Besser als Zufall?
@@ -19,9 +19,9 @@ Unterschied pro Woche zur Zufallsauswahl (Mittel aus vielen Ziehungen). t-Wert u
 
 | Regel | Mittel Unterschied | t-Wert | Wochen besser als Zufall |
 |---|---|---|---|
-| vorsichtig | -0.10 % | -0.71 | 47 % |
-| ausgewogen | -0.13 % | -0.91 | 48 % |
-| riskant | +0.33 % | +0.94 | 52 % |
+| vorsichtig | -0.11 % | -0.76 | 46 % |
+| ausgewogen | -0.12 % | -0.88 | 47 % |
+| riskant | +0.34 % | +0.97 | 51 % |
 
 ## Kosten
 
@@ -29,8 +29,8 @@ Bei 100 EUR und 1.00 EUR je Order kosten 5 Aktien pro Woche (Kauf und Verkauf) e
 
 | Regel | Mittel nach Kosten |
 |---|---|
-| vorsichtig | -9.77 % |
-| ausgewogen | -9.79 % |
+| vorsichtig | -9.78 % |
+| ausgewogen | -9.80 % |
 | riskant | -9.34 % |
 
 ## Was die Zahlen nicht zeigen
