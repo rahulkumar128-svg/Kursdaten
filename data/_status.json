@@ -1,265 +1,265 @@
 {
- "updated_utc": "2026-12-19 10:58",
- "expected_us_last_day": "2026-12-18",
+ "updated_utc": "2026-12-22 03:31",
+ "expected_us_last_day": "2026-12-21",
  "ok": 56,
  "total": 56,
  "symbols": {
   "NVDA": {
    "status": "ok",
-   "bars": 1255,
-   "first": "2021-12-20",
-   "last": "2026-12-18",
+   "bars": 1254,
+   "first": "2021-12-22",
+   "last": "2026-12-21",
    "warnings": []
   },
   "GOOGL": {
    "status": "ok",
-   "bars": 1255,
-   "first": "2021-12-20",
-   "last": "2026-12-18",
+   "bars": 1254,
+   "first": "2021-12-22",
+   "last": "2026-12-21",
    "warnings": []
   },
   "AAPL": {
    "status": "ok",
-   "bars": 1255,
-   "first": "2021-12-20",
-   "last": "2026-12-18",
+   "bars": 1254,
+   "first": "2021-12-22",
+   "last": "2026-12-21",
    "warnings": []
   },
   "META": {
    "status": "ok",
-   "bars": 1255,
-   "first": "2021-12-20",
-   "last": "2026-12-18",
+   "bars": 1254,
+   "first": "2021-12-22",
+   "last": "2026-12-21",
    "warnings": []
   },
   "ASML": {
    "status": "ok",
-   "bars": 1255,
-   "first": "2021-12-20",
-   "last": "2026-12-18",
+   "bars": 1254,
+   "first": "2021-12-22",
+   "last": "2026-12-21",
    "warnings": []
   },
   "TSM": {
    "status": "ok",
-   "bars": 1255,
-   "first": "2021-12-20",
-   "last": "2026-12-18",
+   "bars": 1254,
+   "first": "2021-12-22",
+   "last": "2026-12-21",
    "warnings": []
   },
   "AVGO": {
    "status": "ok",
-   "bars": 1255,
-   "first": "2021-12-20",
-   "last": "2026-12-18",
+   "bars": 1254,
+   "first": "2021-12-22",
+   "last": "2026-12-21",
    "warnings": []
   },
   "MU": {
    "status": "ok",
-   "bars": 1255,
-   "first": "2021-12-20",
-   "last": "2026-12-18",
+   "bars": 1254,
+   "first": "2021-12-22",
+   "last": "2026-12-21",
    "warnings": []
   },
   "NOW": {
    "status": "ok",
-   "bars": 1255,
-   "first": "2021-12-20",
-   "last": "2026-12-18",
+   "bars": 1254,
+   "first": "2021-12-22",
+   "last": "2026-12-21",
    "warnings": []
   },
   "SPOT": {
    "status": "ok",
-   "bars": 1255,
-   "first": "2021-12-20",
-   "last": "2026-12-18",
+   "bars": 1254,
+   "first": "2021-12-22",
+   "last": "2026-12-21",
    "warnings": []
   },
   "TTWO": {
    "status": "ok",
-   "bars": 1255,
-   "first": "2021-12-20",
-   "last": "2026-12-18",
+   "bars": 1254,
+   "first": "2021-12-22",
+   "last": "2026-12-21",
    "warnings": []
   },
   "APP": {
    "status": "ok",
-   "bars": 1255,
-   "first": "2021-12-20",
-   "last": "2026-12-18",
+   "bars": 1254,
+   "first": "2021-12-22",
+   "last": "2026-12-21",
    "warnings": []
   },
   "ZBH": {
    "status": "ok",
-   "bars": 1255,
-   "first": "2021-12-20",
-   "last": "2026-12-18",
+   "bars": 1254,
+   "first": "2021-12-22",
+   "last": "2026-12-21",
    "warnings": []
   },
   "TDY": {
    "status": "ok",
-   "bars": 1255,
-   "first": "2021-12-20",
-   "last": "2026-12-18",
+   "bars": 1254,
+   "first": "2021-12-22",
+   "last": "2026-12-21",
    "warnings": []
   },
   "KO": {
    "status": "ok",
-   "bars": 1255,
-   "first": "2021-12-20",
-   "last": "2026-12-18",
+   "bars": 1254,
+   "first": "2021-12-22",
+   "last": "2026-12-21",
    "warnings": []
   },
   "ON": {
    "status": "ok",
-   "bars": 1255,
-   "first": "2021-12-20",
-   "last": "2026-12-18",
+   "bars": 1254,
+   "first": "2021-12-22",
+   "last": "2026-12-21",
    "warnings": []
   },
   "BE": {
    "status": "ok",
-   "bars": 1255,
-   "first": "2021-12-20",
-   "last": "2026-12-18",
+   "bars": 1254,
+   "first": "2021-12-22",
+   "last": "2026-12-21",
    "warnings": []
   },
   "GEV": {
    "status": "ok",
-   "bars": 686,
+   "bars": 687,
    "first": "2024-03-27",
-   "last": "2026-12-18",
+   "last": "2026-12-21",
    "warnings": []
   },
   "^GSPC": {
    "status": "ok",
-   "bars": 1255,
-   "first": "2021-12-20",
-   "last": "2026-12-18",
+   "bars": 1254,
+   "first": "2021-12-22",
+   "last": "2026-12-21",
    "warnings": []
   },
   "^NDX": {
    "status": "ok",
-   "bars": 1255,
-   "first": "2021-12-20",
-   "last": "2026-12-18",
+   "bars": 1254,
+   "first": "2021-12-22",
+   "last": "2026-12-21",
    "warnings": []
   },
   "^GDAXI": {
    "status": "ok",
    "bars": 1275,
-   "first": "2021-12-20",
-   "last": "2026-12-18",
+   "first": "2021-12-21",
+   "last": "2026-12-21",
    "warnings": []
   },
   "^STOXX50E": {
    "status": "ok",
    "bars": 1257,
-   "first": "2021-12-20",
-   "last": "2026-12-18",
+   "first": "2021-12-21",
+   "last": "2026-12-21",
    "warnings": []
   },
   "^VIX": {
    "status": "ok",
    "bars": 1258,
-   "first": "2021-12-20",
-   "last": "2026-12-18",
+   "first": "2021-12-21",
+   "last": "2026-12-21",
    "warnings": []
   },
   "^TNX": {
    "status": "ok",
    "bars": 1255,
-   "first": "2021-12-20",
-   "last": "2026-12-18",
+   "first": "2021-12-21",
+   "last": "2026-12-21",
    "warnings": []
   },
   "GC=F": {
    "status": "ok",
    "bars": 1258,
-   "first": "2021-12-20",
-   "last": "2026-12-18",
+   "first": "2021-12-21",
+   "last": "2026-12-21",
    "warnings": []
   },
   "SPY": {
    "status": "ok",
-   "bars": 1255,
-   "first": "2021-12-20",
-   "last": "2026-12-18",
+   "bars": 1254,
+   "first": "2021-12-22",
+   "last": "2026-12-21",
    "warnings": []
   },
   "RSP": {
    "status": "ok",
-   "bars": 1255,
-   "first": "2021-12-20",
-   "last": "2026-12-18",
+   "bars": 1254,
+   "first": "2021-12-22",
+   "last": "2026-12-21",
    "warnings": []
   },
   "IWM": {
    "status": "ok",
-   "bars": 1255,
-   "first": "2021-12-20",
-   "last": "2026-12-18",
+   "bars": 1254,
+   "first": "2021-12-22",
+   "last": "2026-12-21",
    "warnings": []
   },
   "HYG": {
    "status": "ok",
-   "bars": 1255,
-   "first": "2021-12-20",
-   "last": "2026-12-18",
+   "bars": 1254,
+   "first": "2021-12-22",
+   "last": "2026-12-21",
    "warnings": []
   },
   "LQD": {
    "status": "ok",
-   "bars": 1255,
-   "first": "2021-12-20",
-   "last": "2026-12-18",
+   "bars": 1254,
+   "first": "2021-12-22",
+   "last": "2026-12-21",
    "warnings": []
   },
   "TLT": {
    "status": "ok",
-   "bars": 1255,
-   "first": "2021-12-20",
-   "last": "2026-12-18",
+   "bars": 1254,
+   "first": "2021-12-22",
+   "last": "2026-12-21",
    "warnings": []
   },
   "XLY": {
    "status": "ok",
-   "bars": 1255,
-   "first": "2021-12-20",
-   "last": "2026-12-18",
+   "bars": 1254,
+   "first": "2021-12-22",
+   "last": "2026-12-21",
    "warnings": []
   },
   "XLP": {
    "status": "ok",
-   "bars": 1255,
-   "first": "2021-12-20",
-   "last": "2026-12-18",
+   "bars": 1254,
+   "first": "2021-12-22",
+   "last": "2026-12-21",
    "warnings": []
   },
   "SXR8.DE": {
    "status": "ok",
-   "bars": 1272,
-   "first": "2021-12-20",
+   "bars": 1271,
+   "first": "2021-12-21",
    "last": "2026-12-17",
    "warnings": []
   },
   "NVD.DE": {
    "status": "ok",
-   "bars": 1275,
-   "first": "2021-12-20",
+   "bars": 1274,
+   "first": "2021-12-21",
    "last": "2026-12-18",
    "warnings": []
   },
   "FB2A.DE": {
    "status": "ok",
-   "bars": 1275,
-   "first": "2021-12-20",
+   "bars": 1274,
+   "first": "2021-12-21",
    "last": "2026-12-18",
    "warnings": []
   },
   "QQQ3.MI": {
    "status": "ok",
-   "bars": 1269,
-   "first": "2021-12-20",
+   "bars": 1268,
+   "first": "2021-12-21",
    "last": "2026-12-17",
    "warnings": [
     "2026-12-17: Tagesbewegung +16% (Ereignis oder Datenfehler pruefen)"
@@ -267,135 +267,135 @@
   },
   "TQQQ": {
    "status": "ok",
-   "bars": 1255,
-   "first": "2021-12-20",
-   "last": "2026-12-18",
+   "bars": 1254,
+   "first": "2021-12-22",
+   "last": "2026-12-21",
    "warnings": []
   },
   "BTC-EUR": {
    "status": "ok",
-   "bars": 1827,
-   "first": "2021-12-19",
-   "last": "2026-12-19",
+   "bars": 1826,
+   "first": "2021-12-22",
+   "last": "2026-12-22",
    "warnings": []
   },
   "BTC-USD": {
    "status": "ok",
-   "bars": 1827,
-   "first": "2021-12-19",
-   "last": "2026-12-19",
+   "bars": 1826,
+   "first": "2021-12-22",
+   "last": "2026-12-22",
    "warnings": []
   },
   "EURUSD=X": {
    "status": "ok",
-   "bars": 1300,
-   "first": "2021-12-20",
-   "last": "2026-12-18",
+   "bars": 1299,
+   "first": "2021-12-22",
+   "last": "2026-12-21",
    "warnings": []
   },
   "PLTR": {
    "status": "ok",
-   "bars": 1255,
-   "first": "2021-12-20",
-   "last": "2026-12-18",
+   "bars": 1254,
+   "first": "2021-12-22",
+   "last": "2026-12-21",
    "warnings": []
   },
   "TSLA": {
    "status": "ok",
-   "bars": 1255,
-   "first": "2021-12-20",
-   "last": "2026-12-18",
+   "bars": 1254,
+   "first": "2021-12-22",
+   "last": "2026-12-21",
    "warnings": []
   },
   "AMD": {
    "status": "ok",
-   "bars": 1255,
-   "first": "2021-12-20",
-   "last": "2026-12-18",
+   "bars": 1254,
+   "first": "2021-12-22",
+   "last": "2026-12-21",
    "warnings": []
   },
   "ARM": {
    "status": "ok",
-   "bars": 820,
+   "bars": 821,
    "first": "2023-09-14",
-   "last": "2026-12-18",
+   "last": "2026-12-21",
    "warnings": []
   },
   "MRVL": {
    "status": "ok",
-   "bars": 1255,
-   "first": "2021-12-20",
-   "last": "2026-12-18",
+   "bars": 1254,
+   "first": "2021-12-22",
+   "last": "2026-12-21",
    "warnings": []
   },
   "SMCI": {
    "status": "ok",
-   "bars": 1255,
-   "first": "2021-12-20",
-   "last": "2026-12-18",
+   "bars": 1254,
+   "first": "2021-12-22",
+   "last": "2026-12-21",
    "warnings": []
   },
   "CRWD": {
    "status": "ok",
-   "bars": 1255,
-   "first": "2021-12-20",
-   "last": "2026-12-18",
+   "bars": 1254,
+   "first": "2021-12-22",
+   "last": "2026-12-21",
    "warnings": []
   },
   "NET": {
    "status": "ok",
-   "bars": 1255,
-   "first": "2021-12-20",
-   "last": "2026-12-18",
+   "bars": 1254,
+   "first": "2021-12-22",
+   "last": "2026-12-21",
    "warnings": []
   },
   "SHOP": {
    "status": "ok",
-   "bars": 1255,
-   "first": "2021-12-20",
-   "last": "2026-12-18",
+   "bars": 1254,
+   "first": "2021-12-22",
+   "last": "2026-12-21",
    "warnings": []
   },
   "COIN": {
    "status": "ok",
-   "bars": 1255,
-   "first": "2021-12-20",
-   "last": "2026-12-18",
+   "bars": 1254,
+   "first": "2021-12-22",
+   "last": "2026-12-21",
    "warnings": []
   },
   "HOOD": {
    "status": "ok",
-   "bars": 1255,
-   "first": "2021-12-20",
-   "last": "2026-12-18",
+   "bars": 1254,
+   "first": "2021-12-22",
+   "last": "2026-12-21",
    "warnings": []
   },
   "SOFI": {
    "status": "ok",
-   "bars": 1255,
-   "first": "2021-12-20",
-   "last": "2026-12-18",
+   "bars": 1254,
+   "first": "2021-12-22",
+   "last": "2026-12-21",
    "warnings": []
   },
   "UBER": {
    "status": "ok",
-   "bars": 1255,
-   "first": "2021-12-20",
-   "last": "2026-12-18",
+   "bars": 1254,
+   "first": "2021-12-22",
+   "last": "2026-12-21",
    "warnings": []
   },
   "RKLB": {
    "status": "ok",
-   "bars": 1255,
-   "first": "2021-12-20",
-   "last": "2026-12-18",
+   "bars": 1254,
+   "first": "2021-12-22",
+   "last": "2026-12-21",
    "warnings": []
   },
   "IONQ": {
    "status": "ok",
-   "bars": 1255,
-   "first": "2021-12-20",
-   "last": "2026-12-18",
+   "bars": 1254,
+   "first": "2021-12-22",
+   "last": "2026-12-21",
    "warnings": []
   }
  }
