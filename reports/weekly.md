@@ -1,25 +1,25 @@
 # Wochenbericht bis 2026-12-21
-Stand: 2026-12-23 02:54 UTC. _Regelbasierte Auswertung von Schlusskursen. Keine Prognose, keine Anlageberatung._
+Stand: 2026-12-23 12:39 UTC. _Regelbasierte Auswertung von Schlusskursen. Keine Prognose, keine Anlageberatung._
 
 ## Die Woche in 5 Punkten
 - VIX bei 17: ruhiger Markt.
-- US-Rendite 10J steigt um 17 bp: Gegenwind fuer hoch bewertete Wachstumsaktien.
+- US-Rendite 10J steigt um 15 bp: Gegenwind fuer hoch bewertete Wachstumsaktien.
 - Makro-Score +1 (freundlich, Phase: Uebergangsphase), vorher +0: Stimmung hat sich verbessert.
 - Breite der Watchlist: 10 von 18 Aktien ueber ihrer 200-Tage-Linie.
 - Bester Wert: ARM +29,8 %, schwaechster: ZBH -3,2 %.
-- Kaufsignale aktuell: TDY, TSLA; Signalwechsel in der Woche: 25.
+- Kaufsignale aktuell: TDY, TSLA; Signalwechsel in der Woche: 23.
 
 ## Maerkte
 | Markt | Stand | Woche | 1M | 3M | YTD |
 |---|---|---|---|---|---|
-| S&P 500 | 7.318,07 | +6,2 % | +5,9 % | -5,0 % | +6,9 % |
-| Nasdaq 100 | 27.528,26 | +7,0 % | +10,0 % | -9,7 % | +9,0 % |
+| S&P 500 | 7.349,16 | +5,2 % | +2,4 % | -5,4 % | +7,4 % |
+| Nasdaq 100 | 27.897,92 | +7,5 % | +5,2 % | -9,2 % | +10,5 % |
 | DAX | 25.786,97 | +1,7 % | +4,0 % | +1,5 % | +5,3 % |
 | Euro Stoxx 50 | 6.160,26 | +1,4 % | +3,7 % | -2,2 % | +6,3 % |
-| VIX (Angst) | 17,35 | -31,7 % | -34,8 % | +10,7 % | +16,1 % |
-| US-Rendite 10J | 5.01 % | +17 bp | +10 bp | -10 bp | +85 bp |
-| Gold | 3.623,70 | -3,1 % | +3,1 % | -16,1 % | -16,5 % |
-| Bitcoin (EUR) | 44.135,68 | +5,8 % | -19,6 % | -40,3 % | -40,8 % |
+| VIX (Angst) | 17,00 | -30,9 % | -52,6 % | +12,0 % | +13,7 % |
+| US-Rendite 10J | 5.01 % | +15 bp | -4 bp | +4 bp | +85 bp |
+| Gold | 3.607,30 | -3,5 % | +2,6 % | -16,5 % | -16,9 % |
+| Bitcoin (EUR) | 44.311,10 | +3,5 % | -18,4 % | -40,7 % | -40,6 % |
 | EUR/USD | 1,07 | -0,3 % | -2,4 % | -5,9 % | -8,9 % |
 
 ## Makro: jetzt vs. vor einer Woche
@@ -37,16 +37,14 @@ Stand: 2026-12-23 02:54 UTC. _Regelbasierte Auswertung von Schlusskursen. Keine 
 - **ASML**: MEIDEN → **BEOBACHTEN**
 - **AVGO**: BEOBACHTEN → **WARTEN (nicht hinterherlaufen)**
 - **BE**: MEIDEN → **BEOBACHTEN**
-- **BTC-EUR**: MEIDEN → **BEOBACHTEN**
-- **BTC-USD**: MEIDEN → **BEOBACHTEN**
 - **GEV**: MEIDEN → **BEOBACHTEN**
 - **GOOGL**: MEIDEN → **BEOBACHTEN**
 - **MU**: BEOBACHTEN → **WARTEN (nicht hinterherlaufen)**
 - **NOW**: BEOBACHTEN → **MEIDEN**
-- **NVD.DE**: MEIDEN → **BEOBACHTEN**
 - **NVDA**: MEIDEN → **BEOBACHTEN**
 - **ON**: MEIDEN → **BEOBACHTEN**
 - **QQQ3.MI**: MEIDEN → **BEOBACHTEN**
+- **SXR8.DE**: BEOBACHTEN → **WARTEN (nicht hinterherlaufen)**
 - **TDY**: BEOBACHTEN → **EINSTIEG (neuer Zyklus)**
 - **TQQQ**: MEIDEN → **BEOBACHTEN**
 - **TSM**: MEIDEN → **BEOBACHTEN**
@@ -114,11 +112,11 @@ Aktien mit mehr als 15 % Abstand zum 52-Wochen-Hoch. Ein Kaufsignal braucht **2 
 | NVDA | -41 % | 1/2 | TRIX-Kaufkreuz | Abwaertstrend (Kurs<EMA50<EMA200) | 8,1 | +63 % | 2027-02-24 |
 | HOOD | -40 % | 0/2 | – | Abwaertstrend (Kurs<EMA50<EMA200) | 23,3 | +54 % | 2027-02-10 |
 | BE | -39 % | 1/2 | Kurs zurueck ueber EMA20 | – | 38,4 | +32 % | 2027-02-04 |
-| MU | -34 % | 0/2 | – | MACD-Schwung laesst nach | 3,8 | +62 % | 2027-03-24 |
+| MU | -34 % | 0/2 | – | MACD-Schwung laesst nach | 3,8 | +61 % | 2027-03-24 |
 | APP | -32 % | 0/2 | – | am oberen Bollinger-Band; weit ueber EMA20 | 23,0 | -1 % | 2027-02-10 |
 | UBER | -31 % | 0/2 | – | Abwaertstrend (Kurs<EMA50<EMA200); TRIX negativ | 13,8 | +57 % | 2027-02-03 |
 | GEV | -30 % | 1/2 | Kurs zurueck ueber EMA20 | – | 30,2 | +33 % | 2027-01-27 |
-| ASML | -29 % | 1/2 | Kurs zurueck ueber EMA20 | Abwaertstrend (Kurs<EMA50<EMA200) | 21,1 | +40 % | 2027-01-27 |
+| ASML | -29 % | 1/2 | Kurs zurueck ueber EMA20 | Abwaertstrend (Kurs<EMA50<EMA200) | 21,1 | +39 % | 2027-01-27 |
 | GOOGL | -28 % | 0/2 | – | Abwaertstrend (Kurs<EMA50<EMA200) | 18,8 | +35 % | 2027-02-03 |
 | TSM | -26 % | 0/2 | – | Abwaertstrend (Kurs<EMA50<EMA200) | 14,8 | +65 % | 2027-01-14 |
 | AMD | -22 % | 1/2 | Kurs zurueck ueber EMA20 | – | 27,0 | +27 % | 2027-02-02 |
@@ -141,7 +139,7 @@ Keine Quartalszahlen der Watchlist in den naechsten 14 Tagen.
 | APP | 496,16 | +14,9 % | -26 % | -32 % | 73 | +1/+2/+1 = +4 | WARTEN (nicht hinterherlaufen) | GEWINNE SICHERN | 23,0 | -1 % |
 | AMD | 504,94 | +23,6 % | +136 % | -22 % | 56 | +1/+2/+1 = +4 | WARTEN (nicht hinterherlaufen) | HALTEN (Zyklus laeuft) | 27,0 | +27 % |
 | AVGO | 399,79 | +15,1 % | +16 % | -17 % | 70 | +1/+2/+1 = +4 | WARTEN (nicht hinterherlaufen) | GEWINNE SICHERN | 12,6 | +26 % |
-| MU | 800,00 | +8,2 % | +181 % | -34 % | 54 | +1/+1/+1 = +3 | WARTEN (nicht hinterherlaufen) | HALTEN (Zyklus laeuft) | 3,8 | +62 % |
+| MU | 800,00 | +8,2 % | +181 % | -34 % | 54 | +1/+1/+1 = +3 | WARTEN (nicht hinterherlaufen) | HALTEN (Zyklus laeuft) | 3,8 | +61 % |
 | RKLB | 61,12 | +7,4 % | -12 % | -59 % | 58 | -1/+2/+1 = +2 | BEOBACHTEN | HALTEN / BEOBACHTEN | 785,7 | +47 % |
 | ARM | 197,20 | +29,8 % | +80 % | -55 % | 58 | -1/+2/+1 = +2 | BEOBACHTEN | GEWINNE SICHERN | 60,5 | +34 % |
 | IONQ | 36,23 | +27,6 % | -19 % | -50 % | 63 | -1/+2/+1 = +2 | BEOBACHTEN | HALTEN / BEOBACHTEN | -22,7 | +48 % |
@@ -152,7 +150,7 @@ Keine Quartalszahlen der Watchlist in den naechsten 14 Tagen.
 | SMCI | 26,45 | +24,8 % | -10 % | -47 % | 54 | -1/+1/+1 = +1 | BEOBACHTEN | HALTEN / BEOBACHTEN | 3,7 | +63 % |
 | NVDA | 141,44 | +14,4 % | -24 % | -41 % | 46 | -1/+1/+1 = +1 | BEOBACHTEN | HALTEN / BEOBACHTEN | 8,1 | +63 % |
 | HOOD | 75,05 | +12,1 % | -34 % | -40 % | 53 | -1/+1/+1 = +1 | BEOBACHTEN | HALTEN / BEOBACHTEN | 23,3 | +54 % |
-| ASML | 1.408,56 | +10,8 % | +32 % | -29 % | 53 | -1/+1/+1 = +1 | BEOBACHTEN | HALTEN / BEOBACHTEN | 21,1 | +40 % |
+| ASML | 1.408,56 | +10,8 % | +32 % | -29 % | 53 | -1/+1/+1 = +1 | BEOBACHTEN | HALTEN / BEOBACHTEN | 21,1 | +39 % |
 | GOOGL | 290,16 | +8,8 % | -7 % | -28 % | 54 | -1/+1/+1 = +1 | BEOBACHTEN | HALTEN / BEOBACHTEN | 18,8 | +35 % |
 | TSM | 358,04 | +10,8 % | +19 % | -26 % | 51 | -1/+1/+1 = +1 | BEOBACHTEN | HALTEN / BEOBACHTEN | 14,8 | +65 % |
 | SPOT | 611,14 | -1,4 % | +5 % | -6 % | 50 | +1/-1/+1 = +1 | BEOBACHTEN | HALTEN / BEOBACHTEN | 36,0 | +5 % |

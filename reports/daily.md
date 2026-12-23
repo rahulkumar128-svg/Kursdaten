@@ -1,5 +1,5 @@
 # Tagesbericht 2026-12-21
-Stand: 2026-12-23 02:54 UTC, Schlusskurse vom 2026-12-21. _Regelbasierte Auswertung von Schlusskursen. Keine Prognose, keine Anlageberatung._
+Stand: 2026-12-23 12:39 UTC, Schlusskurse vom 2026-12-21. _Regelbasierte Auswertung von Schlusskursen. Keine Prognose, keine Anlageberatung._
 
 ## Auf einen Blick
 - VIX bei 17: ruhiger Markt.
@@ -11,16 +11,14 @@ Stand: 2026-12-23 02:54 UTC, Schlusskurse vom 2026-12-21. _Regelbasierte Auswert
 - **TSLA**: EINSTIEG (neuer Zyklus) – MACD kreuzt Null nach oben; Kurs zurueck ueber EMA20
 
 ## Verkaufssignale (nur relevant, falls im Bestand)
-- **GEWINNE SICHERN**: AVGO, APP, PLTR, ARM, FB2A.DE
-- **AUSSTIEG**: NOW, TTWO, SOFI, UBER
+- **GEWINNE SICHERN**: AVGO, APP, PLTR, ARM
+- **AUSSTIEG**: NOW, TTWO, SOFI, UBER, NVD.DE, BTC-EUR, BTC-USD
 
 ## Signalwechsel seit 2026-12-18
-- **BTC-EUR**: MEIDEN → **BEOBACHTEN**
-- **BTC-USD**: MEIDEN → **BEOBACHTEN**
 - **NOW**: BEOBACHTEN → **MEIDEN**
-- **NVD.DE**: MEIDEN → **BEOBACHTEN**
 - **NVDA**: MEIDEN → **BEOBACHTEN**
 - **ON**: EINSTIEG (neuer Zyklus) → **BEOBACHTEN**
+- **SXR8.DE**: BEOBACHTEN → **WARTEN (nicht hinterherlaufen)**
 - **TDY**: WARTEN (nicht hinterherlaufen) → **EINSTIEG (neuer Zyklus)**
 - **CRWD**: EINSTIEG (neuer Zyklus) → **WARTEN (nicht hinterherlaufen)**
 - **TSLA**: MEIDEN → **EINSTIEG (neuer Zyklus)**
@@ -28,14 +26,14 @@ Stand: 2026-12-23 02:54 UTC, Schlusskurse vom 2026-12-21. _Regelbasierte Auswert
 ## Maerkte
 | Markt | Stand | 1T | 1W | 1M | YTD |
 |---|---|---|---|---|---|
-| S&P 500 | 7.318,07 | -0,4 % | +6,2 % | +5,9 % | +6,9 % |
-| Nasdaq 100 | 27.528,26 | -1,3 % | +7,0 % | +10,0 % | +9,0 % |
+| S&P 500 | 7.349,16 | +0,7 % | +5,2 % | +2,4 % | +7,4 % |
+| Nasdaq 100 | 27.897,92 | +0,3 % | +7,5 % | +5,2 % | +10,5 % |
 | DAX | 25.786,97 | +1,3 % | +1,7 % | +4,0 % | +5,3 % |
 | Euro Stoxx 50 | 6.160,26 | +0,6 % | +1,4 % | +3,7 % | +6,3 % |
-| VIX (Angst) | 17,35 | +2,1 % | -31,7 % | -34,8 % | +16,1 % |
-| US-Rendite 10J | 5.01 % | +0 bp | +17 bp | +10 bp | +85 bp |
-| Gold | 3.623,70 | -0,3 % | -3,1 % | +3,1 % | -16,5 % |
-| Bitcoin (EUR) | 44.135,68 | +5,0 % | +5,8 % | -19,6 % | -40,8 % |
+| VIX (Angst) | 17,00 | -2,2 % | -30,9 % | -52,6 % | +13,7 % |
+| US-Rendite 10J | 5.01 % | +3 bp | +15 bp | -4 bp | +85 bp |
+| Gold | 3.607,30 | -0,8 % | -3,5 % | +2,6 % | -16,9 % |
+| Bitcoin (EUR) | 44.311,10 | -1,2 % | +3,5 % | -18,4 % | -40,6 % |
 | EUR/USD | 1,07 | +0,2 % | -0,3 % | -2,4 % | -8,9 % |
 
 ## Makro
@@ -61,7 +59,7 @@ Stand: 2026-12-23 02:54 UTC, Schlusskurse vom 2026-12-21. _Regelbasierte Auswert
 | APP | 496,16 | +14,9 % | -26 % | -32 % | 73 | +1/+2/+1 = +4 | WARTEN (nicht hinterherlaufen) | GEWINNE SICHERN | 23,0 | -1 % |
 | AMD | 504,94 | +23,6 % | +136 % | -22 % | 56 | +1/+2/+1 = +4 | WARTEN (nicht hinterherlaufen) | HALTEN (Zyklus laeuft) | 27,0 | +27 % |
 | AVGO | 399,79 | +15,1 % | +16 % | -17 % | 70 | +1/+2/+1 = +4 | WARTEN (nicht hinterherlaufen) | GEWINNE SICHERN | 12,6 | +26 % |
-| MU | 800,00 | +8,2 % | +181 % | -34 % | 54 | +1/+1/+1 = +3 | WARTEN (nicht hinterherlaufen) | HALTEN (Zyklus laeuft) | 3,8 | +62 % |
+| MU | 800,00 | +8,2 % | +181 % | -34 % | 54 | +1/+1/+1 = +3 | WARTEN (nicht hinterherlaufen) | HALTEN (Zyklus laeuft) | 3,8 | +61 % |
 | RKLB | 61,12 | +7,4 % | -12 % | -59 % | 58 | -1/+2/+1 = +2 | BEOBACHTEN | HALTEN / BEOBACHTEN | 785,7 | +47 % |
 | ARM | 197,20 | +29,8 % | +80 % | -55 % | 58 | -1/+2/+1 = +2 | BEOBACHTEN | GEWINNE SICHERN | 60,5 | +34 % |
 | IONQ | 36,23 | +27,6 % | -19 % | -50 % | 63 | -1/+2/+1 = +2 | BEOBACHTEN | HALTEN / BEOBACHTEN | -22,7 | +48 % |
@@ -72,7 +70,7 @@ Stand: 2026-12-23 02:54 UTC, Schlusskurse vom 2026-12-21. _Regelbasierte Auswert
 | SMCI | 26,45 | +24,8 % | -10 % | -47 % | 54 | -1/+1/+1 = +1 | BEOBACHTEN | HALTEN / BEOBACHTEN | 3,7 | +63 % |
 | NVDA | 141,44 | +14,4 % | -24 % | -41 % | 46 | -1/+1/+1 = +1 | BEOBACHTEN | HALTEN / BEOBACHTEN | 8,1 | +63 % |
 | HOOD | 75,05 | +12,1 % | -34 % | -40 % | 53 | -1/+1/+1 = +1 | BEOBACHTEN | HALTEN / BEOBACHTEN | 23,3 | +54 % |
-| ASML | 1.408,56 | +10,8 % | +32 % | -29 % | 53 | -1/+1/+1 = +1 | BEOBACHTEN | HALTEN / BEOBACHTEN | 21,1 | +40 % |
+| ASML | 1.408,56 | +10,8 % | +32 % | -29 % | 53 | -1/+1/+1 = +1 | BEOBACHTEN | HALTEN / BEOBACHTEN | 21,1 | +39 % |
 | GOOGL | 290,16 | +8,8 % | -7 % | -28 % | 54 | -1/+1/+1 = +1 | BEOBACHTEN | HALTEN / BEOBACHTEN | 18,8 | +35 % |
 | TSM | 358,04 | +10,8 % | +19 % | -26 % | 51 | -1/+1/+1 = +1 | BEOBACHTEN | HALTEN / BEOBACHTEN | 14,8 | +65 % |
 | SPOT | 611,14 | -1,4 % | +5 % | -6 % | 50 | +1/-1/+1 = +1 | BEOBACHTEN | HALTEN / BEOBACHTEN | 36,0 | +5 % |
@@ -89,13 +87,13 @@ Stand: 2026-12-23 02:54 UTC, Schlusskurse vom 2026-12-21. _Regelbasierte Auswert
 ## ETFs & Krypto
 | Aktie | Kurs | 1W | YTD | vom 52W-Hoch | RSI | Score T/M/Mk = Σ | Signal (ohne Bestand) | Signal (im Bestand) | KGV fwd | Ziel-Potenzial |
 |---|---|---|---|---|---|---|---|---|---|---|
-| SXR8.DE | 722,78 | +1,3 % | +15 % | -4 % | 51 | +1/-2/+1 = +0 | BEOBACHTEN | HALTEN / BEOBACHTEN | – | – |
-| NVD.DE | 132,08 | +11,7 % | -17 % | -38 % | 48 | -1/+1/+1 = +1 | BEOBACHTEN | HALTEN / BEOBACHTEN | – | – |
-| FB2A.DE | 682,70 | +9,0 % | +22 % | +0 % | 74 | +2/+2/+1 = +5 | WARTEN (nicht hinterherlaufen) | GEWINNE SICHERN | – | – |
-| QQQ3.MI | 273,76 | +9,5 % | -0 % | -38 % | 51 | -1/+1/+1 = +1 | BEOBACHTEN | HALTEN / BEOBACHTEN | – | – |
+| SXR8.DE | 737,56 | +3,4 % | +17 % | -2 % | 57 | +1/+1/+1 = +3 | WARTEN (nicht hinterherlaufen) | HALTEN (Zyklus laeuft) | – | – |
+| NVD.DE | 126,38 | +12,1 % | -21 % | -41 % | 45 | -2/+0/+1 = -1 | MEIDEN | AUSSTIEG | – | – |
+| FB2A.DE | 684,60 | +9,7 % | +23 % | +0 % | 74 | +2/+2/+1 = +5 | WARTEN (nicht hinterherlaufen) | HALTEN (Zyklus laeuft) | – | – |
+| QQQ3.MI | 277,78 | +11,2 % | +1 % | -37 % | 51 | -1/+1/+1 = +1 | BEOBACHTEN | HALTEN / BEOBACHTEN | – | – |
 | TQQQ | 54,19 | +23,0 % | +3 % | -38 % | 54 | -1/+1/+1 = +1 | BEOBACHTEN | HALTEN / BEOBACHTEN | – | – |
-| BTC-EUR | 44.135,68 | +5,8 % | -41 % | -43 % | 43 | -2/+0/– = -2 | BEOBACHTEN | HALTEN / BEOBACHTEN | – | – |
-| BTC-USD | 47.171,83 | +5,4 % | -46 % | -46 % | 41 | -2/+0/– = -2 | BEOBACHTEN | HALTEN / BEOBACHTEN | – | – |
+| BTC-EUR | 44.311,10 | +3,5 % | -41 % | -42 % | 43 | -2/+0/– = -2 | MEIDEN | AUSSTIEG | – | – |
+| BTC-USD | 47.305,00 | +3,5 % | -46 % | -45 % | 42 | -2/+0/– = -2 | MEIDEN | AUSSTIEG | – | – |
 
 ## Ruecksetzer-Kandidaten
 Aktien mit mehr als 15 % Abstand zum 52-Wochen-Hoch. Ein Kaufsignal braucht **2 Rebound-Zeichen** (RSI-Wende, MACD-Nulldurchgang, Rueckeroberung EMA20, TRIX-Kreuz).
@@ -114,11 +112,11 @@ Aktien mit mehr als 15 % Abstand zum 52-Wochen-Hoch. Ein Kaufsignal braucht **2 
 | NVDA | -41 % | 1/2 | TRIX-Kaufkreuz | Abwaertstrend (Kurs<EMA50<EMA200) | 8,1 | +63 % | 2027-02-24 |
 | HOOD | -40 % | 0/2 | – | Abwaertstrend (Kurs<EMA50<EMA200) | 23,3 | +54 % | 2027-02-10 |
 | BE | -39 % | 1/2 | Kurs zurueck ueber EMA20 | – | 38,4 | +32 % | 2027-02-04 |
-| MU | -34 % | 0/2 | – | MACD-Schwung laesst nach | 3,8 | +62 % | 2027-03-24 |
+| MU | -34 % | 0/2 | – | MACD-Schwung laesst nach | 3,8 | +61 % | 2027-03-24 |
 | APP | -32 % | 0/2 | – | am oberen Bollinger-Band; weit ueber EMA20 | 23,0 | -1 % | 2027-02-10 |
 | UBER | -31 % | 0/2 | – | Abwaertstrend (Kurs<EMA50<EMA200); TRIX negativ | 13,8 | +57 % | 2027-02-03 |
 | GEV | -30 % | 1/2 | Kurs zurueck ueber EMA20 | – | 30,2 | +33 % | 2027-01-27 |
-| ASML | -29 % | 1/2 | Kurs zurueck ueber EMA20 | Abwaertstrend (Kurs<EMA50<EMA200) | 21,1 | +40 % | 2027-01-27 |
+| ASML | -29 % | 1/2 | Kurs zurueck ueber EMA20 | Abwaertstrend (Kurs<EMA50<EMA200) | 21,1 | +39 % | 2027-01-27 |
 | GOOGL | -28 % | 0/2 | – | Abwaertstrend (Kurs<EMA50<EMA200) | 18,8 | +35 % | 2027-02-03 |
 | TSM | -26 % | 0/2 | – | Abwaertstrend (Kurs<EMA50<EMA200) | 14,8 | +65 % | 2027-01-14 |
 | AMD | -22 % | 1/2 | Kurs zurueck ueber EMA20 | – | 27,0 | +27 % | 2027-02-02 |
@@ -130,7 +128,7 @@ Aktien mit mehr als 15 % Abstand zum 52-Wochen-Hoch. Ein Kaufsignal braucht **2 
 Keine Quartalszahlen der Watchlist in den naechsten 14 Tagen.
 
 ## Datenqualitaet
-Abruf 2026-12-23 02:54 UTC: 56 von 56 Tickern geladen.
+Abruf 2026-12-23 12:38 UTC: 56 von 56 Tickern geladen.
 - NVDA: veraltet: letzter Kurs 2026-12-21, erwartet 2026-12-22
 - GOOGL: veraltet: letzter Kurs 2026-12-21, erwartet 2026-12-22
 - AAPL: veraltet: letzter Kurs 2026-12-21, erwartet 2026-12-22
@@ -149,6 +147,10 @@ Abruf 2026-12-23 02:54 UTC: 56 von 56 Tickern geladen.
 - ON: veraltet: letzter Kurs 2026-12-21, erwartet 2026-12-22
 - BE: veraltet: letzter Kurs 2026-12-21, erwartet 2026-12-22
 - GEV: veraltet: letzter Kurs 2026-12-21, erwartet 2026-12-22
+- ^GSPC: veraltet: letzter Kurs 2026-12-21, erwartet 2026-12-22
+- ^NDX: veraltet: letzter Kurs 2026-12-21, erwartet 2026-12-22
+- ^VIX: veraltet: letzter Kurs 2026-12-21, erwartet 2026-12-22
+- ^TNX: veraltet: letzter Kurs 2026-12-21, erwartet 2026-12-22
 - SPY: veraltet: letzter Kurs 2026-12-21, erwartet 2026-12-22
 - RSP: veraltet: letzter Kurs 2026-12-21, erwartet 2026-12-22
 - IWM: veraltet: letzter Kurs 2026-12-21, erwartet 2026-12-22
@@ -157,8 +159,7 @@ Abruf 2026-12-23 02:54 UTC: 56 von 56 Tickern geladen.
 - TLT: veraltet: letzter Kurs 2026-12-21, erwartet 2026-12-22
 - XLY: veraltet: letzter Kurs 2026-12-21, erwartet 2026-12-22
 - XLP: veraltet: letzter Kurs 2026-12-21, erwartet 2026-12-22
-- SXR8.DE: veraltet: letzter Kurs 2026-12-17, erwartet 2026-12-22
-- QQQ3.MI: veraltet: letzter Kurs 2026-12-17, erwartet 2026-12-22; 2026-12-17: Tagesbewegung +16% (Ereignis oder Datenfehler pruefen)
+- QQQ3.MI: 2026-12-17: Tagesbewegung +16% (Ereignis oder Datenfehler pruefen)
 - TQQQ: veraltet: letzter Kurs 2026-12-21, erwartet 2026-12-22
 - PLTR: veraltet: letzter Kurs 2026-12-21, erwartet 2026-12-22
 - TSLA: veraltet: letzter Kurs 2026-12-21, erwartet 2026-12-22
