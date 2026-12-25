@@ -1,5 +1,5 @@
 # Tagesbericht 2026-12-24
-Stand: 2026-12-25 02:46 UTC, Schlusskurse vom 2026-12-24. _Regelbasierte Auswertung von Schlusskursen. Keine Prognose, keine Anlageberatung._
+Stand: 2026-12-25 12:34 UTC, Schlusskurse vom 2026-12-24. _Regelbasierte Auswertung von Schlusskursen. Keine Prognose, keine Anlageberatung._
 
 ## Auf einen Blick
 - VIX bei 15: ruhiger Markt.
@@ -28,7 +28,7 @@ Stand: 2026-12-25 02:46 UTC, Schlusskurse vom 2026-12-24. _Regelbasierte Auswert
 | VIX (Angst) | 14,82 | -5,5 % | -27,3 % | -47,6 % | -0,9 % |
 | US-Rendite 10J | 5.03 % | +0 bp | +6 bp | +12 bp | +86 bp |
 | Gold | 3.646,70 | +0,8 % | -2,4 % | +2,4 % | -16,0 % |
-| Bitcoin (EUR) | 46.251,43 | +5,0 % | +4,9 % | -5,2 % | -38,0 % |
+| Bitcoin (EUR) | 47.097,49 | +2,6 % | +8,4 % | +12,5 % | -36,9 % |
 | EUR/USD | 1,07 | -0,3 % | +0,0 % | -2,6 % | -9,1 % |
 
 ## Makro
@@ -87,8 +87,8 @@ Stand: 2026-12-25 02:46 UTC, Schlusskurse vom 2026-12-24. _Regelbasierte Auswert
 | FB2A.DE | 680,30 | +9,2 % | +22 % | -1 % | 72 | +2/+2/+1 = +5 | WARTEN (nicht hinterherlaufen) | GEWINNE SICHERN | – | – |
 | QQQ3.MI | 286,58 | +19,0 % | +5 % | -35 % | 53 | -1/+1/+1 = +1 | BEOBACHTEN | HALTEN / BEOBACHTEN | – | – |
 | TQQQ | 54,49 | +6,2 % | +4 % | -37 % | 55 | -1/+1/+1 = +1 | BEOBACHTEN | HALTEN / BEOBACHTEN | – | – |
-| BTC-EUR | 46.251,43 | +4,9 % | -38 % | -40 % | 49 | -1/+1/– = +0 | BEOBACHTEN | HALTEN / BEOBACHTEN | – | – |
-| BTC-USD | 49.472,60 | +5,2 % | -43 % | -43 % | 48 | -1/+1/– = +0 | BEOBACHTEN | HALTEN / BEOBACHTEN | – | – |
+| BTC-EUR | 47.097,49 | +8,4 % | -37 % | -39 % | 52 | -1/+1/– = +0 | BEOBACHTEN | HALTEN / BEOBACHTEN | – | – |
+| BTC-USD | 50.365,09 | +8,5 % | -42 % | -42 % | 50 | -1/+1/– = +0 | BEOBACHTEN | HALTEN / BEOBACHTEN | – | – |
 
 ## Ruecksetzer-Kandidaten
 Aktien mit mehr als 15 % Abstand zum 52-Wochen-Hoch. Ein Kaufsignal braucht **2 Rebound-Zeichen** (RSI-Wende, MACD-Nulldurchgang, Rueckeroberung EMA20, TRIX-Kreuz).
@@ -123,5 +123,5 @@ Aktien mit mehr als 15 % Abstand zum 52-Wochen-Hoch. Ein Kaufsignal braucht **2 
 Keine Quartalszahlen der Watchlist in den naechsten 14 Tagen.
 
 ## Datenqualitaet
-Abruf 2026-12-25 02:45 UTC: 56 von 56 Tickern geladen.
+Abruf 2026-12-25 12:34 UTC: 56 von 56 Tickern geladen.
 - QQQ3.MI: 2026-12-17: Tagesbewegung +16% (Ereignis oder Datenfehler pruefen)

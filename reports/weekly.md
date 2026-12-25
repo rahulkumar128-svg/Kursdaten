@@ -1,5 +1,5 @@
 # Wochenbericht bis 2026-12-24
-Stand: 2026-12-25 02:46 UTC. _Regelbasierte Auswertung von Schlusskursen. Keine Prognose, keine Anlageberatung._
+Stand: 2026-12-25 12:34 UTC. _Regelbasierte Auswertung von Schlusskursen. Keine Prognose, keine Anlageberatung._
 
 ## Die Woche in 5 Punkten
 - VIX bei 15: ruhiger Markt.
@@ -18,7 +18,7 @@ Stand: 2026-12-25 02:46 UTC. _Regelbasierte Auswertung von Schlusskursen. Keine 
 | VIX (Angst) | 14,82 | -27,3 % | -47,6 % | -7,8 % | -0,9 % |
 | US-Rendite 10J | 5.03 % | +6 bp | +12 bp | -16 bp | +86 bp |
 | Gold | 3.646,70 | -2,4 % | +2,4 % | -15,6 % | -16,0 % |
-| Bitcoin (EUR) | 46.251,43 | +4,9 % | -5,2 % | -36,2 % | -38,0 % |
+| Bitcoin (EUR) | 47.097,49 | +8,4 % | +12,5 % | -34,9 % | -36,9 % |
 | EUR/USD | 1,07 | +0,0 % | -2,6 % | -6,2 % | -9,1 % |
 
 ## Makro: jetzt vs. vor einer Woche

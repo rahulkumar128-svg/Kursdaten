@@ -1,5 +1,5 @@
 # Chancen-Radar 2026-12-24
-Stand 2026-12-25 02:47 UTC. Monte-Carlo-Simulation mit 5000 Pfaden je Aktie, Makro-Score +1, Quartalszahlen als Kurssprung am Termin. _Modellrechnung auf Basis vergangener Schwankungen, keine Prognose, keine Anlageberatung. Nachrichten und Politik sind nicht eingerechnet._
+Stand 2026-12-25 12:36 UTC. Monte-Carlo-Simulation mit 5000 Pfaden je Aktie, Makro-Score +1, Quartalszahlen als Kurssprung am Termin. _Modellrechnung auf Basis vergangener Schwankungen, keine Prognose, keine Anlageberatung. Nachrichten und Politik sind nicht eingerechnet._
 
 ## Rangliste: Wahrscheinlichkeit fuer +20 % in 3 Monaten
 
@@ -37,7 +37,7 @@ Stand 2026-12-25 02:47 UTC. Monte-Carlo-Simulation mit 5000 Pfaden je Aktie, Mak
 | **UBER** | 61,67 | **18 %** | 14 % | 1,2 | -1,0 % | -29 % / +39 % | 14 % | 2027-02-03 | mittlere Chance |
 | **ZBH** | 106,63 | **15 %** | 4 % | 3,3 | +3,2 % | -19 % / +31 % | 13 % | 2027-02-10 | mittlere Chance |
 | **AAPL** | 345,67 | **14 %** | 3 % | 4,5 | +3,6 % | -18 % / +29 % | 10 % | 2027-01-28 | mittlere Chance |
-| **KO** | 94,07 | **4 %** | 0 % | 7,0 | +2,6 % | -11 % / +18 % | 2 % | 2027-02-09 | ruhig |
+| **KO** | 94,07 | **4 %** | 0 % | 7,1 | +2,6 % | -11 % / +18 % | 2 % | 2027-02-09 | ruhig |
 
 **Chance/Risiko** = P(+20 %) geteilt durch P(−20 %) nach 3 Monaten. Ueber 1 heisst: ein Plus von 20 % ist im Modell wahrscheinlicher als ein Minus von 20 %.
 

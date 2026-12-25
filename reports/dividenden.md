@@ -21,7 +21,7 @@ Ex-Tage bis 2027-01-24, 70 Dividendenzahler aus 77 Werten. _Keine Anlageberatung
 | 2027-01-04 | 2027-01-01 | **CSCO** Cisco Systems, Inc. | 0,42 USD | **0,32 %** | 1,3 % | 4 | 44 % | 4/4, Median 0 T. |
 | 2026-12-30 | 2026-12-29 | **ZBH** Zimmer Biomet Holdings, Inc. | 0,24 USD | **0,23 %** | 0,9 % | 4 | 24 % | 4/4, Median 0 T. |
 | 2027-01-12 | 2027-01-11 | **GEV** GE Vernova Inc. | 0,50 USD | **0,06 %** | 0,2 % | 4 | 5 % | 4/4, Median 0 T. |
-| 2027-01-13 (geschaetzt) | 2027-01-12 | **MU** Micron Technology, Inc. | 0,15 USD | **0,02 %** | 0,1 % | 4 | 1 % | 4/4, Median 1 T. |
+| 2026-12-28 | 2026-12-25 | **MU** Micron Technology, Inc. | 0,15 USD | **0,02 %** | 0,1 % | 4 | 1 % | 4/4, Median 1 T. |
 
 ## Hoechste Dividendenrendite (12 Monate)
 
