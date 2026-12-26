@@ -1,5 +1,5 @@
 # Tagesbericht 2026-12-24
-Stand: 2026-12-26 02:38 UTC, Schlusskurse vom 2026-12-24. _Regelbasierte Auswertung von Schlusskursen. Keine Prognose, keine Anlageberatung._
+Stand: 2026-12-26 11:54 UTC, Schlusskurse vom 2026-12-24. _Regelbasierte Auswertung von Schlusskursen. Keine Prognose, keine Anlageberatung._
 
 ## Auf einen Blick
 - VIX bei 15: ruhiger Markt.
@@ -28,7 +28,7 @@ Stand: 2026-12-26 02:38 UTC, Schlusskurse vom 2026-12-24. _Regelbasierte Auswert
 | VIX (Angst) | 14,82 | -5,5 % | -27,3 % | -47,6 % | -0,9 % |
 | US-Rendite 10J | 5.03 % | +0 bp | +6 bp | +12 bp | +86 bp |
 | Gold | 3.646,70 | +0,8 % | -2,4 % | +2,4 % | -16,0 % |
-| Bitcoin (EUR) | 46.768,25 | +1,8 % | +7,6 % | +11,7 % | -37,3 % |
+| Bitcoin (EUR) | 46.034,82 | -0,9 % | +9,5 % | +15,9 % | -38,3 % |
 | EUR/USD | 1,07 | -0,3 % | +0,0 % | -2,6 % | -9,1 % |
 
 ## Makro
@@ -50,7 +50,7 @@ Stand: 2026-12-26 02:38 UTC, Schlusskurse vom 2026-12-24. _Regelbasierte Auswert
 | TDY | 667,25 | +1,3 % | +31 % | -3 % | 55 | +2/+2/+1 = +5 | WARTEN (nicht hinterherlaufen) | HALTEN (Zyklus laeuft) | 24,1 | +15 % |
 | PLTR | 208,16 | +6,9 % | +17 % | -0 % | 69 | +2/+2/+1 = +5 | WARTEN (nicht hinterherlaufen) | HALTEN (Zyklus laeuft) | 81,8 | +8 % |
 | NET | 396,92 | +8,4 % | +101 % | -0 % | 64 | +2/+2/+1 = +5 | WARTEN (nicht hinterherlaufen) | GEWINNE SICHERN | 212,4 | -4 % |
-| SHOP | 179,99 | +8,0 % | +12 % | +0 % | 70 | +2/+2/+1 = +5 | WARTEN (nicht hinterherlaufen) | GEWINNE SICHERN | 73,0 | -1 % |
+| SHOP | 179,99 | +8,0 % | +12 % | +0 % | 70 | +2/+2/+1 = +5 | WARTEN (nicht hinterherlaufen) | GEWINNE SICHERN | 73,0 | -2 % |
 | APP | 505,65 | +12,3 % | -25 % | -30 % | 74 | +1/+2/+1 = +4 | WARTEN (nicht hinterherlaufen) | GEWINNE SICHERN | 23,4 | -3 % |
 | TSLA | 393,52 | +4,7 % | -12 % | -19 % | 55 | +2/+1/+1 = +4 | WARTEN (nicht hinterherlaufen) | HALTEN (Zyklus laeuft) | 182,2 | +4 % |
 | AVGO | 398,38 | +2,6 % | +16 % | -17 % | 66 | +1/+2/+1 = +4 | WARTEN (nicht hinterherlaufen) | GEWINNE SICHERN | 12,9 | +26 % |
@@ -87,8 +87,8 @@ Stand: 2026-12-26 02:38 UTC, Schlusskurse vom 2026-12-24. _Regelbasierte Auswert
 | FB2A.DE | 680,30 | +9,2 % | +22 % | -1 % | 72 | +2/+2/+1 = +5 | WARTEN (nicht hinterherlaufen) | GEWINNE SICHERN | – | – |
 | QQQ3.MI | 286,58 | +19,0 % | +5 % | -35 % | 53 | -1/+1/+1 = +1 | BEOBACHTEN | HALTEN / BEOBACHTEN | – | – |
 | TQQQ | 54,49 | +6,2 % | +4 % | -37 % | 55 | -1/+1/+1 = +1 | BEOBACHTEN | HALTEN / BEOBACHTEN | – | – |
-| BTC-EUR | 46.768,25 | +7,6 % | -37 % | -39 % | 51 | -1/+1/– = +0 | BEOBACHTEN | HALTEN / BEOBACHTEN | – | – |
-| BTC-USD | 50.018,48 | +7,8 % | -43 % | -42 % | 50 | -1/+1/– = +0 | BEOBACHTEN | HALTEN / BEOBACHTEN | – | – |
+| BTC-EUR | 46.034,82 | +9,5 % | -38 % | -40 % | 49 | -1/+1/– = +0 | BEOBACHTEN | HALTEN / BEOBACHTEN | – | – |
+| BTC-USD | 49.250,16 | +9,5 % | -44 % | -43 % | 48 | -1/+1/– = +0 | BEOBACHTEN | HALTEN / BEOBACHTEN | – | – |
 
 ## Ruecksetzer-Kandidaten
 Aktien mit mehr als 15 % Abstand zum 52-Wochen-Hoch. Ein Kaufsignal braucht **2 Rebound-Zeichen** (RSI-Wende, MACD-Nulldurchgang, Rueckeroberung EMA20, TRIX-Kreuz).
@@ -123,5 +123,5 @@ Aktien mit mehr als 15 % Abstand zum 52-Wochen-Hoch. Ein Kaufsignal braucht **2 
 Keine Quartalszahlen der Watchlist in den naechsten 14 Tagen.
 
 ## Datenqualitaet
-Abruf 2026-12-26 02:37 UTC: 56 von 56 Tickern geladen.
+Abruf 2026-12-26 11:53 UTC: 56 von 56 Tickern geladen.
 - QQQ3.MI: 2026-12-17: Tagesbewegung +16% (Ereignis oder Datenfehler pruefen)

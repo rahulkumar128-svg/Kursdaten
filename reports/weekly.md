@@ -1,5 +1,5 @@
 # Wochenbericht bis 2026-12-24
-Stand: 2026-12-26 02:38 UTC. _Regelbasierte Auswertung von Schlusskursen. Keine Prognose, keine Anlageberatung._
+Stand: 2026-12-26 11:54 UTC. _Regelbasierte Auswertung von Schlusskursen. Keine Prognose, keine Anlageberatung._
 
 ## Die Woche in 5 Punkten
 - VIX bei 15: ruhiger Markt.
@@ -18,7 +18,7 @@ Stand: 2026-12-26 02:38 UTC. _Regelbasierte Auswertung von Schlusskursen. Keine 
 | VIX (Angst) | 14,82 | -27,3 % | -47,6 % | -7,8 % | -0,9 % |
 | US-Rendite 10J | 5.03 % | +6 bp | +12 bp | -16 bp | +86 bp |
 | Gold | 3.646,70 | -2,4 % | +2,4 % | -15,6 % | -16,0 % |
-| Bitcoin (EUR) | 46.768,25 | +7,6 % | +11,7 % | -35,4 % | -37,3 % |
+| Bitcoin (EUR) | 46.034,82 | +9,5 % | +15,9 % | -36,2 % | -38,3 % |
 | EUR/USD | 1,07 | +0,0 % | -2,6 % | -6,2 % | -9,1 % |
 
 ## Makro: jetzt vs. vor einer Woche
@@ -126,7 +126,7 @@ Keine Quartalszahlen der Watchlist in den naechsten 14 Tagen.
 | TDY | 667,25 | +1,3 % | +31 % | -3 % | 55 | +2/+2/+1 = +5 | WARTEN (nicht hinterherlaufen) | HALTEN (Zyklus laeuft) | 24,1 | +15 % |
 | PLTR | 208,16 | +6,9 % | +17 % | -0 % | 69 | +2/+2/+1 = +5 | WARTEN (nicht hinterherlaufen) | HALTEN (Zyklus laeuft) | 81,8 | +8 % |
 | NET | 396,92 | +8,4 % | +101 % | -0 % | 64 | +2/+2/+1 = +5 | WARTEN (nicht hinterherlaufen) | GEWINNE SICHERN | 212,4 | -4 % |
-| SHOP | 179,99 | +8,0 % | +12 % | +0 % | 70 | +2/+2/+1 = +5 | WARTEN (nicht hinterherlaufen) | GEWINNE SICHERN | 73,0 | -1 % |
+| SHOP | 179,99 | +8,0 % | +12 % | +0 % | 70 | +2/+2/+1 = +5 | WARTEN (nicht hinterherlaufen) | GEWINNE SICHERN | 73,0 | -2 % |
 | APP | 505,65 | +12,3 % | -25 % | -30 % | 74 | +1/+2/+1 = +4 | WARTEN (nicht hinterherlaufen) | GEWINNE SICHERN | 23,4 | -3 % |
 | TSLA | 393,52 | +4,7 % | -12 % | -19 % | 55 | +2/+1/+1 = +4 | WARTEN (nicht hinterherlaufen) | HALTEN (Zyklus laeuft) | 182,2 | +4 % |
 | AVGO | 398,38 | +2,6 % | +16 % | -17 % | 66 | +1/+2/+1 = +4 | WARTEN (nicht hinterherlaufen) | GEWINNE SICHERN | 12,9 | +26 % |
