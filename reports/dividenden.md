@@ -1,5 +1,5 @@
-# Dividenden-Radar 2026-12-25
-Ex-Tage bis 2027-01-24, 70 Dividendenzahler aus 77 Werten. _Keine Anlageberatung. Ex-Tage und Betraege von Yahoo Finance, bitte vor dem Kauf beim Unternehmen pruefen._
+# Dividenden-Radar 2026-12-26
+Ex-Tage bis 2027-01-25, 70 Dividendenzahler aus 77 Werten. _Keine Anlageberatung. Ex-Tage und Betraege von Yahoo Finance, bitte vor dem Kauf beim Unternehmen pruefen._
 
 ## Ex-Tag in den naechsten 30 Tagen (sortiert nach Rendite je Zahlung)
 
@@ -8,7 +8,7 @@ Ex-Tage bis 2027-01-24, 70 Dividendenzahler aus 77 Werten. _Keine Anlageberatung
 | 2027-01-18 | 2027-01-15 | **ENEL.MI** ENEL | 0,26 EUR | **2,58 %** | 4,9 % | 2 | 111 % ⚠ | 3/4, Median 17 T. |
 | 2027-01-12 | 2027-01-11 | **IBE.MC** ACCIONES IBERDROLA | 0,43 EUR | **1,79 %** | 2,9 % | 2 | 87 % | 3/4, Median 14 T. |
 | 2027-01-22 | 2027-01-21 | **PFE** Pfizer, Inc. | 0,43 USD | **1,61 %** | 6,4 % | 4 | 246 % ⚠ | 2/4, Median 2 T. |
-| 2026-12-28 | 2026-12-25 | **MO** Altria Group, Inc. | 1,11 USD | **1,43 %** | 5,5 % | 4 | 88 % | 4/4, Median 8 T. |
+| 2026-12-28 | 2026-12-25 | **MO** Altria Group, Inc. | 1,11 USD | **1,43 %** | 4,2 % | 4 | 88 % | 4/4, Median 8 T. |
 | 2026-12-29 | 2026-12-28 | **BTI** British American Tobacco Indus | 0,83 USD | **1,42 %** | 5,5 % | 4 | 84 % | 4/4, Median 3 T. |
 | 2027-01-08 | 2027-01-07 | **VZ** Verizon Communications Inc. | 0,71 USD | **1,38 %** | 5,5 % | 4 | 72 % | 4/4, Median 13 T. |
 | 2026-12-31 | 2026-12-30 | **TTE.PA** TOTALENERGIES | 0,90 EUR | **1,14 %** | 4,4 % | 4 | 40 % | 3/4, Median 7 T. |

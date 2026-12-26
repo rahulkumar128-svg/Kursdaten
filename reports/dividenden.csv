@@ -1,5 +1,5 @@
 ticker,name,waehrung,kurs,naechster_ex_tag,quelle_ex_tag,kauf_spaetestens,dividende_je_zahlung,rendite_je_zahlung,rendite_12m,zahlungen_pro_jahr,ausschuettungsquote,abschlag_aufgeholt,tage_bis_aufgeholt_median,letzter_ex_tag
-MO,"Altria Group, Inc.",USD,77.4200,2026-12-28,bestaetigt,2026-12-25,1.1100,0.0143,0.0554,4,0.8845,4/4,8,2026-09-15
+MO,"Altria Group, Inc.",USD,77.4200,2026-12-28,bestaetigt,2026-12-25,1.1100,0.0143,0.0417,4,0.8845,4/4,8,2026-09-15
 MU,"Micron Technology, Inc.",USD,760.1900,2026-12-28,bestaetigt,2026-12-25,0.1500,0.0002,0.0007,4,0.0051,4/4,1,2026-10-14
 BTI,British American Tobacco Indus,USD,59.0100,2026-12-29,bestaetigt,2026-12-28,0.8350,0.0142,0.0551,4,0.8397,4/4,3,2026-10-02
 ZBH,"Zimmer Biomet Holdings, Inc.",USD,106.6300,2026-12-30,bestaetigt,2026-12-29,0.2400,0.0023,0.0090,4,0.2424,4/4,0,2026-09-30
@@ -43,7 +43,7 @@ TSM,Taiwan Semiconductor Manufactur,USD,348.1100,2027-03-11,bestaetigt,2027-03-1
 META,"Meta Platforms, Inc.",USD,736.8900,2027-03-15,geschaetzt,2027-03-12,0.5250,0.0007,0.0028,4,0.0716,4/4,0,2026-12-14
 MRK,"Merck & Company, Inc.",USD,138.8600,2027-03-16,geschaetzt,2027-03-15,0.8800,0.0063,0.0247,4,3.4343,3/4,1,2026-12-15
 ARCC,Ares Capital Corporation,USD,18.2900,2027-03-16,geschaetzt,2027-03-15,0.4800,0.0262,0.1050,4,1.5738,2/4,18,2026-12-15
-PM,Philip Morris International Inc,USD,184.3700,2027-03-18,geschaetzt,2027-03-17,1.6000,0.0087,0.0413,4,0.8774,4/4,0,2026-12-24
+PM,Philip Morris International Inc,USD,184.3700,2027-03-18,geschaetzt,2027-03-17,1.6000,0.0087,0.0333,4,0.8774,4/4,0,2026-12-24
 ENI.MI,ENI,EUR,24.4700,2027-03-22,bestaetigt,2027-03-19,0.4600,0.0188,0.0625,4,0.4629,3/4,2,2026-12-07
 AVGO,Broadcom Inc.,USD,398.3800,2027-03-22,geschaetzt,2027-03-19,0.7200,0.0018,0.0067,4,0.2793,4/4,0,2026-12-21
 DTE.DE,DEUTSCHE TELEKOM AG N,EUR,29.1700,2027-04-01,geschaetzt,2027-03-31,1.0000,0.0343,0.0343,1,0.5376,2/3,18,2026-04-02
