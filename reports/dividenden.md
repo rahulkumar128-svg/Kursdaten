@@ -5,9 +5,9 @@ Ex-Tage bis 2027-01-30, 70 Dividendenzahler aus 77 Werten. _Keine Anlageberatung
 
 | Ex-Tag | Kauf spaetestens | Aktie | Dividende | Rendite je Zahlung | Rendite 12M | Zahlungen/Jahr | Ausschuettungsquote | Abschlag aufgeholt (letzte 4) |
 |---|---|---|---|---|---|---|---|---|
-| 2027-01-18 | 2027-01-15 | **ENEL.MI** ENEL | 0,26 EUR | **2,59 %** | 4,9 % | 2 | 111 % ⚠ | 3/4, Median 17 T. |
+| 2027-01-18 | 2027-01-15 | **ENEL.MI** ENEL | 0,26 EUR | **2,58 %** | 4,9 % | 2 | 111 % ⚠ | 3/4, Median 17 T. |
 | 2027-01-27 (geschaetzt) | 2027-01-26 | **NN.AS** NN GROUP | 1,55 EUR | **1,82 %** | 4,8 % | 2 | 57 % | 3/4, Median 20 T. |
-| 2027-01-12 | 2027-01-11 | **IBE.MC** ACCIONES IBERDROLA | 0,43 EUR | **1,79 %** | 2,9 % | 2 | 87 % | 3/4, Median 14 T. |
+| 2027-01-12 | 2027-01-11 | **IBE.MC** ACCIONES IBERDROLA | 0,43 EUR | **1,80 %** | 2,9 % | 2 | 87 % | 3/4, Median 14 T. |
 | 2027-01-22 | 2027-01-21 | **PFE** Pfizer, Inc. | 0,43 USD | **1,62 %** | 6,5 % | 4 | 246 % ⚠ | 2/4, Median 2 T. |
 | 2027-01-29 (geschaetzt) | 2027-01-28 | **EPD** Enterprise Products Partners L. | 0,56 USD | **1,47 %** | 5,8 % | 4 | 73 % | 3/4, Median 2 T. |
 | 2027-01-08 | 2027-01-07 | **VZ** Verizon Communications Inc. | 0,71 USD | **1,38 %** | 5,5 % | 4 | 72 % | 4/4, Median 13 T. |
@@ -27,15 +27,15 @@ Ex-Tage bis 2027-01-30, 70 Dividendenzahler aus 77 Werten. _Keine Anlageberatung
 |---|---|---|---|---|---|
 | **ARCC** Ares Capital Corporation | 10,7 % | 2027-03-16 (geschaetzt) | 0,48 USD | 4 | 157 % |
 | **MBG.DE** Mercedes-Benz Group AG N | 8,8 % | 2027-04-19 (geschaetzt) | 3,50 EUR | 1 | 61 % |
-| **VOW3.DE** VOLKSWAGEN AG V | 7,6 % | 2027-06-08 (geschaetzt) | 5,26 EUR | 1 | 249 % |
+| **VOW3.DE** VOLKSWAGEN AG V | 7,5 % | 2027-06-08 (geschaetzt) | 5,26 EUR | 1 | 249 % |
 | **FNTN.DE** freenet AG N | 7,4 % | 2027-05-14 (geschaetzt) | 2,07 EUR | 1 | 114 % |
 | **MAIN** Main Street Capital Corporation | 7,3 % | 2027-01-08 | 0,30 USD | 12 | 89 % |
-| **ISP.MI** INTESA SANPAOLO | 7,0 % | 2027-05-24 (geschaetzt) | 0,22 EUR | 2 | 66 % |
 | **BMW.DE** BAYERISCHE MOTOREN WERKE AG S | 7,0 % | 2027-05-13 (geschaetzt) | 4,40 EUR | 1 | 44 % |
-| **VNA.DE** Vonovia SE N | 6,9 % | 2027-06-04 (geschaetzt) | 1,25 EUR | 1 | 65 % |
+| **ISP.MI** INTESA SANPAOLO | 7,0 % | 2027-05-24 (geschaetzt) | 0,22 EUR | 2 | 66 % |
+| **VNA.DE** Vonovia SE N | 7,0 % | 2027-06-04 (geschaetzt) | 1,25 EUR | 1 | 65 % |
 | **PFE** Pfizer, Inc. | 6,5 % | 2027-01-22 | 0,43 USD | 4 | 246 % |
 | **ENI.MI** ENI | 6,1 % | 2027-03-22 | 0,46 EUR | 4 | 46 % |
-| **PAH3.DE** Porsche Automobil Holding SE I | 6,1 % | 2027-06-09 (geschaetzt) | 1,51 EUR | 1 | 487 % |
+| **PAH3.DE** Porsche Automobil Holding SE I | 6,0 % | 2027-06-09 (geschaetzt) | 1,51 EUR | 1 | 487 % |
 | **BNP.PA** BNP PARIBAS ACT.A | 6,0 % | 2027-05-17 (geschaetzt) | 3,23 EUR | 2 | 51 % |
 | **LYB** LyondellBasell Industries NV | 5,9 % | 2027-03-01 (geschaetzt) | 0,69 USD | 4 | 83 % |
 | **EPD** Enterprise Products Partners L. | 5,8 % | 2027-01-29 (geschaetzt) | 0,56 USD | 4 | 73 % |

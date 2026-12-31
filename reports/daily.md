@@ -1,5 +1,5 @@
 # Tagesbericht 2026-12-30
-Stand: 2026-12-31 03:04 UTC, Schlusskurse vom 2026-12-30. _Regelbasierte Auswertung von Schlusskursen. Keine Prognose, keine Anlageberatung._
+Stand: 2026-12-31 13:27 UTC, Schlusskurse vom 2026-12-30. _Regelbasierte Auswertung von Schlusskursen. Keine Prognose, keine Anlageberatung._
 
 ## Auf einen Blick
 - VIX bei 17: ruhiger Markt.
@@ -10,6 +10,7 @@ Stand: 2026-12-31 03:04 UTC, Schlusskurse vom 2026-12-30. _Regelbasierte Auswert
 Keine.
 
 ## Verkaufssignale (nur relevant, falls im Bestand)
+- **GEWINNE SICHERN**: FB2A.DE
 - **AUSSTIEG**: NVDA, TSM, TTWO, COIN, HOOD, SOFI, UBER, RKLB
 
 ## Signalwechsel seit 2026-12-29
@@ -28,8 +29,8 @@ Keine.
 | Euro Stoxx 50 | 6.311,32 | +0,2 % | +2,5 % | +3,6 % | +8,9 % |
 | VIX (Angst) | 16,82 | +8,2 % | -3,1 % | -23,4 % | +12,5 % |
 | US-Rendite 10J | 5.06 % | -1 bp | +4 bp | +13 bp | +89 bp |
-| Gold | 3.541,70 | -0,6 % | -1,8 % | -3,4 % | -18,4 % |
-| Bitcoin (EUR) | 47.920,65 | +6,0 % | +3,1 % | +3,5 % | -35,8 % |
+| Gold | 3.533,60 | -0,9 % | -2,0 % | -3,6 % | -18,6 % |
+| Bitcoin (EUR) | 48.060,33 | +2,0 % | +4,4 % | +10,3 % | -35,6 % |
 | EUR/USD | 1,06 | -0,4 % | -0,7 % | -2,8 % | -9,5 % |
 
 ## Makro
@@ -83,13 +84,13 @@ Keine.
 ## ETFs & Krypto
 | Aktie | Kurs | 1W | YTD | vom 52W-Hoch | RSI | Score T/M/Mk = Σ | Signal (ohne Bestand) | Signal (im Bestand) | KGV fwd | Ziel-Potenzial |
 |---|---|---|---|---|---|---|---|---|---|---|
-| SXR8.DE | 751,32 | +3,9 % | +19 % | -0 % | 62 | +2/+2/+1 = +5 | WARTEN (nicht hinterherlaufen) | HALTEN (Zyklus laeuft) | – | – |
-| NVD.DE | 132,40 | +2,6 % | -17 % | -38 % | 49 | -1/+1/+1 = +1 | BEOBACHTEN | HALTEN / BEOBACHTEN | – | – |
-| FB2A.DE | 682,30 | +2,3 % | +22 % | -0 % | 72 | +2/+2/+1 = +5 | WARTEN (nicht hinterherlaufen) | HALTEN (Zyklus laeuft) | – | – |
-| QQQ3.MI | 293,26 | +7,1 % | +7 % | -33 % | 56 | -1/+2/+1 = +2 | BEOBACHTEN | HALTEN / BEOBACHTEN | – | – |
+| SXR8.DE | 755,94 | +2,0 % | +20 % | +0 % | 64 | +2/+2/+1 = +5 | WARTEN (nicht hinterherlaufen) | HALTEN (Zyklus laeuft) | – | – |
+| NVD.DE | 132,76 | +0,5 % | -17 % | -38 % | 50 | -1/+1/+1 = +1 | BEOBACHTEN | HALTEN / BEOBACHTEN | – | – |
+| FB2A.DE | 681,00 | -0,2 % | +22 % | -1 % | 71 | +2/+2/+1 = +5 | WARTEN (nicht hinterherlaufen) | GEWINNE SICHERN | – | – |
+| QQQ3.MI | 286,92 | -0,5 % | +5 % | -35 % | 54 | -1/+1/+1 = +1 | BEOBACHTEN | HALTEN / BEOBACHTEN | – | – |
 | TQQQ | 51,82 | -0,1 % | -1 % | -40 % | 50 | -1/+1/+1 = +1 | BEOBACHTEN | HALTEN / BEOBACHTEN | – | – |
-| BTC-EUR | 47.920,65 | +3,1 % | -36 % | -38 % | 55 | -1/+1/– = +0 | BEOBACHTEN | HALTEN / BEOBACHTEN | – | – |
-| BTC-USD | 50.767,82 | +1,8 % | -42 % | -41 % | 53 | -1/+1/– = +0 | BEOBACHTEN | HALTEN / BEOBACHTEN | – | – |
+| BTC-EUR | 48.060,33 | +4,4 % | -36 % | -37 % | 56 | -1/+2/– = +1 | BEOBACHTEN | HALTEN / BEOBACHTEN | – | – |
+| BTC-USD | 50.847,17 | +3,1 % | -42 % | -41 % | 53 | -1/+1/– = +0 | BEOBACHTEN | HALTEN / BEOBACHTEN | – | – |
 
 ## Ruecksetzer-Kandidaten
 Aktien mit mehr als 15 % Abstand zum 52-Wochen-Hoch. Ein Kaufsignal braucht **2 Rebound-Zeichen** (RSI-Wende, MACD-Nulldurchgang, Rueckeroberung EMA20, TRIX-Kreuz).
@@ -123,5 +124,5 @@ Aktien mit mehr als 15 % Abstand zum 52-Wochen-Hoch. Ein Kaufsignal braucht **2 
 Keine Quartalszahlen der Watchlist in den naechsten 14 Tagen.
 
 ## Datenqualitaet
-Abruf 2026-12-31 03:03 UTC: 56 von 56 Tickern geladen.
+Abruf 2026-12-31 13:26 UTC: 56 von 56 Tickern geladen.
 - QQQ3.MI: 2026-12-17: Tagesbewegung +16% (Ereignis oder Datenfehler pruefen)

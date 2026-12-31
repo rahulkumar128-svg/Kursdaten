@@ -1,5 +1,5 @@
 # Wochenbericht bis 2026-12-30
-Stand: 2026-12-31 03:04 UTC. _Regelbasierte Auswertung von Schlusskursen. Keine Prognose, keine Anlageberatung._
+Stand: 2026-12-31 13:27 UTC. _Regelbasierte Auswertung von Schlusskursen. Keine Prognose, keine Anlageberatung._
 
 ## Die Woche in 5 Punkten
 - VIX bei 17: ruhiger Markt.
@@ -17,8 +17,8 @@ Stand: 2026-12-31 03:04 UTC. _Regelbasierte Auswertung von Schlusskursen. Keine 
 | Euro Stoxx 50 | 6.311,32 | +2,5 % | +3,6 % | +0,7 % | +8,9 % |
 | VIX (Angst) | 16,82 | -3,1 % | -23,4 % | +2,6 % | +12,5 % |
 | US-Rendite 10J | 5.06 % | +4 bp | +13 bp | -24 bp | +89 bp |
-| Gold | 3.541,70 | -1,8 % | -3,4 % | -15,4 % | -18,4 % |
-| Bitcoin (EUR) | 47.920,65 | +3,1 % | +3,5 % | -34,2 % | -35,8 % |
+| Gold | 3.533,60 | -2,0 % | -3,6 % | -15,6 % | -18,6 % |
+| Bitcoin (EUR) | 48.060,33 | +4,4 % | +10,3 % | -30,9 % | -35,6 % |
 | EUR/USD | 1,06 | -0,7 % | -2,8 % | -6,2 % | -9,5 % |
 
 ## Makro: jetzt vs. vor einer Woche
