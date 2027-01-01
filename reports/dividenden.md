@@ -1,25 +1,25 @@
-# Dividenden-Radar 2026-12-31
-Ex-Tage bis 2027-01-30, 70 Dividendenzahler aus 77 Werten. _Keine Anlageberatung. Ex-Tage und Betraege von Yahoo Finance, bitte vor dem Kauf beim Unternehmen pruefen._
+# Dividenden-Radar 2027-01-01
+Ex-Tage bis 2027-01-31, 70 Dividendenzahler aus 77 Werten. _Keine Anlageberatung. Ex-Tage und Betraege von Yahoo Finance, bitte vor dem Kauf beim Unternehmen pruefen._
 
 ## Ex-Tag in den naechsten 30 Tagen (sortiert nach Rendite je Zahlung)
 
 | Ex-Tag | Kauf spaetestens | Aktie | Dividende | Rendite je Zahlung | Rendite 12M | Zahlungen/Jahr | Ausschuettungsquote | Abschlag aufgeholt (letzte 4) |
 |---|---|---|---|---|---|---|---|---|
 | 2027-01-18 | 2027-01-15 | **ENEL.MI** ENEL | 0,26 EUR | **2,58 %** | 4,9 % | 2 | 111 % ⚠ | 3/4, Median 17 T. |
-| 2027-01-27 (geschaetzt) | 2027-01-26 | **NN.AS** NN GROUP | 1,55 EUR | **1,82 %** | 4,8 % | 2 | 57 % | 3/4, Median 20 T. |
-| 2027-01-12 | 2027-01-11 | **IBE.MC** ACCIONES IBERDROLA | 0,43 EUR | **1,80 %** | 2,9 % | 2 | 87 % | 3/4, Median 14 T. |
-| 2027-01-22 | 2027-01-21 | **PFE** Pfizer, Inc. | 0,43 USD | **1,62 %** | 6,5 % | 4 | 246 % ⚠ | 2/4, Median 2 T. |
-| 2027-01-29 (geschaetzt) | 2027-01-28 | **EPD** Enterprise Products Partners L. | 0,56 USD | **1,47 %** | 5,8 % | 4 | 73 % | 3/4, Median 2 T. |
+| 2027-01-27 (geschaetzt) | 2027-01-26 | **NN.AS** NN GROUP | 1,55 EUR | **1,82 %** | 4,7 % | 2 | 57 % | 3/4, Median 20 T. |
+| 2027-01-12 | 2027-01-11 | **IBE.MC** ACCIONES IBERDROLA | 0,43 EUR | **1,79 %** | 2,9 % | 2 | 87 % | 3/4, Median 14 T. |
+| 2027-01-22 | 2027-01-21 | **PFE** Pfizer, Inc. | 0,43 USD | **1,63 %** | 6,5 % | 4 | 246 % ⚠ | 2/4, Median 2 T. |
+| 2027-01-29 (geschaetzt) | 2027-01-28 | **EPD** Enterprise Products Partners L. | 0,56 USD | **1,49 %** | 5,9 % | 4 | 73 % | 3/4, Median 2 T. |
 | 2027-01-08 | 2027-01-07 | **VZ** Verizon Communications Inc. | 0,71 USD | **1,38 %** | 5,5 % | 4 | 72 % | 4/4, Median 13 T. |
 | 2027-01-11 | 2027-01-08 | **T** AT&T Inc. | 0,28 USD | **1,15 %** | 4,6 % | 4 | 59 % | 2/4, Median 5 T. |
 | 2027-01-22 (geschaetzt) | 2027-01-21 | **PG** Procter & Gamble Company (The) | 1,09 USD | **0,63 %** | 2,5 % | 4 | 65 % | 4/4, Median 0 T. |
 | 2027-01-15 | 2027-01-14 | **ABBV** AbbVie Inc. | 1,73 USD | **0,59 %** | 2,4 % | 4 | 117 % ⚠ | 4/4, Median 2 T. |
 | 2027-01-06 | 2027-01-05 | **JPM** JP Morgan Chase & Co. | 1,65 USD | **0,54 %** | 2,0 % | 4 | 26 % | 4/4, Median 0 T. |
-| 2027-01-29 (geschaetzt) | 2027-01-28 | **TXN** Texas Instruments Incorporated | 1,52 USD | **0,53 %** | 2,0 % | 4 | 74 % | 3/4, Median 1 T. |
-| 2027-01-08 | 2027-01-07 | **MAIN** Main Street Capital Corporation | 0,30 USD | **0,50 %** | 7,3 % | 12 | 89 % | 4/4, Median 0 T. |
+| 2027-01-29 (geschaetzt) | 2027-01-28 | **TXN** Texas Instruments Incorporated | 1,52 USD | **0,54 %** | 2,0 % | 4 | 74 % | 3/4, Median 1 T. |
+| 2027-01-08 | 2027-01-07 | **MAIN** Main Street Capital Corporation | 0,30 USD | **0,50 %** | 7,2 % | 12 | 89 % | 4/4, Median 0 T. |
 | 2027-01-04 | 2027-01-01 | **CSCO** Cisco Systems, Inc. | 0,42 USD | **0,31 %** | 1,2 % | 4 | 44 % | 4/4, Median 0 T. |
 | 2027-01-27 (geschaetzt) | 2027-01-26 | **ASML** ASML Holding N.V. - New York Re | 2,10 USD | **0,15 %** | 0,7 % | 4 | 22 % | 4/4, Median 3 T. |
-| 2027-01-12 | 2027-01-11 | **GEV** GE Vernova Inc. | 0,50 USD | **0,06 %** | 0,2 % | 4 | 5 % | 4/4, Median 0 T. |
+| 2027-01-12 | 2027-01-11 | **GEV** GE Vernova Inc. | 0,50 USD | **0,06 %** | 0,3 % | 4 | 5 % | 4/4, Median 0 T. |
 
 ## Hoechste Dividendenrendite (12 Monate)
 
@@ -29,7 +29,7 @@ Ex-Tage bis 2027-01-30, 70 Dividendenzahler aus 77 Werten. _Keine Anlageberatung
 | **MBG.DE** Mercedes-Benz Group AG N | 8,8 % | 2027-04-19 (geschaetzt) | 3,50 EUR | 1 | 61 % |
 | **VOW3.DE** VOLKSWAGEN AG V | 7,5 % | 2027-06-08 (geschaetzt) | 5,26 EUR | 1 | 249 % |
 | **FNTN.DE** freenet AG N | 7,4 % | 2027-05-14 (geschaetzt) | 2,07 EUR | 1 | 114 % |
-| **MAIN** Main Street Capital Corporation | 7,3 % | 2027-01-08 | 0,30 USD | 12 | 89 % |
+| **MAIN** Main Street Capital Corporation | 7,2 % | 2027-01-08 | 0,30 USD | 12 | 89 % |
 | **BMW.DE** BAYERISCHE MOTOREN WERKE AG S | 7,0 % | 2027-05-13 (geschaetzt) | 4,40 EUR | 1 | 44 % |
 | **ISP.MI** INTESA SANPAOLO | 7,0 % | 2027-05-24 (geschaetzt) | 0,22 EUR | 2 | 66 % |
 | **VNA.DE** Vonovia SE N | 7,0 % | 2027-06-04 (geschaetzt) | 1,25 EUR | 1 | 65 % |
@@ -37,8 +37,8 @@ Ex-Tage bis 2027-01-30, 70 Dividendenzahler aus 77 Werten. _Keine Anlageberatung
 | **ENI.MI** ENI | 6,1 % | 2027-03-22 | 0,46 EUR | 4 | 46 % |
 | **PAH3.DE** Porsche Automobil Holding SE I | 6,0 % | 2027-06-09 (geschaetzt) | 1,51 EUR | 1 | 487 % |
 | **BNP.PA** BNP PARIBAS ACT.A | 6,0 % | 2027-05-17 (geschaetzt) | 3,23 EUR | 2 | 51 % |
-| **LYB** LyondellBasell Industries NV | 5,9 % | 2027-03-01 (geschaetzt) | 0,69 USD | 4 | 83 % |
-| **EPD** Enterprise Products Partners L. | 5,8 % | 2027-01-29 (geschaetzt) | 0,56 USD | 4 | 73 % |
+| **EPD** Enterprise Products Partners L. | 5,9 % | 2027-01-29 (geschaetzt) | 0,56 USD | 4 | 73 % |
+| **LYB** LyondellBasell Industries NV | 5,8 % | 2027-03-01 (geschaetzt) | 0,69 USD | 4 | 83 % |
 | **BTI** British American Tobacco Indus | 5,8 % | 2027-03-29 (geschaetzt) | 0,83 USD | 4 | 84 % |
 
 ## So liest du die Tabelle
