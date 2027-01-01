@@ -6,8 +6,8 @@ Ex-Tage bis 2027-01-31, 70 Dividendenzahler aus 77 Werten. _Keine Anlageberatung
 | Ex-Tag | Kauf spaetestens | Aktie | Dividende | Rendite je Zahlung | Rendite 12M | Zahlungen/Jahr | Ausschuettungsquote | Abschlag aufgeholt (letzte 4) |
 |---|---|---|---|---|---|---|---|---|
 | 2027-01-18 | 2027-01-15 | **ENEL.MI** ENEL | 0,26 EUR | **2,58 %** | 4,9 % | 2 | 111 % ⚠ | 3/4, Median 17 T. |
-| 2027-01-27 (geschaetzt) | 2027-01-26 | **NN.AS** NN GROUP | 1,55 EUR | **1,82 %** | 4,7 % | 2 | 57 % | 3/4, Median 20 T. |
-| 2027-01-12 | 2027-01-11 | **IBE.MC** ACCIONES IBERDROLA | 0,43 EUR | **1,79 %** | 2,9 % | 2 | 87 % | 3/4, Median 14 T. |
+| 2027-01-27 (geschaetzt) | 2027-01-26 | **NN.AS** NN GROUP | 1,55 EUR | **1,82 %** | 4,8 % | 2 | 57 % | 3/4, Median 20 T. |
+| 2027-01-12 | 2027-01-11 | **IBE.MC** ACCIONES IBERDROLA | 0,43 EUR | **1,80 %** | 2,9 % | 2 | 87 % | 3/4, Median 14 T. |
 | 2027-01-22 | 2027-01-21 | **PFE** Pfizer, Inc. | 0,43 USD | **1,63 %** | 6,5 % | 4 | 246 % ⚠ | 2/4, Median 2 T. |
 | 2027-01-29 (geschaetzt) | 2027-01-28 | **EPD** Enterprise Products Partners L. | 0,56 USD | **1,49 %** | 5,9 % | 4 | 73 % | 3/4, Median 2 T. |
 | 2027-01-08 | 2027-01-07 | **VZ** Verizon Communications Inc. | 0,71 USD | **1,38 %** | 5,5 % | 4 | 72 % | 4/4, Median 13 T. |

@@ -1,5 +1,5 @@
 {
- "updated_utc": "2027-01-01 03:13",
+ "updated_utc": "2027-01-01 13:55",
  "expected_us_last_day": "2026-12-31",
  "ok": 56,
  "total": 56,
@@ -160,8 +160,8 @@
   },
   "^VIX": {
    "status": "ok",
-   "bars": 1258,
-   "first": "2021-12-31",
+   "bars": 1257,
+   "first": "2022-01-03",
    "last": "2026-12-31",
    "warnings": []
   },
@@ -174,8 +174,8 @@
   },
   "GC=F": {
    "status": "ok",
-   "bars": 1258,
-   "first": "2021-12-31",
+   "bars": 1257,
+   "first": "2022-01-03",
    "last": "2026-12-31",
    "warnings": []
   },
@@ -274,14 +274,14 @@
   },
   "BTC-EUR": {
    "status": "ok",
-   "bars": 1826,
+   "bars": 1827,
    "first": "2022-01-01",
    "last": "2027-01-01",
    "warnings": []
   },
   "BTC-USD": {
    "status": "ok",
-   "bars": 1826,
+   "bars": 1827,
    "first": "2022-01-01",
    "last": "2027-01-01",
    "warnings": []
