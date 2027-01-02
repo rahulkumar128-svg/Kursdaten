@@ -1,5 +1,5 @@
 {
- "updated_utc": "2027-01-01 13:55",
+ "updated_utc": "2027-01-02 02:55",
  "expected_us_last_day": "2026-12-31",
  "ok": 56,
  "total": 56,
@@ -274,16 +274,16 @@
   },
   "BTC-EUR": {
    "status": "ok",
-   "bars": 1827,
-   "first": "2022-01-01",
-   "last": "2027-01-01",
+   "bars": 1826,
+   "first": "2022-01-02",
+   "last": "2027-01-02",
    "warnings": []
   },
   "BTC-USD": {
    "status": "ok",
-   "bars": 1827,
-   "first": "2022-01-01",
-   "last": "2027-01-01",
+   "bars": 1826,
+   "first": "2022-01-02",
+   "last": "2027-01-02",
    "warnings": []
   },
   "EURUSD=X": {

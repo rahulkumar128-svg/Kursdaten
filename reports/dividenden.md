@@ -1,5 +1,5 @@
-# Dividenden-Radar 2027-01-01
-Ex-Tage bis 2027-01-31, 70 Dividendenzahler aus 77 Werten. _Keine Anlageberatung. Ex-Tage und Betraege von Yahoo Finance, bitte vor dem Kauf beim Unternehmen pruefen._
+# Dividenden-Radar 2027-01-02
+Ex-Tage bis 2027-02-01, 70 Dividendenzahler aus 77 Werten. _Keine Anlageberatung. Ex-Tage und Betraege von Yahoo Finance, bitte vor dem Kauf beim Unternehmen pruefen._
 
 ## Ex-Tag in den naechsten 30 Tagen (sortiert nach Rendite je Zahlung)
 
@@ -11,13 +11,16 @@ Ex-Tage bis 2027-01-31, 70 Dividendenzahler aus 77 Werten. _Keine Anlageberatung
 | 2027-01-22 | 2027-01-21 | **PFE** Pfizer, Inc. | 0,43 USD | **1,63 %** | 6,5 % | 4 | 246 % ⚠ | 2/4, Median 2 T. |
 | 2027-01-29 (geschaetzt) | 2027-01-28 | **EPD** Enterprise Products Partners L. | 0,56 USD | **1,49 %** | 5,9 % | 4 | 73 % | 3/4, Median 2 T. |
 | 2027-01-08 | 2027-01-07 | **VZ** Verizon Communications Inc. | 0,71 USD | **1,38 %** | 5,5 % | 4 | 72 % | 4/4, Median 13 T. |
+| 2027-02-01 (geschaetzt) | 2027-01-29 | **OKE** ONEOK, Inc. | 1,07 USD | **1,15 %** | 4,6 % | 4 | 66 % | 3/4, Median 2 T. |
 | 2027-01-11 | 2027-01-08 | **T** AT&T Inc. | 0,28 USD | **1,15 %** | 4,6 % | 4 | 59 % | 2/4, Median 5 T. |
+| 2027-02-01 (geschaetzt) | 2027-01-29 | **KMI** Kinder Morgan, Inc. | 0,30 USD | **0,89 %** | 3,6 % | 4 | 73 % | 4/4, Median 8 T. |
 | 2027-01-22 (geschaetzt) | 2027-01-21 | **PG** Procter & Gamble Company (The) | 1,09 USD | **0,63 %** | 2,5 % | 4 | 65 % | 4/4, Median 0 T. |
 | 2027-01-15 | 2027-01-14 | **ABBV** AbbVie Inc. | 1,73 USD | **0,59 %** | 2,4 % | 4 | 117 % ⚠ | 4/4, Median 2 T. |
 | 2027-01-06 | 2027-01-05 | **JPM** JP Morgan Chase & Co. | 1,65 USD | **0,54 %** | 2,0 % | 4 | 26 % | 4/4, Median 0 T. |
 | 2027-01-29 (geschaetzt) | 2027-01-28 | **TXN** Texas Instruments Incorporated | 1,52 USD | **0,54 %** | 2,0 % | 4 | 74 % | 3/4, Median 1 T. |
 | 2027-01-08 | 2027-01-07 | **MAIN** Main Street Capital Corporation | 0,30 USD | **0,50 %** | 7,2 % | 12 | 89 % | 4/4, Median 0 T. |
-| 2027-01-04 | 2027-01-01 | **CSCO** Cisco Systems, Inc. | 0,42 USD | **0,31 %** | 1,2 % | 4 | 44 % | 4/4, Median 0 T. |
+| 2027-02-01 (geschaetzt) | 2027-01-29 | **O** Realty Income Corporation | 0,28 USD | **0,48 %** | 5,7 % | 12 | 222 % ⚠ | 2/4, Median 5 T. |
+| 2027-01-04 | 2027-01-01 | **CSCO** Cisco Systems, Inc. | 0,42 USD | **0,31 %** | 0,9 % | 4 | 44 % | 4/4, Median 0 T. |
 | 2027-01-27 (geschaetzt) | 2027-01-26 | **ASML** ASML Holding N.V. - New York Re | 2,10 USD | **0,15 %** | 0,7 % | 4 | 22 % | 4/4, Median 3 T. |
 | 2027-01-12 | 2027-01-11 | **GEV** GE Vernova Inc. | 0,50 USD | **0,06 %** | 0,3 % | 4 | 5 % | 4/4, Median 0 T. |
 

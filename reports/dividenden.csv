@@ -1,5 +1,5 @@
 ticker,name,waehrung,kurs,naechster_ex_tag,quelle_ex_tag,kauf_spaetestens,dividende_je_zahlung,rendite_je_zahlung,rendite_12m,zahlungen_pro_jahr,ausschuettungsquote,abschlag_aufgeholt,tage_bis_aufgeholt_median,letzter_ex_tag
-CSCO,"Cisco Systems, Inc.",USD,134.3100,2027-01-04,bestaetigt,2027-01-01,0.4200,0.0031,0.0124,4,0.4441,4/4,0,2026-10-02
+CSCO,"Cisco Systems, Inc.",USD,134.3100,2027-01-04,bestaetigt,2027-01-01,0.4200,0.0031,0.0094,4,0.4441,4/4,0,2026-10-02
 JPM,JP Morgan Chase & Co.,USD,305.2900,2027-01-06,bestaetigt,2027-01-05,1.6500,0.0054,0.0201,4,0.2580,4/4,0,2026-10-06
 VZ,Verizon Communications Inc.,USD,51.1600,2027-01-08,bestaetigt,2027-01-07,0.7080,0.0138,0.0550,4,0.7175,4/4,13,2026-10-09
 MAIN,Main Street Capital Corporation,USD,60.1300,2027-01-08,bestaetigt,2027-01-07,0.3000,0.0050,0.0723,12,0.8907,4/4,0,2026-12-18
