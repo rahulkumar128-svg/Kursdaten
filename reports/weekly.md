@@ -1,5 +1,5 @@
 # Wochenbericht bis 2026-12-31
-Stand: 2027-01-02 02:55 UTC. _Regelbasierte Auswertung von Schlusskursen. Keine Prognose, keine Anlageberatung._
+Stand: 2027-01-02 12:36 UTC. _Regelbasierte Auswertung von Schlusskursen. Keine Prognose, keine Anlageberatung._
 
 ## Die Woche in 5 Punkten
 - VIX bei 18: ruhiger Markt.
@@ -7,7 +7,7 @@ Stand: 2027-01-02 02:55 UTC. _Regelbasierte Auswertung von Schlusskursen. Keine 
 - Makro-Score +1 (freundlich, Phase: Uebergangsphase), unveraendert.
 - Breite der Watchlist: 8 von 18 Aktien ueber ihrer 200-Tage-Linie.
 - Bester Wert: CRWD +4,9 %, schwaechster: MU -11,8 %.
-- Kaufsignale aktuell: keine; Signalwechsel in der Woche: 12.
+- Kaufsignale aktuell: keine; Signalwechsel in der Woche: 13.
 
 ## Maerkte
 | Markt | Stand | Woche | 1M | 3M | YTD |
@@ -19,7 +19,7 @@ Stand: 2027-01-02 02:55 UTC. _Regelbasierte Auswertung von Schlusskursen. Keine 
 | VIX (Angst) | 17,69 | +12,8 % | -8,2 % | +15,5 % | +18,3 % |
 | US-Rendite 10J | 5.20 % | +17 bp | +15 bp | -4 bp | +104 bp |
 | Gold | 3.596,70 | -0,6 % | -0,9 % | -14,4 % | -17,1 % |
-| Bitcoin (EUR) | 44.819,63 | -2,6 % | +3,0 % | -34,9 % | -4,2 % |
+| Bitcoin (EUR) | 44.616,01 | -2,8 % | +1,1 % | -35,5 % | -4,6 % |
 | EUR/USD | 1,06 | -1,0 % | -2,6 % | -5,8 % | -9,8 % |
 
 ## Makro: jetzt vs. vor einer Woche
@@ -35,6 +35,7 @@ Stand: 2027-01-02 02:55 UTC. _Regelbasierte Auswertung von Schlusskursen. Keine 
 
 ## Signalwechsel der Woche
 - **AAPL**: EINSTIEG (neuer Zyklus) → **BEOBACHTEN**
+- **BTC-EUR**: BEOBACHTEN → **MEIDEN**
 - **BTC-USD**: BEOBACHTEN → **MEIDEN**
 - **KO**: BEOBACHTEN → **MEIDEN**
 - **MU**: WARTEN (nicht hinterherlaufen) → **MEIDEN**

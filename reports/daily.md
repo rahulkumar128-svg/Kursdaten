@@ -1,5 +1,5 @@
 # Tagesbericht 2026-12-31
-Stand: 2027-01-02 02:55 UTC, Schlusskurse vom 2026-12-31. _Regelbasierte Auswertung von Schlusskursen. Keine Prognose, keine Anlageberatung._
+Stand: 2027-01-02 12:36 UTC, Schlusskurse vom 2026-12-31. _Regelbasierte Auswertung von Schlusskursen. Keine Prognose, keine Anlageberatung._
 
 ## Auf einen Blick
 - VIX bei 18: ruhiger Markt.
@@ -12,9 +12,10 @@ Keine.
 
 ## Verkaufssignale (nur relevant, falls im Bestand)
 - **GEWINNE SICHERN**: NET, FB2A.DE
-- **AUSSTIEG**: NVDA, TSM, TTWO, KO, HOOD, SOFI, UBER, RKLB, BTC-USD
+- **AUSSTIEG**: NVDA, TSM, TTWO, KO, HOOD, SOFI, UBER, RKLB, BTC-EUR, BTC-USD
 
 ## Signalwechsel seit 2026-12-30
+- **BTC-EUR**: BEOBACHTEN → **MEIDEN**
 - **BTC-USD**: BEOBACHTEN → **MEIDEN**
 - **KO**: BEOBACHTEN → **MEIDEN**
 - **AMD**: WARTEN (nicht hinterherlaufen) → **BEOBACHTEN**
@@ -30,7 +31,7 @@ Keine.
 | VIX (Angst) | 17,69 | +5,2 % | +12,8 % | -8,2 % | +18,3 % |
 | US-Rendite 10J | 5.20 % | +14 bp | +17 bp | +15 bp | +104 bp |
 | Gold | 3.596,70 | +1,8 % | -0,6 % | -0,9 % | -17,1 % |
-| Bitcoin (EUR) | 44.819,63 | -4,2 % | -2,6 % | +3,0 % | -4,2 % |
+| Bitcoin (EUR) | 44.616,01 | -0,5 % | -2,8 % | +1,1 % | -4,6 % |
 | EUR/USD | 1,06 | -0,3 % | -1,0 % | -2,6 % | -9,8 % |
 
 ## Makro
@@ -89,8 +90,8 @@ Keine.
 | FB2A.DE | 681,00 | -0,2 % | +22 % | -1 % | 71 | +2/+2/+1 = +5 | WARTEN (nicht hinterherlaufen) | GEWINNE SICHERN | – | – |
 | QQQ3.MI | 286,92 | -0,5 % | +5 % | -35 % | 54 | -1/+1/+1 = +1 | BEOBACHTEN | HALTEN / BEOBACHTEN | – | – |
 | TQQQ | 50,05 | -6,8 % | -4 % | -42 % | 47 | -2/+1/+1 = +0 | BEOBACHTEN | HALTEN / BEOBACHTEN | – | – |
-| BTC-EUR | 44.819,63 | -2,6 % | -4 % | -42 % | 45 | -2/+1/– = -1 | BEOBACHTEN | HALTEN / BEOBACHTEN | – | – |
-| BTC-USD | 47.193,85 | -4,1 % | -4 % | -46 % | 43 | -2/+0/– = -2 | MEIDEN | AUSSTIEG | – | – |
+| BTC-EUR | 44.616,01 | -2,8 % | -5 % | -42 % | 44 | -2/+0/– = -2 | MEIDEN | AUSSTIEG | – | – |
+| BTC-USD | 46.971,12 | -4,1 % | -5 % | -46 % | 42 | -2/+0/– = -2 | MEIDEN | AUSSTIEG | – | – |
 
 ## Ruecksetzer-Kandidaten
 Aktien mit mehr als 15 % Abstand zum 52-Wochen-Hoch. Ein Kaufsignal braucht **2 Rebound-Zeichen** (RSI-Wende, MACD-Nulldurchgang, Rueckeroberung EMA20, TRIX-Kreuz).
@@ -124,5 +125,5 @@ Aktien mit mehr als 15 % Abstand zum 52-Wochen-Hoch. Ein Kaufsignal braucht **2 
 - 2027-01-14: TSM
 
 ## Datenqualitaet
-Abruf 2027-01-02 02:55 UTC: 56 von 56 Tickern geladen.
+Abruf 2027-01-02 12:36 UTC: 56 von 56 Tickern geladen.
 - QQQ3.MI: 2026-12-17: Tagesbewegung +16% (Ereignis oder Datenfehler pruefen)

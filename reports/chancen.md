@@ -1,5 +1,5 @@
 # Chancen-Radar 2026-12-31
-Stand 2027-01-02 02:57 UTC. Monte-Carlo-Simulation mit 5000 Pfaden je Aktie, Makro-Score +1, Quartalszahlen als Kurssprung am Termin. _Modellrechnung auf Basis vergangener Schwankungen, keine Prognose, keine Anlageberatung. Nachrichten und Politik sind nicht eingerechnet._
+Stand 2027-01-02 12:38 UTC. Monte-Carlo-Simulation mit 5000 Pfaden je Aktie, Makro-Score +1, Quartalszahlen als Kurssprung am Termin. _Modellrechnung auf Basis vergangener Schwankungen, keine Prognose, keine Anlageberatung. Nachrichten und Politik sind nicht eingerechnet._
 
 ## Rangliste: Wahrscheinlichkeit fuer +20 % in 3 Monaten
 
